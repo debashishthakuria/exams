@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf7f2">
+<title>Exam pages · Debashish</title>
+<meta name="description" content="Every pre-board paper in one place: the prep pack for each subject and the solved paper after it.">
+<style>
+:root{
+  --paper:#faf7f2; --card:#ffffff; --ink:#141b22; --muted:#5f6b76; --line:#e7dfd3;
+  --cs:#2f5d3a; --en:#0d6b5c; --ma:#1f3f9e; --ch:#8a4b1f; --al:#7a2e2e;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;
+  line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:660px;margin:0 auto;padding:26px 16px 48px}
+header .kicker{margin:0 0 10px;font-size:11.5px;font-weight:700;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(27px,8vw,36px);line-height:1.1;
+  letter-spacing:-.4px;margin:0 0 12px}
+.lede{margin:0;color:var(--muted);font-size:16px;max-width:34em}
+section{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 14px}
+.sec-h h2{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--muted);margin:0;white-space:nowrap}
+.sec-h .rule{flex:1;height:1px;background:var(--line)}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:16px 16px 14px;margin:0 0 12px;text-decoration:none;color:inherit;
+  box-shadow:0 1px 2px rgba(20,27,34,.04),0 10px 24px -18px rgba(20,27,34,.35)}
+.card .row{display:flex;align-items:baseline;gap:10px;margin:0 0 6px}
+.card h3{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.2;margin:0;flex:1}
+.when{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);white-space:nowrap}
+.when.next{color:#fff;background:var(--cs);border-radius:999px;padding:4px 9px;letter-spacing:.06em}
+.card p{margin:0 0 12px;color:#3b4650;font-size:15px;line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:14px;font-weight:600;
+  border-radius:999px;padding:9px 14px;background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.card.cs{border-left:3px solid var(--cs)}
+.card.en{border-left:3px solid var(--en)}
+.card.ma{border-left:3px solid var(--ma)}
+.card.ch{border-left:3px solid var(--ch)}
+.card.al{border-left:3px solid var(--al)}
+.planner{display:block;background:transparent;border:1px dashed #cfc4b2;border-radius:16px;
+  padding:16px;text-decoration:none;color:inherit}
+.planner .row{display:flex;align-items:baseline;gap:10px;margin:0 0 6px}
+.planner h3{font-family:var(--serif);font-size:19px;font-weight:600;margin:0;flex:1}
+.planner p{margin:0;color:var(--muted);font-size:14.5px}
+.planner .go{font-size:13px;font-weight:700;color:var(--ma);white-space:nowrap}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);
+  font-size:13px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">AHSEC · Class XII · Pandu College</p>
+  <h1>Every paper, one place</h1>
+  <p class="lede">The pack to read before a paper and the solved paper after it, subject by subject. Nothing else to keep track of.</p>
+</header>
+
+<section>
+  <div class="sec-h"><h2>Next paper</h2><div class="rule"></div></div>
+
+  <div class="card cs">
+    <div class="row"><h3>Computer Science</h3><span class="when next">Mon 28 Dec</span></div>
+    <p>72 pages in the board's syllabus order: the definitions and syntax to write exactly, the textbook's exercise questions answered, six years of real paper questions tagged by year and marks, and 16 Turbo C++ programs with the output they print.</p>
+    <div class="btns">
+      <a class="btn" href="cs.html">Open the pack</a>
+      <a class="btn ghost" href="cs-preboard.pdf">PDF</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h"><h2>The papers already sat</h2><div class="rule"></div></div>
+
+  <div class="card en">
+    <div class="row"><h3>English</h3><span class="when">22 Dec</span></div>
+    <p>The paper map, all fourteen chapters and poems in a line each, grammar drills, the writing formats, and the 22 December paper solved question by question.</p>
+    <div class="btns"><a class="btn" href="english.html">Open the cram sheet</a></div>
+  </div>
+
+  <div class="card ma">
+    <div class="row"><h3>Maths</h3><span class="when">23 Dec</span></div>
+    <p>Thirteen chapters, each with the formulas, the method, a worked example, the traps and practice. Plus every formula on one page.</p>
+    <div class="btns"><a class="btn" href="maths.html">Open the cram sheet</a></div>
+  </div>
+
+  <div class="card ch">
+    <div class="row"><h3>Chemistry</h3><span class="when">24 Dec</span></div>
+    <p>Solutions, chapter 2 only: the formulas, the definitions in exam words, and ten numericals solved the way the examiner wants them written.</p>
+    <div class="btns">
+      <a class="btn" href="chemistry.html">Open the cheat sheet</a>
+      <a class="btn ghost" href="solutions-cheat-sheet.pdf">PDF</a>
+    </div>
+  </div>
+
+  <div class="card al">
+    <div class="row"><h3>Alternative English</h3><span class="when">26 Dec</span></div>
+    <p>The pack for the paper: prose, poetry, grammar and writing, a practice paper with its marking scheme. And today's paper, solved.</p>
+    <div class="btns">
+      <a class="btn" href="alte.html">Open the pack</a>
+      <a class="btn ghost" href="alte-answers.html">Solved paper</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h"><h2>The planner</h2><div class="rule"></div></div>
+  <a class="planner" href="https://debashishthakuria.github.io/operation-pass/">
+    <div class="row"><h3>Operation Pass</h3><span class="go">Open &#8599;</span></div>
+    <p>The countdown, the day-by-day plan and the T-minus screen. It keeps your ticks, so it stays on its own page.</p>
+  </a>
+</section>
+
+<footer>
+  Pre-boards, December 2026. Every page here is built to be read on a phone.
+</footer>
+
+</div>
+</body>
+</html>

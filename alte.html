@@ -1,0 +1,1295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternative English pack · Exam pages</title>
+<style>
+:root{--ink:#14161a;--dim:#5a6472;--line:#d9dee6;--accent:#7a2e2e;--bg:#fbfaf7;--card:#fff;--mark:#8a6d1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:0 0 60px}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+header.top{background:#14161a;color:#fff;padding:22px 16px 20px}
+header.top .wrap{padding:0}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c9b58a;margin:0 0 6px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px;font-weight:700}
+header.top p{margin:0;color:#c3c9d2;font-size:15px}
+nav.toc{margin:18px 0 6px;display:flex;flex-wrap:wrap;gap:8px}
+nav.toc a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px;margin:16px 0}
+section h2{font-size:21px;margin:0 0 4px;line-height:1.25}
+section h2 .num{color:var(--accent);font-size:14px;display:block;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700}
+h3{font-size:18px;margin:22px 0 6px}
+h4{font-size:15px;margin:16px 0 4px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 6px}
+.lead{color:var(--dim);font-size:16px}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top}
+th{background:#f2f4f7;font-weight:600}
+.q{font-weight:600;margin:12px 0 4px}
+.a{color:#243b26;background:#f2f7f1;border-left:3px solid #6f9b6a;padding:8px 10px;border-radius:0 8px 8px 0;margin:0 0 12px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--mark);border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:1px}
+.note{background:#fff8e6;border:1px solid #ecdcae;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}
+.warn{background:#fdf0ef;border:1px solid #efc9c5;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}
+.grid{display:grid;gap:10px}
+@media(min-width:620px){.grid.two{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fcfcfd}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px}
+ul.qa{list-style:none;padding-left:0;margin:2px 0 14px}
+ul.qa li{margin:0 0 7px;padding-left:14px;position:relative}
+ul.qa li:before{content:"\203A";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+ul.qa .qq{font-weight:600}
+ul.qa .aa{color:#243b26}
+p.exh{font-weight:700;font-size:15px;color:var(--accent);margin:14px 0 4px}
+ul.wm{list-style:none;padding-left:0;margin:2px 0 14px;columns:2;column-gap:22px;font-size:15px}
+ul.wm li{margin:0 0 6px;break-inside:avoid;page-break-inside:avoid}
+ul.wm .w{font-weight:600;color:var(--accent)}
+@media(max-width:560px){ul.wm{columns:1}}
+.printbtn{display:inline-block;margin:12px 0 0;background:#14161a;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:600}
+footer{color:var(--dim);font-size:14px;text-align:center;padding:26px 16px}
+/* print: one section per A4 page, nothing running over */
+@media print{
+  @page{size:A4;margin:10mm 11mm 12mm}
+  body{background:#fff;font-size:9.6pt;line-height:1.38;padding:0}
+  .printbtn,nav.toc{display:none!important}
+  .noprint{display:none!important}
+  header.top{background:#fff;color:#000;padding:0 0 6mm;border-bottom:1.5pt solid #000}
+  header.top p{color:#333}
+  .kicker{color:#7a2e2e}
+  .wrap{max-width:none;padding:0}
+  section{border:0;border-radius:0;padding:0;margin:0;break-before:page;page-break-before:always}
+  section.first{break-before:auto;page-break-before:auto}
+  h2{font-size:15pt}
+  h3{font-size:12pt;break-after:avoid;page-break-after:avoid}
+  h4{break-after:avoid;page-break-after:avoid}
+  .a{break-inside:auto;page-break-inside:auto}
+  .card,table,.q{break-inside:avoid;page-break-inside:avoid}
+  a{color:#000;text-decoration:none}
+}
+</style>
+<style>
+/* ---------- exam hub shell (added on merge) ---------- */
+.ihub-bar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#14161a;color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:13px;line-height:1.2;position:relative;z-index:80}
+.ihub-bar a{color:#fff;text-decoration:none}
+.ihub-bar .ihub-back{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;
+  font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.ihub-bar .ihub-where{margin-left:auto;font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(255,255,255,.66);font-weight:700;text-align:right}
+.ihub-bar .ihub-pdf{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 11px;font-weight:600;
+  font-size:12px;white-space:nowrap}
+@media print{.ihub-bar{display:none!important}}
+.tw td.nw,.tw th.nw{white-space:nowrap}
+/* the English page's subject strip: wrap it instead of scrolling it off the edge */
+@media (max-width:760px){
+  .subj-in{flex-wrap:wrap!important;overflow:visible!important}
+  .subj::after{display:none!important}
+}
+
+/* ---------- phone fixes (print-style pages were built at A4 width) ---------- */
+html{-webkit-text-size-adjust:100%}
+img,svg,table,pre,code{max-width:100%}
+.tw{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw>table{margin-top:0;margin-bottom:0}
+@media (max-width:760px){
+  body{font-size:15.5px;line-height:1.55;overflow-x:hidden}
+  .wrap{max-width:100%!important;padding-left:14px!important;padding-right:14px!important}
+  h1{font-size:clamp(22px,6.4vw,30px)!important;line-height:1.14!important;letter-spacing:-.2px!important;margin-bottom:4mm!important}
+  h1.big,.cover .big,.cover h1{font-size:clamp(27px,8.6vw,38px)!important;line-height:1.04!important;letter-spacing:-.6px!important}
+  h2{font-size:clamp(18px,5vw,22px)!important;line-height:1.2!important}
+  h3{font-size:16.5px!important}
+  h4{font-size:14px!important}
+  .lead,.cover .sub{font-size:15.5px!important}
+  .note{float:none!important;display:block!important;padding-top:0!important;font-size:12.5px!important;margin:0 0 2mm 0!important}
+  .cover{padding-top:4mm!important}
+  .cover .meta{font-size:13px!important;margin-top:6mm!important}
+  table{font-size:12.6px!important}
+  th,td{padding:5px 6px!important}
+  pre.code,pre.out{font-size:11px!important;line-height:1.42!important;padding:8px 9px!important}
+  .callout{font-size:14px!important;padding:10px 11px!important}
+  section{padding:16px 14px!important}
+  nav.toc a{font-size:13px!important;padding:6px 10px!important}
+}
+</style>
+</head>
+<body><div class="ihub-bar"><a class="ihub-back" href="./">&#8592; All subjects</a><a class="ihub-pdf" href="alte-preboard.pdf">PDF</a><span class="ihub-where">Alternative English</span></div>
+<header class="top"><div class="wrap">
+<p class="kicker">Alternative English · HS 2nd Year · Harmony</p>
+<h1>Pre-board pack for 26 December</h1>
+<p>50 marks, 2 hours. Paper shape, the 11 texts, grammar, writing, one full paper and its marking scheme.</p>
+<button class="printbtn noprint" onclick="window.print()">Print / save PDF</button>
+</div></header>
+
+<div class="wrap">
+<nav class="toc">
+<a href="#paper">1 · The paper</a>
+<a href="#prose">2 · Prose</a>
+<a href="#poetry">3 · Poetry</a>
+<a href="#grammar">4 · Grammar</a>
+<a href="#writing">5 · Writing</a>
+<a href="#practice">6 · Practice paper</a>
+<a href="#key">7 · Marking scheme</a>
+<a href="answer-key-26dec.html">8 · The 26 Dec paper, solved</a>
+</nav>
+
+<div class="note" style="margin-top:14px"><strong>Sat the 26 December paper?</strong> Every question in it is solved on its own page: <a href="answer-key-26dec.html">the paper he sat, solved</a>, with the marks by section and by chapter, where each question comes from in the book, and the answer underneath every part. The printable PDF is <a href="answer-key-26dec.pdf">here</a>.</div>
+
+<section id="tonight" class="first">
+<h2><span class="num">Start here</span>Tonight, in this order</h2>
+<p class="lead">You have about two and a half hours of real work in you tonight. Spend it in this order, and stop when the clock says stop.</p>
+<div class="tw"><table>
+<tr><th class="nw">Time</th><th class="nw">Do this</th></tr>
+<tr><td class="nw">25 min</td><td>Read section 1 (the paper) and section 2 (prose fact banks). Do not read the long answers yet, just the facts.</td></tr>
+<tr><td class="nw">25 min</td><td>Section 3, poetry. Same way: facts first, then the three answers per poem.</td></tr>
+<tr><td class="nw">20 min</td><td>Section 4, grammar. Do the 12 question tags and 12 corrections with a pen, then check against the answers.</td></tr>
+<tr><td class="nw">20 min</td><td>Section 5, writing. Read the two worked examples and copy the shape, not the words.</td></tr>
+<tr><td class="nw">90 min</td><td>Section 6, sit the whole practice paper in one go, timer on. Then mark it with section 7.</td></tr>
+</table></div>
+<div class="note"><strong>If you only get one hour:</strong> do the prose fact bank (section 2), the question tags and error correction drills (section 4), and the two worked writing examples (section 5). Those are the marks that are cheapest to get and cheapest to lose. Every paper of this kind gives 25 of its 50 marks to short factual answers and grammar.</div>
+</section>
+
+<section id="paper">
+<h2><span class="num">Section 1</span>What the paper actually is</h2>
+<p>Two numbers matter, and they are different.</p>
+
+<h3>Tomorrow's pre-board: 50 marks, 2 hours</h3>
+<p>This is the same shape as the Alternative English paper you sat in the half-yearly, and it is the shape to prepare for:</p>
+<div class="tw"><table>
+<tr><th class="nw">Group</th><th class="nw">Question</th><th class="nw">Marks</th></tr>
+<tr><td rowspan="4"><strong>A · Prose</strong><br>20 marks</td><td>Q1 Five one-mark answers (out of seven), full sentences</td><td class="nw">1 × 5 = 5</td></tr>
+<tr><td>Q2 Two short answers (out of four)</td><td class="nw">2 × 2 = 4</td></tr>
+<tr><td>Q3 Two longer answers (out of four)</td><td class="nw">3 × 2 = 6</td></tr>
+<tr><td>Q4 One long answer (out of two)</td><td class="nw">5 × 1 = 5</td></tr>
+<tr><td rowspan="4"><strong>B · Poetry</strong><br>15 marks</td><td>Q5 Five one-mark answers, full sentences</td><td class="nw">1 × 5 = 5</td></tr>
+<tr><td>Q6 Two short answers</td><td class="nw">2 × 2 = 4</td></tr>
+<tr><td>Q7 One long answer (out of two)</td><td class="nw">5 × 1 = 5</td></tr>
+<tr><td>Q8 Meanings of two words</td><td class="nw">½ × 2 = 1</td></tr>
+<tr><td rowspan="3"><strong>C · Grammar and Composition</strong><br>15 marks</td><td>Q9 Add question tags, any five of seven</td><td class="nw">1 × 5 = 5</td></tr>
+<tr><td>Q10 Correct the errors, any five of six or seven</td><td class="nw">1 × 5 = 5</td></tr>
+<tr><td>Q11 One paragraph, any one of four topics</td><td class="nw">5 × 1 = 5</td></tr>
+<tr><td colspan="2"><strong>Total</strong></td><td><strong>50</strong></td></tr>
+</table></div>
+<p class="lead">Pass marks 17. Roughly 2.4 minutes per mark.</p>
+
+<h3>The board paper in March: 100 marks, 3 hours</h3>
+<p>The official AHSEC Alternative English paper is longer and it carries a section tomorrow's paper does not.</p>
+<div class="tw"><table>
+<tr><th class="nw">Unit</th><th class="nw">Marks</th><th>What is in it</th></tr>
+<tr><td>Unit I · Prose</td><td class="nw">40</td><td>Five prescribed prose pieces</td></tr>
+<tr><td>Unit II · Poetry</td><td class="nw">30</td><td>Six prescribed poems</td></tr>
+<tr><td>Unit III · Grammar and Comprehension</td><td class="nw">20</td><td>Common errors 5, question tags 5, comprehension 10 (a conversational passage)</td></tr>
+<tr><td>Unit IV · Essay</td><td class="nw">10</td><td>Essay writing</td></tr>
+<tr><td colspan="2"><strong>100</strong></td><td>Three hours, 180 periods of teaching</td></tr>
+</table></div>
+<p>The board's own weightage table works out to 65 questions in all: five 5-mark answers (25), six 3-mark answers (18), twelve 2-mark answers (24), twenty 1-mark answers (20) and twenty-six half-mark answers (13).</p>
+
+<h4>Where tomorrow differs from the board paper</h4>
+<ul>
+<li><strong>Half the marks, two-thirds the time.</strong> 50 in 120 minutes against 100 in 180. Tomorrow is actually more generous per mark: about 2.4 minutes a mark against 1.8.</li>
+<li><strong>Comprehension is not in your school's paper.</strong> The half-yearly had no comprehension question. The board paper carries 10 marks of it, on a conversational passage. Learn the method (section 5) but do not expect it tomorrow.</li>
+<li><strong>The writing is a paragraph, not an essay.</strong> 5 marks, about 100 to 150 words, tomorrow. The board asks for a 10-mark essay of 250 to 300 words. Section 5 gives you both.</li>
+<li><strong>Grammar is the same 10 marks in both.</strong> Question tags 5, common errors 5. This is the one place where tomorrow and March are identical, so every minute here counts twice.</li>
+<li><strong>The half-mark word meanings</strong> (Q8, 1 mark) appear in both. They come straight from the textbook's vocabulary.</li>
+</ul>
+
+<div class="note"><strong>Update after the 26 December paper.</strong> The revisionary paper he actually sat was 50 marks in 2 hours but split differently: Section A Prose 23, Section B Poetry 17, Section C Grammar 10, and it added a new question type, an extract to explain with reference to context (4 marks). Within prose: four half-mark one-or-two-word answers, five one-mark full-sentence answers, three 2-mark answers, two 3-mark answers and one 4-mark extract. Within poetry: four half-mark word meanings, three 1-mark answers, two 2-mark answers, one 3-mark answer and one 5-mark answer. Section C was question tags 5 and error correction 5. The practice paper in section 6 still follows the earlier 20/15/15 shape, so treat it as extra practice rather than a rehearsal of the new pattern.</div>
+
+<h3>How to spend the 120 minutes</h3>
+<div class="tw"><table>
+<tr><th class="nw">Minutes</th><th class="nw">What</th></tr>
+<tr><td class="nw">0 – 5</td><td>Read the whole paper. Tick the options you will answer. Never decide question by question as you go.</td></tr>
+<tr><td class="nw">5 – 45</td><td>Group A, prose, 20 marks. Start with Q1 (five one-mark facts, 5 minutes), then Q2, Q3, Q4.</td></tr>
+<tr><td class="nw">45 – 73</td><td>Group B, poetry, 15 marks. Q5 five facts, then Q6, Q7, Q8.</td></tr>
+<tr><td class="nw">73 – 100</td><td>Group C. Question tags 8 minutes, error correction 10 minutes, paragraph 20 minutes.</td></tr>
+<tr><td class="nw">100 – 112</td><td>Check: every question number written, every chosen part attempted, spellings, question tags checked against the verb.</td></tr>
+<tr><td class="nw">112 – 120</td><td>Spare. Use it on the paragraph if it is short of words, otherwise stop writing.</td></tr>
+</table></div>
+<div class="note"><strong>Rule that saves marks:</strong> one-mark answers get one sentence. Two-mark answers get two sentences. Three-mark answers get three or four. Five-mark answers get a short paragraph with a point per paragraph line. Writing more than the marks allow is how people run out of time in Group C, where the paragraph is 5 easy marks.</div>
+<div class="warn"><strong>Grounding note.</strong> The 50-mark blueprint above is your school's own paper pattern, taken from the Alternative English 2026 paper you sat in the half-yearly. The 100-mark board structure is from the official AHSEC syllabus for Class XII Alternative English. Your college has not published a separate pre-board blueprint, so if tomorrow's paper carries a comprehension section or a 10-mark essay, the literature marks shrink to make room. The practice paper in section 6 follows your school's pattern.</div>
+</section>
+
+<section id="prose">
+<h2><span class="num">Section 2</span>Prose · 20 marks</h2>
+<p class="lead">Five pieces, from <em>Harmony: An Anthology of Prose and Poetry</em>. Read the fact bank first. In this paper the one-mark questions are almost always facts of this kind: a name, a street, a number, a place.</p>
+
+<h3>1. A Cup of Tea — Katherine Mansfield</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>Rosemary Fell, rich and fashionable, is shopping in <strong>Curzon Street</strong> when she meets the girl.</li>
+<li>The girl is <strong>Miss Smith</strong>. She asks for the price of a cup of tea.</li>
+<li>In the shop window there is a small <strong>enamel box costing twenty-eight guineas</strong> (old British money).</li>
+<li>Rosemary is married to <strong>Philip</strong>. She imagines the scene as something out of a <strong>Dostoevsky</strong> novel.</li>
+<li>Philip calls Miss Smith "astonishingly pretty", and that is what ends the charity.</li>
+<li>Rosemary sends the girl away with money, then asks Philip: <strong>"Am I pretty?"</strong></li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Who was Miss Smith, and why did Rosemary send her away? <span class="tag">2–3</span></p>
+<p class="a">A poor young woman who stopped Rosemary in the street and asked only what a cup of tea would cost. Rosemary took her home to feed her, because she liked the picture of herself as a kind lady. Then Philip said the girl was 'astonishingly pretty'. That made Rosemary jealous, so she gave the girl some money and sent her out.</p>
+<p class="q">What kind of relationship do Rosemary and Philip share? <span class="tag">3</span></p>
+<p class="a">They are fond of each other, but they are not equal. Philip treats her like a child and calls her 'little thing', and Rosemary's whole life rests on his approval. So when he praises another woman's looks, she feels she has lost something. That is why she ends by asking him, 'Am I pretty?', as if only he can tell her who she is.</p>
+<p class="q">Comment on the significance of the title. <span class="tag">5</span></p>
+<p class="a">The title names the smallest kind act there is, and the story judges Rosemary by it. A cup of tea is what the girl asks for, and what Rosemary turns into a show of kindness for her own benefit. The title promises warmth and welcome; the story gives us pride instead, tea in a fine room and then money and the door. That is the point of such a small title. In a story full of costly things, the test of a person turns out to be a cup of tea, and Rosemary fails it.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. State whether these sentences are True or False.</p>
+<ul class="qa">
+<li><span class="qq">Miss Smith was a very rich girl.</span> <span class="aa">False. She was very poor.</span></li>
+<li><span class="qq">Rosemary was a very compassionate woman.</span> <span class="aa">False. Her kindness is a show for her friends.</span></li>
+<li><span class="qq">Philip did not want Miss Smith to dine with them.</span> <span class="aa">True.</span></li>
+<li><span class="qq">Rosemary had been married for a couple of years.</span> <span class="aa">True.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Which Russian author influenced Katherine Mansfield?</span> <span class="aa">Dostoevsky.</span></li>
+<li><span class="qq">In which street was Rosemary shopping when she met Miss Smith?</span> <span class="aa">Curzon Street.</span></li>
+<li><span class="qq">How many pounds did Rosemary give to Miss Smith?</span> <span class="aa">Fifteen pounds, in three five-pound notes.</span></li>
+<li><span class="qq">What is the cost of the enamel box that Rosemary wanted to buy?</span> <span class="aa">Twenty-eight guineas.</span></li>
+<li><span class="qq">What is the name of the main character of 'A Cup of Tea'?</span> <span class="aa">Rosemary Fell.</span></li>
+</ul>
+<p class="exh">C. Answer these questions in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">What are the names of the two women characters in the story?</span> <span class="aa">Rosemary Fell and Miss Smith.</span></li>
+<li><span class="qq">What kind of a relationship do Rosemary and Philip share?</span> <span class="aa">Fond but unequal. He treats her like a child, and her comfort rests on his approval.</span></li>
+<li><span class="qq">How does Philip react towards Miss Smith?</span> <span class="aa">He is startled to find her in the house, and he calls her astonishingly pretty, which ends the visit.</span></li>
+<li><span class="qq">Who was Miss Smith? Why did Rosemary send her back?</span> <span class="aa">A poor girl who asked the price of a cup of tea. Rosemary sent her back out of jealousy after Philip praised her looks.</span></li>
+<li><span class="qq">Why did Philip disapprove of Rosemary's decision to keep Miss Smith with them?</span> <span class="aa">A stranger in the house seemed wrong to him, and his remark about her beauty stirred Rosemary's jealousy.</span></li>
+</ul>
+<p class="exh">D. Answer these questions briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">Write a brief character sketch of Rosemary Fell.</span> <span class="aa">Rich, fashionable, not exactly beautiful, and in love with the idea of herself. She shops in expensive antique stores, dreams of being a rescuer, and is kind only when it makes her look good. At the end she needs Philip to tell her she is pretty.</span></li>
+<li><span class="qq">Describe Rosemary's encounter with Miss Smith.</span> <span class="aa">Rosemary steps out of an antique shop into the cold and finds a thin, shabby girl who asks for the price of a cup of tea. She decides this is an adventure, takes her home in her car, feeds her tea and brandy, and then sends her away with money.</span></li>
+<li><span class="qq">How does Katherine Mansfield explore the theme of class difference?</span> <span class="aa">The rich woman can buy anything except real feeling. Miss Smith has no voice in the story and is moved about like an object. Tea, a car and money show the gap, and Rosemary's kindness is revealed as a luxury of the rich.</span></li>
+<li><span class="qq">Why did Rosemary take Miss Smith home?</span> <span class="aa">To act out the picture of herself as a generous lady. The scene felt to her like something out of a Dostoevsky novel, and she wanted to prove to her friends that miracles still happen.</span></li>
+</ul>
+<p class="exh">E. Answer these questions in detail.</p>
+<ul class="qa">
+<li><span class="qq">Examine the various themes Katherine Mansfield explores.</span> <span class="aa">Class difference and the vanity of charity; marriage and a woman's insecurity; consumerism, where things matter more than people; and self-deception, since Rosemary believes her own story until Philip's remark shows her what she really wanted.</span></li>
+<li><span class="qq">Comment on the significance of the title.</span> <span class="aa">The smallest kind act becomes the test of a person. Tea is what the girl asks for and what Rosemary turns into a performance. The title promises warmth and welcome, and the story gives pride instead.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">enamel</span> — a hard, shiny coating on metal; also the decorated box itself</li>
+<li><span class="w">guinea</span> — old British money, one guinea was 21 shillings</li>
+<li><span class="w">antique</span> — very old and valuable</li>
+<li><span class="w">shabby</span> — worn and untidy</li>
+<li><span class="w">frivolous</span> — not serious, silly</li>
+<li><span class="w">exquisite</span> — very beautiful and fine</li>
+<li><span class="w">absurd</span> — silly, ridiculous</li>
+<li><span class="w">charity</span> — kindness, help given to the poor</li>
+<li><span class="w">vanity</span> — too much pride in yourself</li>
+<li><span class="w">patronising</span> — kind in a way that looks down on the other person</li>
+<li><span class="w">astonishment</span> — great surprise</li>
+<li><span class="w">yearning</span> — a strong, sad longing</li>
+</ul>
+
+<h3>2. The Voyage — Bhupen Hazarika</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>An autobiographical account of his journey abroad, which began in <strong>1949</strong>.</li>
+<li>The airport at Guwahati then was <strong>Kanhikuchi Airport</strong>; the air fare from Guwahati to <strong>Dumdum</strong> was <strong>55 rupees</strong>.</li>
+<li>The ship from Colombo to Marseille was <strong>SM Samponio</strong>; the sea voyage was to take <strong>thirteen days</strong>.</li>
+<li>The two places associated with Buddhism that he mentions are <strong>Sarnath and Bodh Gaya</strong>.</li>
+<li>The Sri Lankan <strong>Yakuma Natum</strong> (a Sri Lankan dance) reminded him of Assam's <strong>deodhani</strong> dance (an Assamese folk dance).</li>
+<li>He bought a <strong>Rolleiflex</strong> camera at <strong>Aden</strong>, saw poverty at <strong>Djibouti</strong>, and did not see the pyramids on this journey.</li>
+<li>The two sights at sea: a <strong>star beside the crescent moon</strong>, and <strong>luminous fish</strong> in the water.</li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">What happened when the wheels of the plane had started rolling? <span class="tag">3</span></p>
+<p class="a">Hazarika found that his bag was missing, with his passport and travel papers inside it. The plane was stopped at Kanhikuchi, the bag was brought, and only then did the flight go on to Calcutta. It shows how excited he was on his first journey abroad, and how near it came to ending before it began.</p>
+<p class="q">Name the two places associated with Buddhism that he mentions. <span class="tag">2</span></p>
+<p class="a">Sarnath and Bodh Gaya.</p>
+<p class="q">What does the journey give him, beyond the places he sees? <span class="tag">5</span></p>
+<p class="a">Three things. First, other countries turn out not to be so strange: the Yakuma Natum dance in Sri Lanka reminds him of Assam's own deodhani dance. Second, he feels more Indian, because his route passes the Buddhist places at Sarnath and Bodh Gaya, so the trip is a pilgrimage as well as a journey. Third, he learns what the world is really like, seeing poverty at Djibouti and strange sights at sea. He sails to America, but the account is really about finding out where he comes from.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. State whether these statements are True or False.</p>
+<ul class="qa">
+<li><span class="qq">Bhupen Hazarika had brought his Rolleiflex from home.</span> <span class="aa">False. He bought it at Aden.</span></li>
+<li><span class="qq">The sight of the Egyptian pyramids enthralled Bhupen Hazarika.</span> <span class="aa">False. He did not see the pyramids on this journey.</span></li>
+<li><span class="qq">Bhupen Hazarika's companion on the flight from Guwahati to Dumdum was Bhaben Das.</span> <span class="aa">True.</span></li>
+<li><span class="qq">Bhupen Hazarika had a weakness for Kalmou saak.</span> <span class="aa">True.</span></li>
+</ul>
+<p class="exh">B. Answer in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">What was the name of the airport situated in Guwahati in 1949?</span> <span class="aa">Kanhikuchi Airport.</span></li>
+<li><span class="qq">Who was the Governor of Assam during the inauguration of the airport in Guwahati?</span> <span class="aa">The book names him in the chapter; keep the name from your copy here.</span></li>
+<li><span class="qq">How much was the air fare from Guwahati to Dumdum in 1949?</span> <span class="aa">55 rupees.</span></li>
+<li><span class="qq">In which country is the 'Temple of the Tooth Relic' located?</span> <span class="aa">Sri Lanka.</span></li>
+<li><span class="qq">What type of leave did Hazarika avail when he came to the source of the river?</span> <span class="aa">Study leave.</span></li>
+</ul>
+<p class="exh">C. Answer in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">Name the two locations that Bhupen Hazarika reminisces about.</span> <span class="aa">Sri Lanka, and Assam back home.</span></li>
+<li><span class="qq">What did Hazarika consider to be his only aim?</span> <span class="aa">To see the world and to study music abroad.</span></li>
+<li><span class="qq">The ship set sail later than the scheduled time. How late was the ship?</span> <span class="aa">Thirteen days of voyage were planned, and the sailing was delayed; the chapter gives the delay on the day of departure.</span></li>
+<li><span class="qq">Name the two places associated with Buddhism mentioned by Hazarika.</span> <span class="aa">Sarnath and Bodh Gaya.</span></li>
+<li><span class="qq">Which two Indian states associated with dances, other than Assam, are mentioned?</span> <span class="aa">The chapter names them in the Sri Lanka passage; note them from your copy.</span></li>
+</ul>
+<p class="exh">D. Answer briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">Write a brief account of Hazarika's stopover in Sri Lanka.</span> <span class="aa">He saw the Yakuma Natum, a demon dance, in Kandy, and it reminded him of Assam's deodhani dance. He also visited a Sri Lankan family home and felt how closely two cultures can rhyme.</span></li>
+<li><span class="qq">Briefly present your view about Hazarika's experience of visiting a Sri Lankan family home.</span> <span class="aa">He is treated as a guest and watches ordinary family life. The visit shows him that hospitality and culture cross borders, and it makes his own home feel closer, not further away.</span></li>
+<li><span class="qq">Present your views on the food and flavours mentioned in 'The Voyage'.</span> <span class="aa">He remembers what he ate and what he missed. Food carries memory: a taste takes him back to Assam, so the journey abroad keeps pointing home.</span></li>
+<li><span class="qq">How does Hazarika recount his feeling about being an Indian as he moves forward?</span> <span class="aa">It grows. At the Buddhist sites and in the Sri Lankan dance he sees India's links with the rest of Asia, and he feels more Indian the further he goes.</span></li>
+</ul>
+<p class="exh">E. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">Present an overview of Hazarika's experience during his journey abroad.</span> <span class="aa">The missing bag at Kanhikuchi, the flight to Dumdum, the Sri Lanka stop, the thirteen-day sea voyage on SM Samponio, Djibouti and its poverty, the star beside the crescent moon, the phosphorescent fish, and a camera bought at Aden. Every stage adds to his sense of the world and of home.</span></li>
+<li><span class="qq">'Not merely an account of a journey; a narrative about the convergence of cultures.' Comment.</span> <span class="aa">The Yakuma Natum echoes the deodhani dance, the Buddhist sites link India and Asia, and food and family life travel with him. He shows culture as something shared across borders, so the voyage is a meeting of cultures as much as a passage to America.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">voyage</span> — a long journey, usually by sea</li>
+<li><span class="w">fare</span> — the money you pay for a journey</li>
+<li><span class="w">passport</span> — an official book that lets you travel to other countries</li>
+<li><span class="w">deodhani</span> — an Assamese folk dance</li>
+<li><span class="w">kinship</span> — a feeling of closeness, as if you were family</li>
+<li><span class="w">phosphorescent</span> — giving out light in the dark</li>
+<li><span class="w">crescent</span> — the curved shape of a new moon</li>
+<li><span class="w">Rolleiflex</span> — a well-known camera of that time</li>
+<li><span class="w">poverty</span> — the state of being very poor</li>
+<li><span class="w">pilgrimage</span> — a journey to a holy place</li>
+<li><span class="w">indirect route</span> — a longer way round, not the straight one</li>
+<li><span class="w">Dumdum</span> — the old name of the airport at Calcutta</li>
+</ul>
+
+<h3>3. The Verger — W. Somerset Maugham</h3>
+<h4>Fact bank</h4>
+<ul>
+<li><strong>Albert Edward Foreman</strong> was verger (church caretaker) of <strong>St Peter's, Neville Square</strong>, for <strong>sixteen years</strong>.</li>
+<li>Before that he was in domestic service: <strong>page-boy, then footman, then butler</strong>.</li>
+<li>The new vicar (priest) came from the <strong>East End of London</strong>. He praises Foreman's work but cannot accept a verger who cannot read or write.</li>
+<li>The ultimatum: learn to read and write within <strong>three months</strong>, or leave.</li>
+<li>Foreman resigns, notices a long street with no tobacconist, and opens a <strong>tobacconist and newsagent's</strong> shop.</li>
+<li>Within <strong>ten years</strong> he owns <strong>ten shops</strong>, and his bank deposit is a little over <strong>£30,000</strong>.</li>
+<li>His answer to the bank manager: if he could read and write, he would still be <strong>verger of St Peter's</strong>.</li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Describe how Albert Edward lost the job of verger at St Peter's. <span class="tag">5</span></p>
+<p class="a">The new vicar, who had come from the East End of London, called Foreman in and said his work was good. Then he came to the trouble: a verger (a church caretaker) who cannot read or write was, to him, impossible in a church like that. He offered a way out, three months to learn. Foreman was no longer young and had done the job well for sixteen years, so he said he could not. He resigned rather than sit a test he knew he would fail. Everyone stayed polite throughout, and that is what makes it cruel: no one shouts, and a man still loses his living.</p>
+<p class="q">What did Albert Edward do before he became verger? <span class="tag">2</span></p>
+<p class="a">He worked as a servant in big houses. He started as a page-boy, then became a footman, then a butler.</p>
+<p class="q">Bring out the irony of the ending. <span class="tag">5</span></p>
+<p class="a">The church decides that a man who cannot read is not fit to serve it. That same man then shows he has the judgement to build ten shops out of one empty street. The bank manager, who can read and write, is amazed, and asks what he might have become. Foreman's answer is the irony: he would have been exactly what he was, verger of St Peter's, and he valued that more than the money. Maugham is pointing at the belief that reading and worth are the same thing, and at an institution that measures a man by a test rather than by sixteen years of good work.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. State whether these sentences are True or False.</p>
+<ul class="qa">
+<li><span class="qq">Albert Edward was a habitual smoker.</span> <span class="aa">False. He wanted a cigarette only when he was upset.</span></li>
+<li><span class="qq">Albert Edward was very particular about his gowns.</span> <span class="aa">True.</span></li>
+<li><span class="qq">The churchwardens were young men.</span> <span class="aa">False. They were older men.</span></li>
+<li><span class="qq">The verger learnt to read and write only upon entering into business.</span> <span class="aa">False. He learnt only to sign his name, and never became fully literate.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">For how long had the verger been at St Peter's?</span> <span class="aa">Sixteen years.</span></li>
+<li><span class="qq">In the course of how many years did Albert Edward own ten shops?</span> <span class="aa">Ten years.</span></li>
+<li><span class="qq">From where did the new vicar hail?</span> <span class="aa">The East End of London.</span></li>
+<li><span class="qq">How much money did Albert Edward have at the bank?</span> <span class="aa">A little over thirty thousand pounds.</span></li>
+<li><span class="qq">Which brand of cigarettes did the verger want to buy?</span> <span class="aa">The chapter names the brand; note it from your copy.</span></li>
+<li><span class="qq">How much time did the new vicar propose to give the verger to learn reading and writing?</span> <span class="aa">Three months.</span></li>
+</ul>
+<p class="exh">C. Answer these questions in a sentence or two.</p>
+<ul class="qa">
+<li><span class="qq">What did Albert Edward do before he became the verger at St Peter's?</span> <span class="aa">He was a servant in big houses: page-boy, then footman, then butler.</span></li>
+<li><span class="qq">What did the new vicar discover?</span> <span class="aa">That his verger could neither read nor write.</span></li>
+<li><span class="qq">What is the opinion of the verger regarding the new vicar?</span> <span class="aa">That his appointment at St Peter's was a mistake, and that the old vicar was worth ten of him.</span></li>
+<li><span class="qq">What does the bank manager suggest to Albert Edward?</span> <span class="aa">He asks, in wonder, what he might have become if he could read and write. Albert Edward answers that he would still have been verger.</span></li>
+</ul>
+<p class="exh">D. Answer these questions briefly.</p>
+<ul class="qa">
+<li><span class="qq">What was the condition put forth by the new vicar to the verger?</span> <span class="aa">Learn to read and write within three months, or leave the post.</span></li>
+<li><span class="qq">Briefly describe the verger's attitude towards his gowns.</span> <span class="aa">He was very particular about them: spotless, well pressed and worn with pride, because they were the sign of his office.</span></li>
+<li><span class="qq">Explain: 'The vergers of St Peter's, like the Popes of Rome, were there for life'.</span> <span class="aa">It means the post was a lifelong one, and no one expected a verger to be turned out. It makes the new vicar's demand feel like a betrayal.</span></li>
+<li><span class="qq">How did the manager react upon discovering that Mr Foreman could neither read nor write?</span> <span class="aa">With astonishment. He could not believe a man with ten shops could not read, and he wondered aloud what he might have been otherwise.</span></li>
+<li><span class="qq">Briefly describe the career of Albert Edward.</span> <span class="aa">Servant, then verger at St Peter's for sixteen years, then dismissed over his illiteracy, then a tobacconist with ten shops and a fortune in the bank.</span></li>
+</ul>
+<p class="exh">E. Answer these questions in detail.</p>
+<ul class="qa">
+<li><span class="qq">Describe how Albert Edward lost the job of the verger.</span> <span class="aa">The new vicar discovers he cannot read or write, praises his work, and gives him three months to learn or leave. Foreman, too old to sit in a class and too proud to be tested, resigns the post he loves.</span></li>
+<li><span class="qq">Was the discovery a blessing in disguise? Write a persuasive answer.</span> <span class="aa">Argue yes: the church measured him by a test and threw away sixteen good years, and the same man turned the street's empty gap into ten shops. Argue the other side too: he lost the work he loved and would have chosen it over the money.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">verger</span> — a church caretaker</li>
+<li><span class="w">vicar</span> — a priest in charge of a church</li>
+<li><span class="w">illiterate</span> — unable to read or write</li>
+<li><span class="w">ultimatum</span> — a final demand with a deadline</li>
+<li><span class="w">resign</span> — to give up your job</li>
+<li><span class="w">tobacconist</span> — a shop that sells tobacco and cigarettes</li>
+<li><span class="w">newsagent</span> — a shop that sells newspapers</li>
+<li><span class="w">deposit</span> — money kept in a bank</li>
+<li><span class="w">domestic service</span> — work as a servant in a house</li>
+<li><span class="w">footman</span> — a male servant who serves at table</li>
+<li><span class="w">butler</span> — the chief male servant of a house</li>
+<li><span class="w">irony</span> — when the opposite of what you expect happens</li>
+</ul>
+
+<h3>4. The Martyr's Corner — R. K. Narayan</h3>
+<h4>Fact bank</h4>
+<ul>
+<li><strong>Rama</strong> keeps a stall at the corner of <strong>Market Road</strong>, from about <strong>eight to ten every evening</strong>.</li>
+<li>He earns about <strong>ten rupees a night</strong>, some <strong>three hundred rupees a month</strong>.</li>
+<li>He sells <strong>bondas, dosais, chappatis (flat bread, four for an anna, an old coin), hard-boiled duck's eggs and coffee</strong>, with <strong>free chutney</strong>.</li>
+<li>He lives in the <strong>second lane behind the market</strong>, sleeps on the <strong>pyol</strong> (a raised platform outside the house), and his wife counts the takings each night.</li>
+<li>A riot between two political groups turns the market into a battleground: knives, <strong>soda bottles as missiles</strong>, looting, then police firing.</li>
+<li>Young men with badges claim the corner for a <strong>memorial to their leader</strong>, who was killed there.</li>
+<li>Rama moves <strong>two hundred yards</strong> down the road, loses his customers, and ends as a <strong>waiter at Restaurant Kohinoor</strong>.</li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Why did Rama have to move his stall two hundred yards away? <span class="tag">3</span></p>
+<p class="a">After the riot, some young men wearing badges stopped him from setting up at his usual corner. They said the municipality had given the spot to them, because their leader had fallen there when the police fired, and they meant to build a memorial. Rama had no answer to a claim like that. He moved two hundred yards down Market Road, out of sight of the cinema crowd, and his trade never came back.</p>
+<p class="q">Why did Rama's stall do so well? <span class="tag">3</span></p>
+<p class="a">The place did most of the work. The corner caught the cinema crowd and the pavement trade: boot-polish boys, beggars, women selling grass, jutka-drivers (cart drivers). He kept his prices low, let people look at the food before they bought, gave chutney free, and kept the policemen and the health inspectors happy with the odd packet. Under all that was hard work: up at three or four in the morning, cooking all day, on his feet until ten at night.</p>
+<p class="q">Comment on the significance of the title. <span class="tag">5</span></p>
+<p class="a">The corner becomes a martyr's corner twice over. Officially it is named after the political leader who died there, and his memorial takes the space. But the real sufferer in the story is Rama. His living dies on that same pavement: he loses his customers, then his earnings, and at last his name as a hotel owner, ending as a waiter in another man's restaurant. The title's irony is that public grief for a dead leader is allowed to take the ground where a living man fed his family. Narayan never says this out loud, which is why the last line lands so hard.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. State whether these sentences are True or False.</p>
+<ul class="qa">
+<li><span class="qq">Rama liked serving women.</span> <span class="aa">False. Their loud voices got on his nerves.</span></li>
+<li><span class="qq">Rama lived in a lane behind the market.</span> <span class="aa">True.</span></li>
+<li><span class="qq">Soda bottles were used as missiles during the riot.</span> <span class="aa">True.</span></li>
+<li><span class="qq">Rama came in time to catch the cinema crowd coming out after the night show.</span> <span class="aa">True.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">What did Rama give free with every item?</span> <span class="aa">Chutney.</span></li>
+<li><span class="qq">Whose arm searched for the perfect duck's egg?</span> <span class="aa">The wrestler's.</span></li>
+<li><span class="qq">Where did Rama sleep?</span> <span class="aa">On the pyol.</span></li>
+<li><span class="qq">How much did four chappatis cost?</span> <span class="aa">One anna.</span></li>
+<li><span class="qq">Where did Rama work as a waiter?</span> <span class="aa">Restaurant Kohinoor.</span></li>
+</ul>
+<p class="exh">C. Answer these questions in a sentence or two.</p>
+<ul class="qa">
+<li><span class="qq">At what time did Rama wake up every day?</span> <span class="aa">When the cock in the next house crowed, sometimes as early as three in the morning.</span></li>
+<li><span class="qq">What did Rama sell?</span> <span class="aa">Bondas, dosais, chappatis, hard-boiled duck's eggs and coffee.</span></li>
+<li><span class="qq">Who were Rama's customers?</span> <span class="aa">The cinema crowd, boot-polish boys, a blind beggar, grass-selling women and jutka-drivers.</span></li>
+<li><span class="qq">Why did the riot break out?</span> <span class="aa">A political quarrel between two groups turned into a free-for-all.</span></li>
+</ul>
+<p class="exh">D. Answer these questions briefly.</p>
+<ul class="qa">
+<li><span class="qq">Why did Rama's customers like him?</span> <span class="aa">For his low prices, for letting them look at the food before buying, for the free chutney, and for his good humour.</span></li>
+<li><span class="qq">Briefly describe Rama's attitude towards the boot-polish boys.</span> <span class="aa">He felt for them. He wished people would not haggle with them, so they could afford more food.</span></li>
+<li><span class="qq">Why did Rama have to move his stall two hundred yards away?</span> <span class="aa">Young men with badges claimed the corner for a memorial to their leader, who was killed there in the police firing.</span></li>
+<li><span class="qq">What did Rama's wife do upon his arrival at night?</span> <span class="aa">She took his load, pulled out his cloth bag of cash, and counted the takings.</span></li>
+</ul>
+<p class="exh">E. Answer these questions in detail.</p>
+<ul class="qa">
+<li><span class="qq">Describe how Rama's business was finished.</span> <span class="aa">After the riot the corner is taken for a memorial. He moves two hundred yards, loses the cinema crowd, sells less, eats his own stock, and one night tells his wife the business is over. He ends as a waiter.</span></li>
+<li><span class="qq">Has Narayan depicted many aspects of typical Indian life? Write a persuasive answer.</span> <span class="aa">Argue yes: the pavement economy, the policeman and the health inspector kept sweet with a packet, the family counting cash at night, the political riot that swallows a small man's living. The story is local and universal at once.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">martyr</span> — a person who dies for a cause</li>
+<li><span class="w">vendor</span> — a person who sells things</li>
+<li><span class="w">stall</span> — a small open shop, often on a pavement</li>
+<li><span class="w">pyol</span> — a raised platform outside a house</li>
+<li><span class="w">anna</span> — an old Indian coin</li>
+<li><span class="w">chutney</span> — a spicy sauce</li>
+<li><span class="w">bonda</span> — a fried snack</li>
+<li><span class="w">dosai</span> — a thin South Indian pancake</li>
+<li><span class="w">chappati</span> — a flat bread</li>
+<li><span class="w">jutka</span> — a small horse-drawn cart</li>
+<li><span class="w">memorial</span> — a stone or statue in memory of someone</li>
+<li><span class="w">faction</span> — a small group inside a larger one, often quarrelling</li>
+<li><span class="w">missile</span> — something thrown as a weapon</li>
+<li><span class="w">earnings</span> — the money you make</li>
+<li><span class="w">dwindling</span> — getting smaller</li>
+<li><span class="w">reminisce</span> — to remember the past with pleasure</li>
+</ul>
+
+<h3>5. Bina Kutir — Saurav Kumar Chaliha</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>A first-person narrator hunting for a rented house in <strong>Guwahati</strong>, in a lane of new concrete buildings.</li>
+<li>He finds a single old <strong>Assam-type house</strong> with a <strong>bina</strong> flower plant, and names it <strong>Bina Kutir</strong>. It is not the house's real name.</li>
+<li>His information comes from a <strong>young man at the stationery shop</strong>, who offers him a place in <strong>Lachit Nagar</strong> instead.</li>
+<li>The family he reconstructs: a <strong>Sanskrit teacher</strong>, an elder son who becomes a <strong>professor</strong>, a younger son who studies <strong>medicine at Dibrugarh</strong> and marries <strong>Rehana</strong>, and a daughter he decides to call <strong>Bina</strong>.</li>
+<li>Other facts the narrator picks up: <strong>Mr Mehta's office in Calcutta</strong>, <strong>Brajen Kalita</strong> the PWD overseer, places named <strong>Pasighat and Aizawl</strong>, a <strong>Glaxo</strong> shipment, and classes shifted to <strong>Bishnuram High School</strong> for six months because the school was taken over by the military.</li>
+<li>He tilts a <strong>Coca-Cola bottle</strong> and the dregs show him "pictures" of the past.</li>
+<li>The truth at the end: the brothers are in a property dispute. The professor writes textbooks and wants a <strong>press</strong>; the doctor wants a <strong>huge RCC building</strong> to rent out.</li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Comment on the significance of the title. <span class="tag">5</span></p>
+<p class="a">Bina Kutir is a name the narrator makes up. The house has a bina plant in front, and it is a small cottage, so he supplies both halves of the name himself, and the story is about that act of making up. The name carries everything the lane has lost: bina suggests something flowering and lovely, and kutir means a small, simple home. Beside the concrete buildings, with their iron rods and every square foot turned into money, 'Bina Kutir' is the old Guwahati he wants to find. And because the name is his and not the house's, the title warns you that what follows is imagination, which the ending proves.</p>
+<p class="q">How much of the characterisation in the story is the narrator's speculation? <span class="tag">3</span></p>
+<p class="a">Almost all of it. The shopkeeper gives him only scraps: a family lived there, the father taught Sanskrit, one son taught, one studied medicine, a daughter married. Everything else, the names Bina and Rehana, the talk in the backyard, the quarrel over the younger son's marriage, the family's scorn for money, is the narrator's own invention. That is the story's trick. He builds a whole world out of a bottle of Coca-Cola and a few sentences, and the ending, a fight over property, breaks it up.</p>
+<p class="q">What does the story say about the growth of the city? <span class="tag">3</span></p>
+<p class="a">That it is happening fast and with no sentiment. Old Assam-type houses with grass in front are being pulled down for tall concrete buildings, godowns (storehouses) and shops, and every square foot is made to earn. The lane is loud with diesel trucks, rickshaws and push-carts. The narrator's longing for the past is real, but it has no power. And the two brothers at the end, one wanting a press and one a concrete block, show that even the family he made up has joined the race for money.</p>
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. State whether these sentences are True or False.</p>
+<ul class="qa">
+<li><span class="qq">Bina Kutir is an RCC building.</span> <span class="aa">False. It is an old Assam-type house.</span></li>
+<li><span class="qq">Rehana is the name of the daughter.</span> <span class="aa">False. Rehana is the younger son's wife; the daughter is imagined as Bina.</span></li>
+<li><span class="qq">The narrator sips Coca-Cola.</span> <span class="aa">True.</span></li>
+<li><span class="qq">The young man is preparing for an Economics exam.</span> <span class="aa">The book's answer key decides this one; the narrator only says the young man plans to appear as a private candidate.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Which car brand is mentioned in the story?</span> <span class="aa">Ford.</span></li>
+<li><span class="qq">Mr Mehta's office is located in which city?</span> <span class="aa">Calcutta.</span></li>
+<li><span class="qq">Which alternative location was offered to the narrator?</span> <span class="aa">Lachit Nagar.</span></li>
+<li><span class="qq">Where does the younger son go to pursue medical studies?</span> <span class="aa">Dibrugarh.</span></li>
+<li><span class="qq">Who is Brajen Kalita?</span> <span class="aa">A PWD overseer.</span></li>
+</ul>
+<p class="exh">C. Answer these questions in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">Name the places from Arunachal Pradesh and Mizoram mentioned in the story.</span> <span class="aa">Pasighat and Aizawl.</span></li>
+<li><span class="qq">What is the name of the younger son's wife, and where are they seen talking?</span> <span class="aa">Rehana, in the backyard.</span></li>
+<li><span class="qq">Who enquired about the monthly shipment of a product, and what was it?</span> <span class="aa">A couple, about a shipment of Glaxo.</span></li>
+<li><span class="qq">To which school were classes shifted for six months, and why?</span> <span class="aa">Bishnuram High School, because the school was taken over by the military.</span></li>
+<li><span class="qq">What did the girl go to watch when it passed by the gate?</span> <span class="aa">A horse-driven carriage with film posters, with a band playing.</span></li>
+</ul>
+<p class="exh">D. Answer these questions briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">What is your impression of the neighbourhood where Bina Kutir is located?</span> <span class="aa">Crowded and noisy. Tall concrete buildings are going up on every side, every bit of ground is used, and the lane is full of trucks, rickshaws and push-carts.</span></li>
+<li><span class="qq">What does the presence of trade and commercial establishments signify about the growth of city life?</span> <span class="aa">That money decides how the city grows. Old homes with grass in front are replaced by shops, godowns and flats built to earn rent.</span></li>
+<li><span class="qq">How does the narrator use the Coca-Cola bottle to help his imagination?</span> <span class="aa">He tilts the bottle and looks into what is left at the bottom. The dark dregs seem to show him pictures of the family that once lived in the house.</span></li>
+<li><span class="qq">What plans do the two sons have for commercial growth?</span> <span class="aa">The elder, a professor, wants to open a press. The younger, a doctor, wants to pull the house down and build a big concrete block to rent out.</span></li>
+</ul>
+<p class="exh">E. Answer these questions in detail.</p>
+<ul class="qa">
+<li><span class="qq">Comment on the significance of the title.</span> <span class="aa">It is not the house's real name. The narrator invents it from the bina plant and the small cottage, and the name holds everything the lane has lost: something flowering, something simple, something not for sale.</span></li>
+<li><span class="qq">How much of the characterisation is the narrator's speculation?</span> <span class="aa">Almost all of it. The shopkeeper gives a few facts, and the narrator supplies the names, the talk in the backyard and the family's scorn for money. The ending, a fight over property, shows how wrong he was.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">kutir</span> — a small cottage (Assamese)</li>
+<li><span class="w">bina</span> — a flowering plant; also half of the invented name</li>
+<li><span class="w">Assam-type house</span> — a traditional Assamese house with a sloping tin roof</li>
+<li><span class="w">RCC</span> — reinforced cement concrete, a strong building material</li>
+<li><span class="w">speculation</span> — guessing about something you do not know</li>
+<li><span class="w">narrator</span> — the person telling the story</li>
+<li><span class="w">urbanisation</span> — the growth of towns and city life</li>
+<li><span class="w">godown</span> — a storehouse</li>
+<li><span class="w">veranda</span> — a covered area outside a room</li>
+<li><span class="w">cacophony</span> — a loud, harsh mix of noises</li>
+<li><span class="w">dregs</span> — the last drops left at the bottom of a bottle</li>
+<li><span class="w">rift</span> — a break in a relationship</li>
+<li><span class="w">PWD</span> — Public Works Department, the government body that builds roads and buildings</li>
+<li><span class="w">overseer</span> — a supervisor</li>
+</ul>
+
+</section>
+
+<section id="poetry">
+<h2><span class="num">Section 3</span>Poetry · 15 marks</h2>
+<p class="lead">Six poems. Q5 is five one-mark answers and Q6 is two-mark answers, so again: names, forms and single facts first. Q8 is a half-mark word meaning, usually a word lifted from one of these poems.</p>
+
+<h3>6. Ozymandias of Egypt — P. B. Shelley</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>A <strong>sonnet</strong>: fourteen lines, in the Petrarchan shape.</li>
+<li>First published in <strong>The Examiner</strong> in <strong>1818</strong>.</li>
+<li>The speaker meets a <strong>traveller from an antique land</strong>.</li>
+<li>In the desert: <strong>two vast trunkless legs of stone</strong>, a <strong>shattered visage</strong> half sunk in the sand, a <strong>sneer of cold command</strong>, and a pedestal with the inscription.</li>
+<li>The inscription: <strong>"My name is Ozymandias, king of kings: / Look on my works, ye Mighty, and despair!"</strong></li>
+<li>Nothing else remains: <strong>"the lone and level sands stretch far away."</strong></li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Bring out the central idea of the poem. <span class="tag">5</span></p>
+<p class="a">That power and pride do not last, and time is the only real king. Ozymandias built an empire and had himself carved like a god, with a face of cold command and a dare to every other ruler to despair at his works. What is left is two legs, a broken face and the words on the base, and the words now sound like a joke, because the works are gone and sand has covered everything. Shelley's irony is exact: the boast is kept alive only by the ruin it was meant to prevent. The sculpture outlives the king, but only as evidence against him.</p>
+<p class="q">What is the only thing remaining in the vast desert? <span class="tag">2</span></p>
+<p class="a">The two legs of stone with no body above them, the broken face half sunk in the sand, and the base with the words carved on it. Around them, nothing but flat, empty sand.</p>
+<p class="q">What type of poem is it, and what does the traveller's account add? <span class="tag">1–2</span></p>
+<p class="a">It is a sonnet (a fourteen-line poem). The traveller's account puts the whole scene at second hand: the speaker never sees the statue himself, and we get it as a story carried out of the desert, which makes the ruin sound like rumour as much as history.</p>
+
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. Answer in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Which king is referred to in the poem?</span> <span class="aa">Ramesses II.</span></li>
+<li><span class="qq">What type of a poem is 'Ozymandias of Egypt'?</span> <span class="aa">A sonnet.</span></li>
+<li><span class="qq">Who is the speaker in the poem?</span> <span class="aa">A traveller who met someone from an old land.</span></li>
+<li><span class="qq">Who tells the poet about the shattered statue?</span> <span class="aa">The traveller.</span></li>
+<li><span class="qq">Name the collection of poetry in which it got first published.</span> <span class="aa">It first appeared in The Examiner in 1818.</span></li>
+</ul>
+<p class="exh">B. Answer in a few words.</p>
+<ul class="qa">
+<li><span class="qq">What is the rhyme scheme of the poem?</span> <span class="aa">It varies, as in a Petrarchan sonnet: ABAB ACDC EDE FEF, with the lines running on.</span></li>
+<li><span class="qq">What is ironic about the inscription on the pedestal?</span> <span class="aa">It dares other kings to despair at his works, and there are no works left, only sand.</span></li>
+<li><span class="qq">What is the only thing remaining in the vast desert?</span> <span class="aa">Two trunkless legs, a broken face, and the pedestal with the words.</span></li>
+<li><span class="qq">Who was Ozymandias?</span> <span class="aa">A proud Egyptian king, another name for Ramesses II.</span></li>
+<li><span class="qq">What quality of Ozymandias does the narrator represent?</span> <span class="aa">Pride and cold command: a face that sneers at everyone under it.</span></li>
+</ul>
+<p class="exh">C. Answer briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">Write a brief note on the theme of the transience of power.</span> <span class="aa">Power looks permanent and is not. The king's boast is carved in stone, and stone itself is broken and buried. Time outlasts every ruler.</span></li>
+<li><span class="qq">'The hand that mocked them, and the heart that fed'. Whose hand and heart?</span> <span class="aa">The sculptor's hand, which copied the passions on the face, and the king's heart, which fed those passions.</span></li>
+<li><span class="qq">How does the poet describe the expression on Ozymandias's face?</span> <span class="aa">A frown, a wrinkled lip, and a sneer of cold command.</span></li>
+</ul>
+<p class="exh">D. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">Bring out the central idea of the poem.</span> <span class="aa">Human power and pride do not last. Art keeps the king's face alive, but only as a ruin, and the boast now sounds like a joke against the man who made it.</span></li>
+<li><span class="qq">Identify the figures of speech in the poem.</span> <span class="aa">Irony in the inscription; personification in the sneer and the 'hand that mocked'; metaphor in 'the heart that fed'; alliteration in 'lone and level sands'; and the whole poem is a frame, a story told by a traveller.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">Ozymandias</span> — another name for the Egyptian king Ramesses II</li>
+<li><span class="w">antique land</span> — a very old country</li>
+<li><span class="w">trunkless</span> — with no body above the legs</li>
+<li><span class="w">visage</span> — face</li>
+<li><span class="w">shattered</span> — broken into pieces</li>
+<li><span class="w">sneer</span> — a mocking, unkind look</li>
+<li><span class="w">cold command</span> — giving orders with no feeling</li>
+<li><span class="w">pedestal</span> — the base a statue stands on</li>
+<li><span class="w">inscription</span> — words carved on stone</li>
+<li><span class="w">despair</span> — to lose all hope</li>
+<li><span class="w">colossal</span> — huge</li>
+<li><span class="w">wreck</span> — a ruined, broken thing</li>
+<li><span class="w">decay</span> — to rot and fall apart</li>
+</ul>
+
+<h3>7. Because I Could Not Stop for Death — Emily Dickinson</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>Death is a <strong>courteous gentleman</strong> who stops for the speaker in a <strong>carriage</strong>. <strong>Immortality</strong> rides with them.</li>
+<li>He "kindly stopped" for her, and the carriage "drove slowly", with "no haste".</li>
+<li>They pass a <strong>School</strong> where children strove at recess, the <strong>Fields of Gazing Grain</strong>, and the <strong>Setting Sun</strong>.</li>
+<li>Her clothing: a <strong>gossamer gown</strong> (thin, light cloth) and a <strong>tippet of tulle</strong> (a small cape of fine net cloth).</li>
+<li>They pause before a <strong>House that seemed a swelling of the ground</strong>, the grave.</li>
+<li>Then: <strong>"Since then – 'tis Centuries – and yet / Feels shorter than the Day"</strong>, and the horses' heads turn <strong>toward Eternity</strong>.</li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Why does Dickinson describe death as kind and civil? <span class="tag">2</span></p>
+<p class="a">Because he acts like a polite gentleman caller, not like something to fear. He 'kindly stopped' for her, he drives slowly, and she has 'put away' her work and her play to go with him. Death here is a courtesy visit, and that is exactly what makes the poem strange and a little chilling.</p>
+<p class="q">What do the School, the Gazing Grain and the Setting Sun stand for? <span class="tag">2</span></p>
+<p class="a">The three stages of a life. The school is childhood, the gazing grain is grown-up life and harvest, and the setting sun is old age and the end of the day. The carriage passes all three, the way a life does, and then reaches the grave and eternity.</p>
+<p class="q">How does the poem treat death, and what is its central idea? <span class="tag">5</span></p>
+<p class="a">Death is a journey, not an end. The speaker had no time to stop for death, so death stops for her, politely, and takes her for a drive, with Immortality sitting beside them. The drive is slow and the view is ordinary life: children playing, a field of grain, a sunset. Then the carriage stops at a house that is really a grave, and the poem steps outside time: centuries feel shorter than the day she first understood where the horses were going. Dickinson's idea is that dying is a change of address, and that eternity is entered quietly, from inside an ordinary day.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Which country does Emily Dickinson belong to?</span> <span class="aa">America.</span></li>
+<li><span class="qq">What is the 'House' referred to in the fourth stanza?</span> <span class="aa">The grave.</span></li>
+<li><span class="qq">What does the word 'immortality' mean?</span> <span class="aa">Living for ever.</span></li>
+<li><span class="qq">Where does the carriage stop?</span> <span class="aa">Before the house in the ground, the grave.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">Describe the scenes the speaker passes on the ride.</span> <span class="aa">A school where children played at break, fields of gazing grain, and the setting sun.</span></li>
+<li><span class="qq">Which words are used to describe Death?</span> <span class="aa">Kind and civil; he drove slowly and knew no haste.</span></li>
+<li><span class="qq">What is symbolic about the Carriage?</span> <span class="aa">It is the journey from life to eternity, taken slowly and without fear.</span></li>
+<li><span class="qq">Why does Dickinson describe death as kind and civil?</span> <span class="aa">Because he behaves like a polite gentleman caller, not like something to fear.</span></li>
+<li><span class="qq">What is the role of 'immortality' in the poem?</span> <span class="aa">Immortality rides along, so death is shown as a step into endless life, not an end.</span></li>
+</ul>
+<p class="exh">C. Answer these questions briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">What is the significance of the 'Setting Sun'?</span> <span class="aa">It is the end of the day and the end of life, the last stage before the grave.</span></li>
+<li><span class="qq">How does Dickinson indicate the impression of the grave?</span> <span class="aa">As a house that seems a swelling of the ground, with its roof hardly visible.</span></li>
+<li><span class="qq">What is the main idea of the poem?</span> <span class="aa">Death is a quiet journey, and eternity begins inside an ordinary day.</span></li>
+</ul>
+<p class="exh">D. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">Comment on the significance of the title.</span> <span class="aa">The title says she had no time for death, so death came for her instead. It sets the whole tone: unhurried, courteous, and strange.</span></li>
+<li><span class="qq">How is Death personified?</span> <span class="aa">As a driver and a suitor who stops for her, drives slowly, and takes her away with good manners.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">immortality</span> — living for ever</li>
+<li><span class="w">carriage</span> — a horse-drawn vehicle</li>
+<li><span class="w">civility</span> — politeness</li>
+<li><span class="w">haste</span> — hurry</li>
+<li><span class="w">strove</span> — struggled, tried hard</li>
+<li><span class="w">recess</span> — a break in the school day</li>
+<li><span class="w">gazing</span> — looking steadily</li>
+<li><span class="w">grain</span> — corn or wheat</li>
+<li><span class="w">dews</span> — small drops of water on the grass in the morning</li>
+<li><span class="w">gossamer</span> — thin, light cloth</li>
+<li><span class="w">tippet</span> — a small cape or scarf</li>
+<li><span class="w">tulle</span> — fine net cloth</li>
+<li><span class="w">surmised</span> — guessed</li>
+<li><span class="w">eternity</span> — time with no end</li>
+</ul>
+
+<h3>8. Strange Meeting — Wilfred Owen</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>Written in <strong>1918</strong>, published in <strong>1920</strong>.</li>
+<li>The speaker says <strong>"It seemed that out of battle I escaped / Down some profound dull tunnel"</strong>, into a hellish underworld.</li>
+<li>There he meets a soldier he has killed: <strong>"I am the enemy you killed, my friend."</strong></li>
+<li>The dead man speaks of <strong>"the pity of war"</strong> and of <strong>"the truth untold"</strong>.</li>
+<li>The poem ends <strong>"Let us sleep now"</strong>.</li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">What does the speaker discover in the underworld? <span class="tag">2</span></p>
+<p class="a">That the man who greets him is the enemy he killed the day before, and that the man he killed could have been a friend. He also learns what the dead know and the living cannot be told: the pity of war.</p>
+<p class="q">What is "strange" about the meeting? <span class="tag">2</span></p>
+<p class="a">Two enemies meet as friends, and only after death. It is strange because it comes too late, in hell, and because each man sees himself in the other.</p>
+<p class="q">How does Owen use the underworld to explore the horrors of war? <span class="tag">5</span></p>
+<p class="a">He makes hell a tunnel dug by the war, not a place of fire, so the horror is the war itself and what it does to the men in it. In this underworld rank, enemy and heroism all fall away, and the dead speak plainly, which is the one thing they could not do alive: the truth about war is 'the pity of war'. The killer is greeted as a friend, so the poem takes away the idea of a fair or right enemy. Owen's hell is the moment when both men see they were the same, and that one killed the other for nothing.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Who is the speaker in 'Strange Meeting'?</span> <span class="aa">A soldier who has escaped from battle.</span></li>
+<li><span class="qq">When did the speaker realise that he was in hell?</span> <span class="aa">When the man he met told him so.</span></li>
+<li><span class="qq">What does the poet mean by 'chariot wheels'?</span> <span class="aa">The wheels of war, which grind men down.</span></li>
+<li><span class="qq">What does the speaker discover in the underworld?</span> <span class="aa">That the man he meets is the enemy he killed.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">What do you mean by war poetry?</span> <span class="aa">Poems written out of war, showing what it does to soldiers rather than glorifying it.</span></li>
+<li><span class="qq">What poetic devices does Owen often use?</span> <span class="aa">Half rhyme, alliteration, irony, and images of tunnels and hell.</span></li>
+<li><span class="qq">Why is the meeting between the two soldiers called 'strange'?</span> <span class="aa">Because enemies meet as friends, and only after death.</span></li>
+<li><span class="qq">What does the poet mean by 'titanic wars'?</span> <span class="aa">Wars on a giant scale, which destroy whole generations.</span></li>
+<li><span class="qq">'Let us sleep now.' What does sleep signify?</span> <span class="aa">Rest after suffering, and the only peace war allows.</span></li>
+</ul>
+<p class="exh">C. Answer these questions briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">What is the significance of the title?</span> <span class="aa">Two men who would have killed each other meet in death and speak the truth. The meeting is strange because it comes too late.</span></li>
+<li><span class="qq">Write a brief note on Owen's underworld.</span> <span class="aa">Hell is a tunnel dug by the war. There is no fire, only the recognition of what the living will not admit.</span></li>
+<li><span class="qq">What is the significance of the last two lines?</span> <span class="aa">'I parried; but my hands were loath and cold. Let us sleep now' shows the killer has no wish to fight and only wants rest. It ends the poem in pity, not glory.</span></li>
+<li><span class="qq">How does the poem challenge the old view of war as noble?</span> <span class="aa">The hero's reward is a hole in the ground, and the enemy turns out to be a man like himself. There is no honour, only waste.</span></li>
+</ul>
+<p class="exh">D. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">Bring out the central idea of 'Strange Meeting'.</span> <span class="aa">The pity of war. Two men who were set against each other discover they were the same, and the discovery comes only after one has killed the other.</span></li>
+<li><span class="qq">How does the poet portray the hopelessness of war in the given lines?</span> <span class="aa">The dead man says that whatever hope the living have was his life too, and he hunted the wildest beauty in the world and found only this. Hope is wasted, and the ending is sleep.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">profound</span> — very deep</li>
+<li><span class="w">tunnel</span> — an underground passage</li>
+<li><span class="w">groined</span> — built with curved arches</li>
+<li><span class="w">sullen</span> — silently bad-tempered; gloomy</li>
+<li><span class="w">wreck</span> — a ruined, broken thing</li>
+<li><span class="w">quivering</span> — trembling</li>
+<li><span class="w">clogged</span> — blocked, choked up</li>
+<li><span class="w">piteous</span> — full of pity; causing pity</li>
+<li><span class="w">titanic</span> — giant, huge</li>
+<li><span class="w">futility</span> — uselessness, doing something for nothing</li>
+<li><span class="w">untold</span> — not told</li>
+<li><span class="w">enemy</span> — the man on the other side of the war</li>
+</ul>
+
+<h3>9. The Solitude of Alexander Selkirk — William Cowper</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>Based on <strong>Alexander Selkirk</strong>, a Scottish sailor marooned alone on the island of <strong>Juan Fernández</strong>, whose story fed Defoe's <em>Robinson Crusoe</em>.</li>
+<li>The opening: <strong>"I am monarch of all I survey, / My right there is none to dispute."</strong></li>
+<li>He is <strong>"sole lord"</strong> of the isle, with fields and flocks and no one to share them.</li>
+<li>The island never heard <strong>"the sound of the church-going bell"</strong>.</li>
+<li>The turn: <strong>"O Solitude! where are the charms / That sages have seen in thy face?"</strong></li>
+<li>Then the mind escapes back to human company, and returns: <strong>"How fleet is a glance of the mind!"</strong></li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">What does the poem say about solitude? <span class="tag">5</span></p>
+<p class="a">That the pretty idea of solitude falls apart when it is forced on a man. Philosophers praise being alone, but Selkirk is not a philosopher. He is a castaway, and his kingdom is a prison. He has plenty of everything except company, and plenty with no one to share it is worth nothing. The cruellest part is the mind's habit of escape: it carries him back among people for a moment and then drops him on the island again, so each time the loneliness is worse. The poem tests the line 'monarch of all I survey' and finds it empty.</p>
+<p class="q">Why does Selkirk call himself a monarch? <span class="tag">2</span></p>
+<p class="a">Because he is the only person on the island, so no one can argue with his rule. The word is a joke: he is king of nothing worth having, with no people and no one to talk to.</p>
+<p class="q">What does "the sound of the church-going bell" represent? <span class="tag">2</span></p>
+<p class="a">People living together: worship, neighbours, the shared life of a village. The island has never heard it, and that silence shows how alone he is.</p>
+
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Who was Alexander Selkirk?</span> <span class="aa">A Scottish sailor.</span></li>
+<li><span class="qq">What kind of an island was Selkirk marooned on?</span> <span class="aa">A lonely, uninhabited island, Juan Fernandez.</span></li>
+<li><span class="qq">Does Selkirk regret his decision of living in solitude?</span> <span class="aa">Yes, he finds it empty and painful.</span></li>
+<li><span class="qq">For how many years was Selkirk stranded on the island?</span> <span class="aa">Four years and four months.</span></li>
+<li><span class="qq">Name one poetic device used in the poem.</span> <span class="aa">Irony, in calling himself a monarch.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">What is the significance of the island in the poem?</span> <span class="aa">It is his whole kingdom and his whole prison: plenty of land, no one to share it with.</span></li>
+<li><span class="qq">What is the emotional state of Alexander Selkirk?</span> <span class="aa">Lonely, restless and sad; he is a king with nothing worth ruling.</span></li>
+<li><span class="qq">What do you understand by 'sweet music of speech'?</span> <span class="aa">The sound of another human voice, which he misses more than anything.</span></li>
+<li><span class="qq">What elements of nature does he think of using to reach civilisation?</span> <span class="aa">He thinks of the wind and the sea, and of sending word to his friends.</span></li>
+</ul>
+<p class="exh">C. Answer these questions briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">What message did Selkirk want to convey to his friends?</span> <span class="aa">That he was alive and alone, and that he longed to be among people again.</span></li>
+<li><span class="qq">How does Selkirk reflect upon the flight of the mind?</span> <span class="aa">His mind carries him back among people for a moment, then drops him on the island again, and the loneliness is worse each time.</span></li>
+<li><span class="qq">What is Selkirk's view about solitude?</span> <span class="aa">That it is not sweet at all. The philosophers who praise it have never been forced into it.</span></li>
+<li><span class="qq">How is mercy seen by Selkirk?</span> <span class="aa">As something far away. He feels cut off even from mercy, since no one knows he is there.</span></li>
+</ul>
+<p class="exh">D. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">Discuss the significance of the title in relation to the poem's themes.</span> <span class="aa">The title puts the two words together: solitude and Selkirk. It is not peace he has, it is being alone, and the poem shows how heavy that is.</span></li>
+<li><span class="qq">How does the poem explore isolation and loneliness?</span> <span class="aa">Through his rule over an empty island, the church bell he never hears, the friends he cannot reach, and the mind that keeps escaping and returning to the same silence.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">solitude</span> — being alone</li>
+<li><span class="w">monarch</span> — a king</li>
+<li><span class="w">survey</span> — to look over</li>
+<li><span class="w">dispute</span> — to argue against</li>
+<li><span class="w">isle</span> — an island</li>
+<li><span class="w">sages</span> — wise men</li>
+<li><span class="w">charms</span> — attractions, delights</li>
+<li><span class="w">converse</span> — to talk with someone</li>
+<li><span class="w">church-going bell</span> — the bell that calls people to church</li>
+<li><span class="w">fleet</span> — swift, quick</li>
+<li><span class="w">desolate</span> — empty and lonely</li>
+<li><span class="w">marooned</span> — left alone on an island</li>
+</ul>
+
+<h3>10. The Lake Isle of Innisfree — W. B. Yeats</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>Twelve lines in three quatrains. Innisfree is a small island in <strong>Lough Gill, Sligo</strong>.</li>
+<li><strong>"I will arise and go now, and go to Innisfree."</strong></li>
+<li>He will build a <strong>cabin of clay and wattles</strong>, keep <strong>nine bean-rows</strong> and a <strong>hive for the honey-bee</strong>.</li>
+<li><strong>"And I shall have some peace there, for peace comes dropping slow."</strong></li>
+<li>Midnight "a glimmer", noon "a purple glow", evening "full of the linnet's wings" (a small songbird).</li>
+<li>The close: <strong>"I hear lake water lapping with low sounds by the shore; / While I stand on the roadway, or on the pavements grey, / I hear it in the deep heart's core."</strong></li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">Why does the poet want to go to Innisfree? <span class="tag">5</span></p>
+<p class="a">To get away from the grey city and live simply. Innisfree is a place he can build with his own hands: a small cabin of clay and woven sticks, nine rows of beans and a hive for bees, and what it promises is peace that 'comes dropping slow'. The island is also a memory from childhood, so going there is going back to a self the pavement has cut him off from. The poem is not really a plan to move. It is the sound of the lake in his 'deep heart's core' while he stands on a city road, which is why the wish never turns into action.</p>
+<p class="q">What will he have there? <span class="tag">2</span></p>
+<p class="a">A small cabin of clay and woven sticks, nine rows of beans, and a hive for the honey-bee, alone in a glade loud with bees.</p>
+<p class="q">What does the lake water lapping signify? <span class="tag">2</span></p>
+<p class="a">The call of home and nature, heard even in the middle of the city. It is the deep, steady voice of what he really belongs to, which no pavement can silence.</p>
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. Answer in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Where does the poet want to go?</span> <span class="aa">Innisfree.</span></li>
+<li><span class="qq">What will he build there?</span> <span class="aa">A small cabin.</span></li>
+<li><span class="qq">With what will he build it?</span> <span class="aa">Clay and wattles.</span></li>
+<li><span class="qq">What will the poet plant there?</span> <span class="aa">Nine rows of beans.</span></li>
+<li><span class="qq">How, according to the poet, will peace arrive?</span> <span class="aa">It comes dropping slow.</span></li>
+</ul>
+<p class="exh">B. Answer in a few words.</p>
+<ul class="qa">
+<li><span class="qq">Where is Innisfree located?</span> <span class="aa">A small island in Lough Gill, County Sligo, Ireland.</span></li>
+<li><span class="qq">What is the significance of the 'bee-loud glade'?</span> <span class="aa">It is a place full of life and sound, simple and busy, the opposite of the grey city.</span></li>
+<li><span class="qq">What does the speaker mean by 'peace comes dropping slow'?</span> <span class="aa">Peace is not grabbed. It comes slowly, the way dew or rain comes, a little at a time.</span></li>
+<li><span class="qq">How does the poem create a sense of nostalgia using imagery?</span> <span class="aa">By colour and sound: midnight a glimmer, noon a purple glow, evening full of birds' wings, and water lapping at the shore.</span></li>
+</ul>
+<p class="exh">C. Answer these questions briefly.</p>
+<ul class="qa">
+<li><span class="qq">What does the poet mean by 'arise and go'?</span> <span class="aa">He means to get up and leave the city for the island, at once.</span></li>
+<li><span class="qq">Where does the poet stand when he hears 'the deep heart's core'?</span> <span class="aa">On the roadway, on the grey pavements of the city.</span></li>
+<li><span class="qq">Which times of the day are referred to, and why?</span> <span class="aa">Midnight, noon and evening, to show the whole day on the island is beautiful.</span></li>
+<li><span class="qq">Name the different creatures mentioned in the poem.</span> <span class="aa">Bees and the linnet.</span></li>
+</ul>
+<p class="exh">D. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">What is the significance of the Lake Isle of Innisfree to the speaker?</span> <span class="aa">It is peace, simplicity and a childhood memory. It is where he can build with his own hands and be free of the city.</span></li>
+<li><span class="qq">What poetic devices does Yeats use?</span> <span class="aa">Repetition of 'I will arise and go now'; alliteration in 'lake water lapping with low sounds'; imagery of colour and sound; and contrast between the island and the grey pavement.</span></li>
+<li><span class="qq">What is the role of nostalgia in the poem?</span> <span class="aa">It is the engine of the poem. The island is remembered, not visited, and the memory keeps calling him from the city.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">isle</span> — an island</li>
+<li><span class="w">wattles</span> — woven sticks used to make walls</li>
+<li><span class="w">bean-rows</span> — rows of bean plants</li>
+<li><span class="w">hive</span> — a home for bees</li>
+<li><span class="w">glade</span> — an open space in a wood</li>
+<li><span class="w">linnet</span> — a small songbird</li>
+<li><span class="w">lapping</span> — the soft sound of water against the shore</li>
+<li><span class="w">pavements</span> — the hard paths beside a road</li>
+<li><span class="w">glimmer</span> — a soft, faint light</li>
+<li><span class="w">core</span> — the centre of something</li>
+<li><span class="w">arise</span> — to get up and go</li>
+<li><span class="w">peace comes dropping slow</span> — peace arrives slowly, bit by bit</li>
+</ul>
+
+<h3>11. Night of the Scorpion — Nissim Ezekiel</h3>
+<h4>Fact bank</h4>
+<ul>
+<li>The poet's <strong>mother</strong> is stung by a scorpion on a <strong>rainy night</strong>.</li>
+<li><strong>Ten hours of steady rain</strong> had driven the scorpion to crawl beneath a <strong>sack of rice</strong>.</li>
+<li>The peasants came <strong>"like swarms of flies"</strong>, buzzing the name of God a hundred times, searching with lanterns and throwing <strong>giant scorpion shadows on the mud-baked walls</strong>.</li>
+<li>They said the poison would <strong>purify her flesh of desire and her spirit of ambition</strong>, and that the sum of evil would diminish.</li>
+<li>The father is a <strong>sceptic and rationalist</strong>: he tried every curse and blessing, powder, mixture, herb and hybrid, then poured <strong>paraffin</strong> on the bitten toe and put a <strong>match</strong> to it.</li>
+<li>After <strong>twenty hours</strong> the poison lost its sting.</li>
+<li>The mother's only words: <strong>"Thank God the scorpion picked on me and spared my children."</strong></li>
+</ul>
+<h4>The three that get asked</h4>
+<p class="q">How does the poet contrast the villagers with his father? <span class="tag">5</span></p>
+<p class="a">The villagers bring faith. They swarm in, chant the name of God, search with lanterns, and turn the pain into a lesson, saying the poison will burn away her wishes and her ambition and lessen the evil in the world. The father brings reason. He is a doubter, a man who believes in facts, and he tries every powder and mixture, then pours paraffin (lamp oil) on the toe and lights a match, and watches the flame feed on the bite. Ezekiel puts the two side by side without choosing, because both are helpless. Neither the prayers nor the paraffin cure her: the poison simply wears itself out after twenty hours. The real contrast is between two ways of dealing with fear.</p>
+<p class="q">What did the villagers say the poison would do? <span class="tag">2</span></p>
+<p class="a">That it would clean her flesh of desire and her spirit of ambition, and that by doing so it would lessen the evil in the world.</p>
+<p class="q">Why is the mother's last line the heart of the poem? <span class="tag">3</span></p>
+<p class="a">Because after all the noise, the chanting and the paraffin, she says only that she is thankful the scorpion chose her and not her children. It is unselfish love said plainly, with no show, and it turns the poem from a story about a sting into a picture of a mother. Everything the villagers and the father did was about the pain. Her one sentence is about somebody else.</p>
+
+<h4>Exercise questions (from the book)</h4>
+<p class="exh">A. Answer these questions in one or two words.</p>
+<ul class="qa">
+<li><span class="qq">Who was stung by the scorpion?</span> <span class="aa">The poet's mother.</span></li>
+<li><span class="qq">What kind of a night was it?</span> <span class="aa">A rainy night.</span></li>
+<li><span class="qq">Who came like swarms of flies?</span> <span class="aa">The villagers.</span></li>
+<li><span class="qq">Who is the 'Evil One' in the poem?</span> <span class="aa">The scorpion.</span></li>
+<li><span class="qq">What will purify the flesh and soul of the mother?</span> <span class="aa">The poison of the sting, the villagers believe.</span></li>
+</ul>
+<p class="exh">B. Answer these questions in a few words each.</p>
+<ul class="qa">
+<li><span class="qq">What led the scorpion to crawl beneath the sack of rice?</span> <span class="aa">Ten hours of steady rain.</span></li>
+<li><span class="qq">Which lines suggest the mother's suffering?</span> <span class="aa">The lines about the poison moving in her blood, and the long night of pain before it lost its sting.</span></li>
+<li><span class="qq">Which word or phrase suggests the scorpion stands for evil?</span> <span class="aa">'The Evil One', and the 'diabolic' tail.</span></li>
+<li><span class="qq">What does 'sun-baked walls' suggest?</span> <span class="aa">A poor village hut, with mud walls dried hard by the sun.</span></li>
+<li><span class="qq">What led to the giant scorpion shadows on the walls?</span> <span class="aa">The villagers' lanterns, moving as they searched, threw big shadows on the walls.</span></li>
+</ul>
+<p class="exh">C. Answer these questions briefly in your own words.</p>
+<ul class="qa">
+<li><span class="qq">What is the role of superstition in the poem?</span> <span class="aa">It is how the villagers cope. They chant God's name and believe the poison will clean her soul, which comforts them but cannot help her.</span></li>
+<li><span class="qq">What does the mother's reaction suggest about her character?</span> <span class="aa">Selfless love. She thanks God the scorpion chose her and spared her children.</span></li>
+<li><span class="qq">What are the themes and ideas explored in the poem?</span> <span class="aa">Superstition against reason, a mother's love, village solidarity, and the helplessness of people in the face of pain.</span></li>
+<li><span class="qq">Describe the poet's use of language and vivid imagery.</span> <span class="aa">Plain, spoken language, with sharp pictures: peasants like swarms of flies, lantern shadows, paraffin flame on the toe.</span></li>
+<li><span class="qq">How do religious and cultural references add to the themes?</span> <span class="aa">They show a village where everything is explained by God and fate, which is set against the father's flat refusal to believe any of it.</span></li>
+</ul>
+<p class="exh">D. Answer in detail.</p>
+<ul class="qa">
+<li><span class="qq">What is the central theme, and how does it develop?</span> <span class="aa">A mother's selfless love, set against the noise of superstition and the failure of reason. It develops from the sting, through the night of prayers and paraffin, to her one quiet sentence.</span></li>
+<li><span class="qq">Comment on the poem's use of literary devices.</span> <span class="aa">Simile in 'swarms of flies', alliteration, imagery of light and shadow, irony in the villagers' talk of purifying the flesh, and the flat last line that carries the whole meaning.</span></li>
+<li><span class="qq">How does the poem bring out village solidarity?</span> <span class="aa">The whole village comes, not to watch but to help in the only ways it knows, with lanterns, prayers and noise. Their helpless kindness is part of the poem's pity.</span></li>
+</ul>
+
+<h4>Word meanings</h4>
+<ul class="wm">
+<li><span class="w">scorpion</span> — a small creature with a poisonous sting in its tail</li>
+<li><span class="w">steady rain</span> — rain that does not stop</li>
+<li><span class="w">swarm</span> — a large moving crowd, like a cloud of insects</li>
+<li><span class="w">lantern</span> — an old lamp with a flame inside</li>
+<li><span class="w">mud-baked walls</span> — walls dried hard in the sun</li>
+<li><span class="w">incantation</span> — words chanted like a magic spell</li>
+<li><span class="w">purify</span> — to make clean</li>
+<li><span class="w">desire</span> — a strong wish</li>
+<li><span class="w">ambition</span> — a strong wish to succeed</li>
+<li><span class="w">sceptic</span> — a person who doubts</li>
+<li><span class="w">rationalist</span> — a person who believes in reason and facts, not religion</li>
+<li><span class="w">paraffin</span> — lamp oil</li>
+<li><span class="w">hybrid</span> — a mixture of different things</li>
+<li><span class="w">sting</span> — the sharp pain from a bite</li>
+</ul>
+
+</section>
+
+<section id="grammar">
+<h2><span class="num">Section 4</span>Grammar · 10 marks, and it is the same in March</h2>
+<p class="lead">Question tags 5, common errors 5. You get a choice of five out of seven and five out of six or seven, so you only need to be sure of five of each. Learn the rules, then do the drills with a pen and check.</p>
+
+<h3>Question tags — the rules that cover every question</h3>
+<ol>
+<li>A positive statement takes a <strong>negative</strong> tag; a negative statement takes a <strong>positive</strong> tag. <span class="mono">She is singing, isn't she?</span> / <span class="mono">She isn't singing, is she?</span></li>
+<li>Use the same <strong>auxiliary or modal</strong> as the statement. If there is no auxiliary, use <strong>do / does / did</strong>. <span class="mono">He came late, didn't he?</span></li>
+<li>The tag takes a <strong>pronoun</strong>, never a noun. <span class="mono">Rama sells snacks, doesn't he?</span></li>
+<li><strong>Negative words make the statement negative</strong>, so the tag is positive: never, seldom, hardly, scarcely, barely, no, none, nobody, nothing, neither, little, few. <span class="mono">We seldom meet now-a-days, do we?</span></li>
+<li><strong>Nobody / no one / none / everybody / everyone / somebody / anyone</strong> take <strong>they</strong>. <span class="mono">Nobody came forward to help her, did they?</span></li>
+<li><strong>Nothing / everything / anything / something</strong> take <strong>it</strong>.</li>
+<li><strong>I am</strong> takes <strong>aren't I</strong>. <span class="mono">I am late, aren't I?</span></li>
+<li><strong>Let us</strong> takes <strong>shall we</strong>. <strong>Let me / let him</strong> take <strong>will you</strong>.</li>
+<li><strong>Imperatives and requests</strong> take <strong>will you</strong>, or <strong>won't you</strong> for an invitation. <span class="mono">Please don't smoke here, will you?</span></li>
+<li><strong>There is / there are</strong> takes <strong>isn't there / aren't there</strong>.</li>
+<li><strong>This / that</strong> takes <strong>it</strong>; <strong>these / those</strong> take <strong>they</strong>.</li>
+<li><strong>used to</strong> takes <strong>didn't</strong>. <span class="mono">He used to smoke, didn't he?</span></li>
+<li><strong>Had better / would rather</strong> take <strong>hadn't / wouldn't</strong>.</li>
+</ol>
+
+<h3>Question tags — 12 to do now</h3>
+<ol>
+<li>She hardly ever comes here, ______?</li>
+<li>Let's begin the paper, ______?</li>
+<li>Nothing was found in the bag, ______?</li>
+<li>Everyone enjoyed the picnic, ______?</li>
+<li>You have finished the paragraph, ______?</li>
+<li>There were no vehicles on the road, ______?</li>
+<li>Don't make a noise in the corridor, ______?</li>
+<li>I am the eldest in my class, ______?</li>
+<li>He seldom writes to his mother, ______?</li>
+<li>Neither of the boys was present, ______?</li>
+<li>She used to live in Guwahati, ______?</li>
+<li>You had better see a doctor, ______?</li>
+</ol>
+<p class="a"><strong>Answers:</strong> 1 does she · 2 shall we · 3 was it · 4 didn't they · 5 haven't you · 6 were there · 7 will you · 8 aren't I · 9 does he · 10 were they (or was he, if read as "neither boy") · 11 didn't she · 12 hadn't you</p>
+
+<h3>Common errors — the eight kinds that get set</h3>
+<div class="tw"><table>
+<tr><th class="nw">Kind</th><th class="nw">Wrong</th><th class="nw">Right</th></tr>
+<tr><td>Subject and verb</td><td>One of my friend told me so.</td><td>One of my <strong>friends</strong> told me so.</td></tr>
+<tr><td class="nw">Article</td><td>She is best player in the team.</td><td>She is <strong>the</strong> best player in the team.</td></tr>
+<tr><td class="nw">Indianism</td><td>He is my cousin brother.</td><td>He is my <strong>cousin</strong>.</td></tr>
+<tr><td>Tense with a time word</td><td>They have arrived a week ago.</td><td>They <strong>arrived</strong> a week ago.</td></tr>
+<tr><td>Preposition after a verb or adjective</td><td>Man is superior than animal.</td><td>Man is superior <strong>to</strong> animals.</td></tr>
+<tr><td>Fixed expression</td><td>Mr Baruah left India with bag and baggage.</td><td>Mr Baruah left India <strong>bag and baggage</strong>.</td></tr>
+<tr><td>Double comparative</td><td>This is more better than that.</td><td>This is <strong>better</strong> than that.</td></tr>
+<tr><td class="nw">Redundancy</td><td>He returned back home.</td><td>He <strong>returned</strong> home.</td></tr>
+</table></div>
+
+<h3>Common errors — 12 to do now</h3>
+<ol>
+<li>Each of the boys were given a prize.</li>
+<li>She sings very good.</li>
+<li>I am knowing him for ten years.</li>
+<li>The news are very disturbing.</li>
+<li>He is married with a doctor.</li>
+<li>We discussed about the paper.</li>
+<li>He explained me the rule.</li>
+<li>This is the most unique story in the book.</li>
+<li>I have less books than you.</li>
+<li>She prefers coffee than tea.</li>
+<li>Neither of the answers are correct.</li>
+<li>He is one of the best player in the team.</li>
+</ol>
+<p class="a"><strong>Answers:</strong> 1 was given · 2 very well · 3 I have known him for ten years · 4 The news is very disturbing · 5 married to a doctor · 6 We discussed the paper · 7 He explained the rule to me · 8 This is a unique story in the book · 9 I have fewer books than you · 10 prefers coffee to tea · 11 is correct · 12 one of the best players</p>
+
+<div class="note"><strong>Half-mark word meanings (Q8).</strong> These come from the poems and stories. <span class="mono">visage</span> = face. <span class="mono">gossamer</span> = a thin, delicate fabric. <span class="mono">tippet</span> = a scarf or cape worn over the shoulders. <span class="mono">linnet</span> = a small songbird. <span class="mono">sullen</span> = silently bad-tempered. <span class="mono">wreck</span> = a destroyed thing or ruin. <span class="mono">quivering</span> = trembling. <span class="mono">clogged</span> = blocked or choked. <span class="mono">pyol</span> = the raised platform outside a house. <span class="mono">wattles</span> = woven sticks used for walls.</div>
+</section>
+
+<section id="writing">
+<h2><span class="num">Section 5</span>Writing · where marks are cheapest to lose</h2>
+<p class="lead">Tomorrow: one paragraph, 5 marks, about 100 to 150 words, any one of four topics. In March: a 10-mark essay of 250 to 300 words. Same skill, different length.</p>
+
+<h3>What the examiner is actually marking</h3>
+<div class="tw"><table>
+<tr><th></th><th>5-mark paragraph</th><th>10-mark essay</th></tr>
+<tr><td><strong>Content</strong></td><td>2 · a clear stand and two developed points</td><td>4 · a stand, three or four developed points, specific examples</td></tr>
+<tr><td><strong>Organisation</strong></td><td>1 · a topic sentence, then the points in order, then a closing line</td><td>2 · introduction, one paragraph per point, conclusion</td></tr>
+<tr><td><strong>Expression</strong></td><td>1.5 · correct sentences, no fragments</td><td>2.5 · varied sentences, linking words, no repetition</td></tr>
+<tr><td><strong>Mechanics</strong></td><td>0.5 · spelling, capitals, full stops</td><td>1.5 · spelling, punctuation, paragraphing</td></tr>
+</table></div>
+<p>Three habits that lift the score in this section: take a stand in the first sentence instead of warming up, use one concrete example from Assam or your own life rather than a list of generalities, and stop at the word limit instead of padding.</p>
+
+<h3>Worked paragraph · 5 marks · "Artificial Intelligence" (128 words)</h3>
+<div class="card">
+<p>Artificial intelligence has already entered ordinary Indian life, and the sensible question is not whether we should allow it but how we should use it. In Assam, students use it to explain a physics derivation at midnight, and small traders use it to write bills and reply to customers in English they are not confident about. That is a real gain, because help that once cost money is now nearly free. The danger is different from what films suggest. It is not a machine that turns against us but a habit of accepting an answer without checking it, which quietly teaches us not to think. Used as a first draft and a patient tutor, AI is a tool. Used as a substitute for thinking, it is an expensive shortcut.</p>
+</div>
+<p class="lead">Notice the shape: a stand in line one, two concrete examples, one named danger, a two-part conclusion that repeats the stand in different words. No heading, no "in this paragraph I will".</p>
+
+<h3>Worked essay · 10 marks · "Flood in Assam" (272 words)</h3>
+<div class="card">
+<p>Every year Assam waits for the water. The Brahmaputra and its tributaries rise through June and July, and by August the papers carry photographs of roofs, cattle and people standing on embankments. The flood is treated as a natural disaster, and in part it is, but the scale of the damage each year is also a result of decisions we make and do not make.</p>
+<p>The first cause is geography. Assam lies in a basin, and the rivers that drain the eastern Himalayas must pass through it before reaching the sea. When heavy rain falls in Arunachal Pradesh, the water arrives here within days. A state cannot change its geography, but it can prepare for it, and preparation is where the failure lies.</p>
+<p>The second cause is the embankment habit. For decades the answer to floods has been to build higher banks, which hold water in rather than letting it spread harmlessly across floodplains. When a bank finally gives way, the water arrives with far more force than it would have otherwise. Meanwhile wetlands that once absorbed the flood have been filled for building, and the hills have been stripped of trees that slowed the runoff.</p>
+<p>What would help is not dramatic. Dredging and maintaining channels, protecting wetlands instead of selling them, restoring catchment forests, and giving each district a flood plan that names the relief camps before the water comes rather than after. None of this is a permanent cure, and it is dishonest to promise one.</p>
+<p>The flood will come again next year. The question is whether the same families will lose the same things for the same reasons, or whether we will at least stop making the water more dangerous than it already is.</p>
+</div>
+<p class="lead">The shape: a scene, then a stand, then four short paragraphs of cause and remedy, then a close that returns to the opening image. Every paragraph makes one point and does not wander.</p>
+
+<h3>Comprehension · 10 marks in the board paper, not in tomorrow's</h3>
+<p>The board sets a short <strong>conversational passage</strong>, and the questions are of three kinds: what was said (local), what it means (global), and what the speaker really intends (inferential). Method: read the passage twice, once for the situation and once for the tone, then answer <strong>in your own words</strong> and never add a fact that is not in the passage. Answers that quote a whole line instead of explaining it lose marks.</p>
+<p class="q">Short drill</p>
+<div class="card"><p><em>"You have been in the library since morning," said Ritu. "I have," said Anup. "The exam is on Monday, not tomorrow," she said. "I know," he replied. "Then why?" Anup looked at the book in front of him and said nothing. After a moment he said, "Because at home, everyone asks me if I have studied. Here, nobody asks me anything." Ritu sat down opposite him and opened her own bag.</em></p></div>
+<ol>
+<li>Where has Anup been since morning, and why, according to Ritu, should he not be there today? <span class="lead">(He has been in the library; the exam is on Monday, not tomorrow.)</span></li>
+<li>What does Anup's silence show? <span class="lead">(That he knows her argument is reasonable but that his own reason is not one he wants to explain at first.)</span></li>
+<li>What is Anup's real reason for studying in the library? <span class="lead">(At home everyone questions him about studying; the library gives him quiet and freedom from being watched.)</span></li>
+<li>What does Ritu's last action tell us about her? <span class="lead">(She stops arguing and stays with him, so she understands more than her question suggested.)</span></li>
+<li>Suggest a title for the passage. <span class="lead">(Any title that names the idea, such as "A Quiet Place to Study", not just "Anup and Ritu".)</span></li>
+</ol>
+</section>
+
+<section id="practice">
+<h2><span class="num">Section 6</span>Practice paper</h2>
+<p><strong>Alternative English · Full Marks: 50 · Time: 2 hours</strong></p>
+<p class="lead">Same blueprint as the paper you sat in the half-yearly, with different questions, so it tests the same ground without testing the same questions. Sit it in one stretch with a timer, then mark it with section 7. The figures in the margin indicate the marks for each question.</p>
+
+<h3>Group A · Prose (20 marks)</h3>
+<p class="q">1. Give brief answers to any five of the following in full sentences. 1 × 5 = 5</p>
+<ol type="a">
+<li>In which street was Rosemary shopping when she met Miss Smith?</li>
+<li>What was the name of the ship Hazarika planned to board at Colombo?</li>
+<li>For how many years was Albert Edward Foreman verger at St Peter's?</li>
+<li>What did Rama give free with almost every item he sold?</li>
+<li>In which city was Mr Mehta's office?</li>
+<li>What did the young men with badges claim the corner was?</li>
+<li>What is the name the narrator gives the old Assam-type house?</li>
+</ol>
+
+<p class="q">2. Answer any two of the following. 2 × 2 = 4</p>
+<ol type="a">
+<li>Who was Miss Smith, and what did she ask Rosemary for?</li>
+<li>Name the two places associated with Buddhism mentioned by Bhupen Hazarika in 'The Voyage'.</li>
+<li>What did Albert Edward do before he became the verger at St Peter's?</li>
+<li>Why did Rama's customers stay loyal to him?</li>
+</ol>
+
+<p class="q">3. Answer any two of the following. 3 × 2 = 6</p>
+<ol type="a">
+<li>What happened when the wheels of the plane had started rolling?</li>
+<li>Why did Rosemary send Miss Smith away?</li>
+<li>Why did Rama have to move his stall two hundred yards down the road?</li>
+<li>How does the narrator of 'Bina Kutir' use the Coca-Cola bottle?</li>
+</ol>
+
+<p class="q">4. Answer any one of the following. 5 × 1 = 5</p>
+<ol type="a">
+<li>Describe in detail how Albert Edward lost the job of verger at St Peter's.</li>
+<li>Comment on the significance of the title of the story 'The Martyr's Corner'.</li>
+</ol>
+
+<h3>Group B · Poetry (15 marks)</h3>
+<p class="q">5. Answer any five of the following in full sentences. 1 × 5 = 5</p>
+<ol type="a">
+<li>Who is the poet of 'The Lake Isle of Innisfree'?</li>
+<li>What type of poem is 'Ozymandias of Egypt'?</li>
+<li>What had driven the scorpion to crawl beneath the sack of rice?</li>
+<li>What does the traveller see in the desert in 'Ozymandias of Egypt'?</li>
+<li>How many bean-rows does the poet plan to have at Innisfree?</li>
+<li>On which island was Alexander Selkirk marooned?</li>
+<li>Who rides in the carriage with the speaker in 'Because I Could Not Stop for Death'?</li>
+</ol>
+
+<p class="q">6. Answer briefly any two of the following. 2 × 2 = 4</p>
+<ol type="a">
+<li>Why does Dickinson describe Death as kind and civil?</li>
+<li>What does the 'Gazing Grain' stand for?</li>
+<li>What is 'strange' about the meeting in Wilfred Owen's poem?</li>
+<li>Why does Selkirk call himself a monarch?</li>
+</ol>
+
+<p class="q">7. Answer any one of the following. 5 × 1 = 5</p>
+<ol type="a">
+<li>Bring out the central idea contained in the poem 'Ozymandias of Egypt'.</li>
+<li>How does Ezekiel contrast the villagers' faith with his father's rationalism in 'Night of the Scorpion'?</li>
+</ol>
+
+<p class="q">8. Write the meanings of any two of the words given below. ½ × 2 = 1</p>
+<p>(i) visage &nbsp; (ii) gossamer &nbsp; (iii) linnet &nbsp; (iv) pyol</p>
+
+<h3>Group C · Grammar and Composition (15 marks)</h3>
+<p class="q">9. Add question tags to any five of the following. 1 × 5 = 5</p>
+<ol type="a">
+<li>She hardly ever comes here, ________?</li>
+<li>Let us begin the paper, ________?</li>
+<li>Nothing was found in the bag, ________?</li>
+<li>Everyone enjoyed the picnic, ________?</li>
+<li>There were no vehicles on the road, ________?</li>
+<li>Don't make a noise in the corridor, ________?</li>
+<li>He used to live in Guwahati, ________?</li>
+</ol>
+
+<p class="q">10. Correct the errors in any five of the following and rewrite the sentences. 1 × 5 = 5</p>
+<ol type="a">
+<li>Each of the boys were given a prize.</li>
+<li>The news are very disturbing.</li>
+<li>He is married with a doctor.</li>
+<li>We discussed about the paper.</li>
+<li>This is the most unique story in the book.</li>
+<li>She prefers coffee than tea.</li>
+<li>He is one of the best player in the team.</li>
+</ol>
+
+<p class="q">11. Write a paragraph of about 100 to 150 words on any one of the following. 5 × 1 = 5</p>
+<ol type="a">
+<li>The flood problem in Assam</li>
+<li>Mobile phones and students</li>
+<li>Cleanliness in your locality</li>
+<li>Your favourite season in Assam</li>
+</ol>
+</section>
+
+<section id="key">
+<h2><span class="num">Section 7</span>Marking scheme</h2>
+<p class="lead">Mark your own paper strictly. Each answer below says where the marks sit, so you can see which half of an answer you actually wrote.</p>
+
+<h3>Group A · Prose</h3>
+<p class="q">1. Five one-mark facts (5)</p>
+<div class="tw"><table>
+<tr><th class="nw">Part</th><th class="nw">Answer</th></tr>
+<tr><td class="nw">(a)</td><td>Curzon Street.</td></tr>
+<tr><td class="nw">(b)</td><td>SM Samponio (the ship).</td></tr>
+<tr><td class="nw">(c)</td><td>Sixteen years.</td></tr>
+<tr><td class="nw">(d)</td><td class="nw">Chutney.</td></tr>
+<tr><td class="nw">(e)</td><td class="nw">Calcutta.</td></tr>
+<tr><td class="nw">(f)</td><td>That it was the spot where their leader fell in the police firing, and the municipality had given it to them for a memorial.</td></tr>
+<tr><td class="nw">(g)</td><td class="nw">Bina Kutir.</td></tr>
+</table></div>
+<p class="lead">1 mark per fact, and the sentence must be a full sentence: "Curzon Street" alone is a half mark, "Rosemary was shopping in Curzon Street" is one.</p>
+
+<p class="q">2. Two short answers (4)</p>
+<ul>
+<li><strong>(a) 2 marks:</strong> 1 for who she was (a poor young woman who asked for the price of a cup of tea), 1 for what she asked for.</li>
+<li><strong>(b) 2 marks:</strong> 1 mark each for Sarnath and Bodh Gaya.</li>
+<li><strong>(c) 2 marks:</strong> 1 for domestic service, 1 for the rise from page-boy through footman to butler.</li>
+<li><strong>(d) 2 marks:</strong> 1 for the location and the crowd it caught, 1 for his prices or his free chutney or the way he handled the police and inspectors.</li>
+</ul>
+
+<p class="q">3. Two longer answers (6)</p>
+<ul>
+<li><strong>(a) 3 marks:</strong> 1 for the missing bag, 1 for the plane being stopped at Kanhikuchi, 1 for the bag being fetched and the flight continuing.</li>
+<li><strong>(b) 3 marks:</strong> 1 for Philip's remark about her beauty, 1 for the jealousy it causes, 1 for the money and the dismissal.</li>
+<li><strong>(c) 3 marks:</strong> 1 for the young men with badges, 1 for the memorial claim, 1 for the result, losing the sight of his customers.</li>
+<li><strong>(d) 3 marks:</strong> 1 for the bottle, 1 for tilting it and seeing pictures in the dregs, 1 for what that shows, that the past he describes is his own invention.</li>
+</ul>
+
+<p class="q">4. One long answer (5)</p>
+<ul>
+<li><strong>(a) Verger:</strong> 2 for the vicar's discovery and the three-month ultimatum (final warning), 2 for Foreman's refusal and resignation, 1 for the point that the work itself was never faulted.</li>
+<li><strong>(b) Martyr's Corner:</strong> 2 for what the corner becomes after the riot (the memorial and the young men's claim), 2 for the real martyr being Rama, whose trade dies there, 1 for the irony of the title as a judgement on politics.</li>
+</ul>
+
+<h3>Group B · Poetry</h3>
+<p class="q">5. Five one-mark facts (5)</p>
+<div class="tw"><table>
+<tr><th class="nw">Part</th><th class="nw">Answer</th></tr>
+<tr><td class="nw">(a)</td><td class="nw">W. B. Yeats.</td></tr>
+<tr><td class="nw">(b)</td><td class="nw">A sonnet.</td></tr>
+<tr><td class="nw">(c)</td><td>Ten hours of steady rain.</td></tr>
+<tr><td class="nw">(d)</td><td>Two vast trunkless legs of stone, a shattered visage half sunk in the sand, and the pedestal with the inscription.</td></tr>
+<tr><td class="nw">(e)</td><td class="nw">Nine.</td></tr>
+<tr><td class="nw">(f)</td><td>Juan Fernández.</td></tr>
+<tr><td class="nw">(g)</td><td>Immortality, and Death who drives.</td></tr>
+</table></div>
+
+<p class="q">6. Two short answers (4)</p>
+<ul>
+<li><strong>(a) 2:</strong> 1 for "kindly stopped" and driving slowly, 1 for the manners of a suitor rather than a terror.</li>
+<li><strong>(b) 2:</strong> 1 for maturity or the harvest of life, 1 for its place between childhood and the setting sun.</li>
+<li><strong>(c) 2:</strong> 1 for enemies meeting as friends, 1 for it happening only after death, too late.</li>
+<li><strong>(d) 2:</strong> 1 for being the only man on the island, 1 for the irony that his rule is over nothing worth having.</li>
+</ul>
+
+<p class="q">7. One long answer (5)</p>
+<ul>
+<li><strong>(a) Ozymandias:</strong> 2 for the theme, that power and pride are temporary, 2 for the evidence in the poem (the ruin, the inscription, the sand), 1 for the irony that the boast survives only because of the ruin.</li>
+<li><strong>(b) Night of the Scorpion:</strong> 2 for the villagers' faith (the chanting, the doctrine that the poison purifies), 2 for the father's reason (powders, paraffin, the match), 1 for the judgement that both are helpless and the mother's line settles the poem.</li>
+</ul>
+
+<p class="q">8. Word meanings (1)</p>
+<p>½ mark each: visage = face · gossamer = a thin, delicate fabric · linnet = a small songbird · pyol = the raised platform outside a house.</p>
+
+<h3>Group C · Grammar and Composition</h3>
+<p class="q">9. Question tags (5)</p>
+<p>1 mark each: (a) does she · (b) shall we · (c) was it · (d) didn't they · (e) were there · (f) will you · (g) didn't he (or didn't she, for "he used to live").</p>
+<p class="q">10. Error correction (5)</p>
+<p>1 mark each: (a) Each of the boys <strong>was</strong> given a prize. (b) The news <strong>is</strong> very disturbing. (c) He is married <strong>to</strong> a doctor. (d) We discussed the paper. (e) This is <strong>a unique</strong> story in the book. (f) She prefers coffee <strong>to</strong> tea. (g) He is one of the best <strong>players</strong> in the team.</p>
+<p class="lead">Mark the whole sentence, not just the corrected word: rewriting the sentence is part of the question, and a correction with the rest of the sentence missing loses the mark.</p>
+<p class="q">11. Paragraph (5)</p>
+<p>Content 2 (a stand plus two developed points), organisation 1 (topic sentence, ordered points, closing line), expression 1.5 (correct sentences), mechanics 0.5 (spelling and punctuation). Below 90 words, deduct 1. Above 170 words, deduct 1: the limit is part of the question.</p>
+
+<div class="note"><strong>How to use your score.</strong> Under 20: the facts and the grammar are the problem, so go back to sections 2, 3 and 4 and do them aloud. 20 to 32: you know the material and are losing marks in structure, so write two more long answers and check them against the marking points. Above 32: you are ready, and tonight's remaining time is better spent on the fact banks than on new practice.</div>
+</section>
+
+<section id="sources">
+<h2><span class="num">Sources</span>What this pack is built from</h2>
+<ul>
+<li><strong>The syllabus:</strong> AHSEC's own syllabus for Class XII Alternative English — one paper, three hours, 100 marks, Prose 40, Poetry 30, Grammar and Comprehension 20, Essay 10, textbook <em>Harmony: An Anthology of Prose and Poetry</em>. The eleven prescribed pieces above are the board's list, in the board's order.</li>
+<li><strong>The paper shape:</strong> your own Alternative English 2026 paper, 50 marks in 2 hours, Group A 20, Group B 15, Group C 15. The practice paper copies its blueprint, not its questions.</li>
+<li><strong>The facts:</strong> taken from the texts and from the notes you already have on this subject, and kept to details that the stories and poems actually contain. Where a detail is disputed in the guides floating around, it is left out rather than guessed.</li>
+</ul>
+<p class="lead">Questions here are practice, not predictions. The topics, the choices and even the section marks can differ tomorrow.</p>
+</section>
+
+<footer>Built for the Alternative English pre-board, 26 December 2026 · 50 marks · 2 hours<br><button class="printbtn noprint" onclick="window.print()">Print / save PDF</button></footer>
+</div>
+</body>
+</html>

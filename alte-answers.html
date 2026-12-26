@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alt English 26 Dec paper, solved · Exam pages</title>
+<style>
+:root{--ink:#14161a;--dim:#5a6472;--line:#d9dee6;--accent:#7a2e2e;--bg:#fbfaf7;--card:#fff;--mark:#8a6d1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:0 0 60px}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+header.top{background:#14161a;color:#fff;padding:22px 16px 20px}
+header.top .wrap{padding:0}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c9b58a;margin:0 0 6px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px;font-weight:700}
+header.top p{margin:0;color:#c3c9d2;font-size:15px}
+nav.toc{margin:18px 0 6px;display:flex;flex-wrap:wrap;gap:8px}
+nav.toc a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px;margin:16px 0}
+section h2{font-size:21px;margin:0 0 4px;line-height:1.25}
+section h2 .num{color:var(--accent);font-size:14px;display:block;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;font-weight:700}
+h3{font-size:18px;margin:22px 0 6px}
+h4{font-size:15px;margin:16px 0 4px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 6px}
+.lead{color:var(--dim);font-size:16px}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top}
+th{background:#f2f4f7;font-weight:600}
+.q{font-weight:600;margin:12px 0 4px}
+.a{color:#243b26;background:#f2f7f1;border-left:3px solid #6f9b6a;padding:8px 10px;border-radius:0 8px 8px 0;margin:0 0 12px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--mark);border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:1px}
+.note{background:#fff8e6;border:1px solid #ecdcae;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}
+.warn{background:#fdf0ef;border:1px solid #efc9c5;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:15px}
+.grid{display:grid;gap:10px}
+@media(min-width:620px){.grid.two{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fcfcfd}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px}
+ul.qa{list-style:none;padding-left:0;margin:2px 0 14px}
+ul.qa li{margin:0 0 7px;padding-left:14px;position:relative}
+ul.qa li:before{content:"\203A";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+ul.qa .qq{font-weight:600}
+ul.qa .aa{color:#243b26}
+ul.wm{list-style:none;padding-left:0;margin:2px 0 14px;columns:2;column-gap:22px;font-size:15px}
+ul.wm li{margin:0 0 6px;break-inside:avoid;page-break-inside:avoid}
+ul.wm .w{font-weight:600;color:var(--accent)}
+@media(max-width:560px){ul.wm{columns:1}}
+.printbtn{display:inline-block;margin:12px 0 0;background:#14161a;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:600}
+footer{color:var(--dim);font-size:14px;text-align:center;padding:26px 16px}
+/* print: one section per A4 page, nothing running over */
+@media print{
+  @page{size:A4;margin:10mm 11mm 12mm}
+  body{background:#fff;font-size:9.6pt;line-height:1.38;padding:0}
+  .printbtn,nav.toc{display:none!important}
+  .noprint{display:none!important}
+  header.top{background:#fff;color:#000;padding:0 0 6mm;border-bottom:1.5pt solid #000}
+  header.top p{color:#333}
+  .kicker{color:#7a2e2e}
+  .wrap{max-width:none;padding:0}
+  section{border:0;border-radius:0;padding:0;margin:0;break-before:page;page-break-before:always}
+  section.first{break-before:auto;page-break-before:auto}
+  h2{font-size:15pt}
+  h3{font-size:12pt;break-after:avoid;page-break-after:avoid}
+  h4{break-after:avoid;page-break-after:avoid}
+  .a{break-inside:auto;page-break-inside:auto}
+  .card,table,.q{break-inside:avoid;page-break-inside:avoid}
+  a{color:#000;text-decoration:none}
+}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){table{font-size:13.5px}th,td{padding:6px 7px}}
+@media print{.tw{overflow:visible}}
+</style>
+<style>
+/* ---------- exam hub shell (added on merge) ---------- */
+.ihub-bar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#14161a;color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:13px;line-height:1.2;position:relative;z-index:80}
+.ihub-bar a{color:#fff;text-decoration:none}
+.ihub-bar .ihub-back{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;
+  font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.ihub-bar .ihub-where{margin-left:auto;font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(255,255,255,.66);font-weight:700;text-align:right}
+.ihub-bar .ihub-pdf{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 11px;font-weight:600;
+  font-size:12px;white-space:nowrap}
+@media print{.ihub-bar{display:none!important}}
+.tw td.nw,.tw th.nw{white-space:nowrap}
+/* the English page's subject strip: wrap it instead of scrolling it off the edge */
+@media (max-width:760px){
+  .subj-in{flex-wrap:wrap!important;overflow:visible!important}
+  .subj::after{display:none!important}
+}
+
+/* ---------- phone fixes (print-style pages were built at A4 width) ---------- */
+html{-webkit-text-size-adjust:100%}
+img,svg,table,pre,code{max-width:100%}
+.tw{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw>table{margin-top:0;margin-bottom:0}
+@media (max-width:760px){
+  body{font-size:15.5px;line-height:1.55;overflow-x:hidden}
+  .wrap{max-width:100%!important;padding-left:14px!important;padding-right:14px!important}
+  h1{font-size:clamp(22px,6.4vw,30px)!important;line-height:1.14!important;letter-spacing:-.2px!important;margin-bottom:4mm!important}
+  h1.big,.cover .big,.cover h1{font-size:clamp(27px,8.6vw,38px)!important;line-height:1.04!important;letter-spacing:-.6px!important}
+  h2{font-size:clamp(18px,5vw,22px)!important;line-height:1.2!important}
+  h3{font-size:16.5px!important}
+  h4{font-size:14px!important}
+  .lead,.cover .sub{font-size:15.5px!important}
+  .note{float:none!important;display:block!important;padding-top:0!important;font-size:12.5px!important;margin:0 0 2mm 0!important}
+  .cover{padding-top:4mm!important}
+  .cover .meta{font-size:13px!important;margin-top:6mm!important}
+  table{font-size:12.6px!important}
+  th,td{padding:5px 6px!important}
+  pre.code,pre.out{font-size:11px!important;line-height:1.42!important;padding:8px 9px!important}
+  .callout{font-size:14px!important;padding:10px 11px!important}
+  section{padding:16px 14px!important}
+  nav.toc a{font-size:13px!important;padding:6px 10px!important}
+}
+</style>
+</head>
+<body><div class="ihub-bar"><a class="ihub-back" href="./">&#8592; All subjects</a><a class="ihub-pdf" href="answer-key-26dec.pdf">PDF</a><span class="ihub-where">Alt English solved paper</span></div>
+<header class="top"><div class="wrap">
+<p class="kicker">Alternative English · HS 2nd Year · Harmony</p>
+<h1>The 26 December paper, solved</h1>
+<p>2026 H.S. Second Year Revisionary Examination, Alternative English. Full marks 50, two hours. Every part answered, plus what the paper was doing.</p>
+<button class="printbtn noprint" onclick="window.print()">Print / save PDF</button>
+</div></header>
+
+<div class="wrap">
+
+<nav class="toc noprint">
+<a href="#paper">1 · The paper</a>
+<a href="#marks">2 · Where the marks sat</a>
+<a href="#source">3 · Where the questions came from</a>
+<a href="#prose">4 · Prose answers</a>
+<a href="#poetry">5 · Poetry answers</a>
+<a href="#grammar">6 · Grammar answers</a>
+<a href="#pack">7 · What the pack had</a>
+</nav>
+
+<section class="first" id="paper">
+<h2><span class="num">Section 1</span>The paper, read back</h2>
+<p class="lead">Fifty marks, two hours, twelve numbered questions. Every question carries its own choice, so nothing in the paper is all-or-nothing. In all, 58 parts were printed and you had to answer 36 of them.</p>
+
+<h3>The one big change from the half-yearly</h3>
+<p>The pack you revised from was built on the half-yearly's shape: prose 20, poetry 15, grammar and composition 15, with a 5-mark paragraph. This paper has no writing question at all, and no comprehension. The five marks that would have gone to the paragraph went into literature instead: prose went from 20 to 23, poetry from 15 to 17. So today's paper was 40 marks of literature and 10 marks of grammar, nothing else.</p>
+<p>That is worth knowing for the board paper in March: the board's own pattern does have the essay (10 marks) and comprehension (10 marks), so the shape you revised for is still the right one there. Today's paper was the odd one out, not the new normal.</p>
+
+<h3>How the 50 marks divide</h3>
+<div class="tw"><div class="tw"><table>
+<tr><th class="nw">Section</th><th class="nw">Questions</th><th class="nw">Marks</th><th>What is in it</th></tr>
+<tr><td class="nw">A · Prose</td><td class="nw">1 – 5</td><td class="nw">23</td><td>One-word recall, short sentences, 2-mark, 3-mark, and a 4-mark extract</td></tr>
+<tr><td class="nw">B · Poetry</td><td class="nw">6 – 10</td><td class="nw">17</td><td>Word meanings, 1-mark, 2-mark, 3-mark, and one 5-mark long answer</td></tr>
+<tr><td class="nw">C · Grammar</td><td class="nw">11 – 12</td><td class="nw">10</td><td>Question tags 5, error correction 5</td></tr>
+<tr><td><strong>Total</strong></td><td class="nw">12</td><td><strong>50</strong></td><td>No writing, no comprehension</td></tr>
+</table></div></div>
+
+<p>Within those 50, the marks were spread across six sizes of question, from a half-mark word meaning to a 5-mark long answer. The breakdown is the first table in section 2, and the short version is this: 26 of the 50 marks sat in short answers and grammar, and only 14 needed a paragraph of writing.</p>
+<div class="note"><strong>How to use this.</strong> Every part of every question is answered, not only the ones you may have chosen, so you can go through the paper part by part. Where a question has a trap in it, the tag questions and the corrections, the rule is written under the answer. Two answers carry a caveat and are marked where they sit: the ship's delay in Q3(c), and the Chekhov-or-Dostoevsky fork in Q1(e). The analysis comes first, the answers after it, and the cross-check against your pack at the end.</div>
+</section>
+
+<section id="marks">
+<h2><span class="num">Section 2</span>Where the marks sat</h2>
+<p class="lead">All eleven texts appeared. Nothing was left out, which is unusual and worth noting: the paper spread itself over the whole book, then used the choice to let you drop parts of it.</p>
+
+<h3>How many marks each kind of question carries</h3>
+<div class="tw"><div class="tw"><table>
+<tr><th>Kind of question</th><th class="nw">Where</th><th class="nw">Marks each</th><th class="nw">Marks in all</th></tr>
+<tr><td>Half-mark word meanings and recall</td><td class="nw">Q1, Q6</td><td class="nw">½</td><td class="nw">4</td></tr>
+<tr><td>One-mark answers (a word, a name, one sentence)</td><td class="nw">Q2, Q7</td><td class="nw">1</td><td class="nw">8</td></tr>
+<tr><td>Two-mark answers</td><td class="nw">Q3, Q8</td><td class="nw">2</td><td class="nw">10</td></tr>
+<tr><td>Three-mark answers</td><td class="nw">Q4, Q9</td><td class="nw">3</td><td class="nw">9</td></tr>
+<tr><td>Reference to context (prose extract)</td><td class="nw">Q5</td><td class="nw">4</td><td class="nw">4</td></tr>
+<tr><td>Long answer (poetry)</td><td class="nw">Q10</td><td class="nw">5</td><td class="nw">5</td></tr>
+<tr><td>Grammar, one mark a sentence</td><td class="nw">Q11, Q12</td><td class="nw">1</td><td class="nw">10</td></tr>
+<tr><td><strong>Total</strong></td><td></td><td></td><td><strong>50</strong></td></tr>
+</table></div></div>
+<p>Read that table as a plan. Twenty-two of the fifty marks (4 + 8 + 10) needed no essay skill at all, and the 4-mark extract is another 4. So 26 of 50 marks sat in short answers and grammar. Only 14 marks (the 9, the 4 and the 5) needed a paragraph of writing, and even those were one paragraph each, not an essay.</p>
+
+<h3>Prose: 45 marks on the table, 23 to be answered</h3>
+<div class="tw"><div class="tw"><table>
+<tr><th class="nw">Text</th><th>Where it was tested</th><th>Marks offered</th></tr>
+<tr><td>The Martyr's Corner</td><td>Q1(b), Q2(e), Q3(b), Q3(d), Q4(d), Q5(b)</td><td class="nw">12½</td></tr>
+<tr><td class="nw">Bina Kutir</td><td>Q1(d), Q1(f), Q2(f), Q3(f), Q4(e), Q5(a)</td><td class="nw">11</td></tr>
+<tr><td class="nw">The Verger</td><td>Q1(a), Q2(a), Q2(d), Q3(e), Q4(c)</td><td class="nw">7½</td></tr>
+<tr><td class="nw">A Cup of Tea</td><td>Q1(e), Q2(b), Q2(g), Q3(a), Q4(a)</td><td class="nw">7</td></tr>
+<tr><td class="nw">The Voyage</td><td>Q1(c), Q2(c), Q3(c), Q4(b)</td><td class="nw">6½</td></tr>
+<tr><td>Vocabulary (Q2(b), second word)</td><td>not tied to one text</td><td class="nw">½</td></tr>
+<tr><td><strong>Offered</strong></td><td></td><td><strong>45</strong></td></tr>
+</table></div></div>
+<p>Two texts carried half the section. The Martyr's Corner and Bina Kutir together offered 23½ marks, which is more than the whole of Section A. They also supplied both extracts in Q5, so one of those two had to be answered. Q5 was the one question in the prose section that pointed at a pair of texts rather than a free choice: you could skip The Voyage, The Verger or A Cup of Tea entirely, but not both of these two.</p>
+
+<h3>Poetry: 37 marks on the table, 17 to be answered</h3>
+<div class="tw"><div class="tw"><table>
+<tr><th class="nw">Poem</th><th>Where it was tested</th><th>Marks offered</th></tr>
+<tr><td>The Solitude of Alexander Selkirk</td><td>Q6 (affliction), Q7(b), Q8(c), Q10(c)</td><td class="nw">8½</td></tr>
+<tr><td>Strange Meeting</td><td>Q6 (quivering), Q7(e), Q10(b)</td><td class="nw">6½</td></tr>
+<tr><td>Ozymandias of Egypt</td><td>Q7(c), Q10(a)</td><td class="nw">6</td></tr>
+<tr><td>Night of the Scorpion</td><td>Q7(a), Q8(b), Q9(a)</td><td class="nw">6</td></tr>
+<tr><td>The Lake Isle of Innisfree</td><td>Q6 (glade), Q8(a), Q9(b)</td><td class="nw">5½</td></tr>
+<tr><td>Because I Could Not Stop for Death</td><td class="nw">Q7(d), Q9(c)</td><td class="nw">4</td></tr>
+<tr><td>Vocabulary (Q6, one word)</td><td>not tied to one poem</td><td class="nw">½</td></tr>
+<tr><td><strong>Offered</strong></td><td></td><td><strong>37</strong></td></tr>
+</table></div></div>
+<p>Selkirk was the heaviest poem, mostly because it took one of the three 5-mark options. The 5-mark long answer offered only Ozymandias, Strange Meeting or Selkirk, so one of those three could not be skipped. Dickinson's poem was the lightest: one 1-mark and one 3-mark, no long answer.</p>
+
+<p>Q6 was the only question with no choice: all four words had to be done. Everything else let you leave parts alone, and the paper put 96 marks within reach so that 50 could be picked out of them. The habit that costs marks here is answering more parts than asked. The choice is generous, so the time is better spent on the parts you know than on a sixth one-mark answer.</p>
+<h3>How the choice worked, question by question</h3>
+<div class="tw"><div class="tw"><table>
+<tr><th class="nw">Question</th><th>Parts printed</th><th class="nw">You answer</th><th>Marks offered</th><th>Marks counted</th></tr>
+<tr><td>Q1 one or two words</td><td class="nw">6</td><td class="nw">4</td><td class="nw">3</td><td class="nw">2</td></tr>
+<tr><td>Q2 full sentences</td><td class="nw">7</td><td class="nw">5</td><td class="nw">7</td><td class="nw">5</td></tr>
+<tr><td>Q3 short answers</td><td class="nw">6</td><td class="nw">3</td><td class="nw">12</td><td class="nw">6</td></tr>
+<tr><td class="nw">Q4 in detail</td><td class="nw">5</td><td class="nw">2</td><td class="nw">15</td><td class="nw">6</td></tr>
+<tr><td>Q5 reference to context</td><td class="nw">2</td><td class="nw">1</td><td class="nw">8</td><td class="nw">4</td></tr>
+<tr><td>Q6 word meanings</td><td class="nw">4</td><td class="nw">4</td><td class="nw">2</td><td class="nw">2</td></tr>
+<tr><td class="nw">Q7 one-mark</td><td class="nw">5</td><td class="nw">3</td><td class="nw">5</td><td class="nw">3</td></tr>
+<tr><td class="nw">Q8 two-mark</td><td class="nw">3</td><td class="nw">2</td><td class="nw">6</td><td class="nw">4</td></tr>
+<tr><td>Q9 three-mark</td><td class="nw">3</td><td class="nw">1</td><td class="nw">9</td><td class="nw">3</td></tr>
+<tr><td>Q10 long answer</td><td class="nw">3</td><td class="nw">1</td><td class="nw">15</td><td class="nw">5</td></tr>
+<tr><td>Q11 question tags</td><td class="nw">7</td><td class="nw">5</td><td class="nw">7</td><td class="nw">5</td></tr>
+<tr><td>Q12 error correction</td><td class="nw">7</td><td class="nw">5</td><td class="nw">7</td><td class="nw">5</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>58</strong></td><td><strong>36</strong></td><td><strong>96</strong></td><td><strong>50</strong></td></tr>
+</table></div></div>
+<h4>What the pattern means for next time</h4>
+<ul>
+<li><strong>Four prose texts would have covered all 23 marks.</strong> The Martyr's Corner and Bina Kutir between them answer Q3, Q4 and Q5 (16 marks), and adding The Verger and A Cup of Tea covers Q1 and Q2. The Voyage was the one text that could have been dropped.</li>
+<li><strong>The cheap questions punish skipping.</strong> Q1's six items come from five different texts, so the half marks are spread thin on purpose. The big marks reward depth; the small ones reward breadth.</li>
+<li><strong>Poetry cannot be narrowed the same way.</strong> Q6's four words already commit you to Strange Meeting, Selkirk and Innisfree, and the 5-mark answer needs one of Ozymandias, Strange Meeting or Selkirk.</li>
+</ul>
+</section>
+
+<section id="source">
+<h2><span class="num">Section 3</span>Where the questions came from</h2>
+<p class="lead">This paper was not written fresh. Almost every item is either the textbook's own end-of-chapter exercise or a question from last year's board paper, and knowing which is which tells you what to revise first next time.</p>
+
+<h3>The textbook's exercise blocks</h3>
+<p>Harmony gives each chapter the same set of exercises, and the paper took one question type from each block:</p>
+<div class="tw"><div class="tw"><table>
+<tr><th class="nw">Question</th><th>Textbook block it comes from</th><th>Shape of the block</th></tr>
+<tr><td class="nw">Q1</td><td>"Answer these questions in one or two words"</td><td>Short factual recall on names, places, numbers</td></tr>
+<tr><td class="nw">Q2</td><td>"Answer these questions in full sentences"</td><td>One sentence each, facts and word meanings</td></tr>
+<tr><td class="nw">Q3</td><td>The short-answer questions</td><td>Two marks, two or three sentences</td></tr>
+<tr><td class="nw">Q4</td><td>The "answer in detail" questions</td><td>Three marks, a paragraph</td></tr>
+<tr><td class="nw">Q5</td><td>"Explain with reference to context"</td><td>One extract, explained in three steps</td></tr>
+<tr><td class="nw">Q6</td><td>"Working with words" / word meanings</td><td>Four half-mark words</td></tr>
+<tr><td class="nw">Q7 – Q10</td><td>The poetry exercises</td><td>Recall, short answer, three-mark, long answer</td></tr>
+<tr><td class="nw">Q11, Q12</td><td>Grammar drills</td><td>Tags and common errors, the board's Unit III</td></tr>
+</table></div></div>
+<p>One item proves the copying: Q1(e), "Which Russian author influenced Katherine Mansfield?", is the first question of the A Cup of Tea chapter's own "one or two words" exercise, word for word. If the block is set, the paper is set.</p>
+
+<h3>What repeated from the 2025 board paper</h3>
+<p>Last year's AHSEC paper asked these, and today's paper asked them again in the same or nearly the same words:</p>
+<ul>
+<li>Which Russian author influenced Katherine Mansfield? (2025 Q1, today Q1(e))</li>
+<li>What was the name of the airport in Guwahati in 1949? (2025 Q1, today Q1(c))</li>
+<li>How much money did Albert Edward have at the bank? (2025 Q1, today Q2(d))</li>
+<li>What did Rama give free with every item? (2025 Q1, today Q2(e))</li>
+<li>The cost of the enamel box (2025 Q1, today Q2(g))</li>
+<li>Why does Rosemary like shopping at antique stores? (2025 Q2, today Q3(a))</li>
+<li>Why did Rama move his stall two hundred yards? (2025 Q2, today Q4(d))</li>
+<li>Who is the speaker in Strange Meeting? (2025 Q7, today Q7(e))</li>
+<li>What will purify the flesh and soul of the mother? (2025 Q7, today Q7(a))</li>
+<li>What led to the giant scorpion shadows on the walls? (2025 Q8, today Q8(b))</li>
+<li>The reference-to-context question, and the four half-mark word meanings, in the same slots.</li>
+</ul>
+<p>Eleven items out of a 50-mark paper. If you revise for one thing before the board exam, revise last year's paper and the chapter exercises, in that order.</p>
+
+<h3>What a paper like this never leaves out</h3>
+<ul>
+<li><strong>The half-mark openers.</strong> Both sections begin with four half-mark items (Q1, Q6). Four marks that need no interpretation, and the cheapest marks on the paper.</li>
+<li><strong>One-word factual recall.</strong> Names, places, numbers, prices. The Martyr's Corner alone gave four such facts today.</li>
+<li><strong>A reference-to-context extract in prose.</strong> Four marks, and it is the only question that cannot be dodged by dropping a text.</li>
+<li><strong>A 5-mark long answer in poetry.</strong> One poem, one paragraph, five marks.</li>
+<li><strong>Question tags and error correction.</strong> Ten marks, identical to the board's Unit III and to the half-yearly. Same two drills every time.</li>
+<li><strong>Choice inside every question.</strong> No question in this paper was compulsory from end to end.</li>
+</ul>
+<div class="note"><strong>Where I am less sure.</strong> The three photos were all legible, so nothing in the paper is a guess. Two answers carry a caveat, and both are marked in the answer sections: the ship's delay in Q3(c), which I could not check against the text itself, and Q1(e), where the question asks about the author's influence (Chekhov) while the story itself names Dostoevsky. Q7(c) has the same fork: the poem first appeared in a newspaper, not a collection.</div>
+</section>
+
+<section id="prose">
+<h2><span class="num">Section 4</span>Section A · Prose · 23 marks</h2>
+<p class="lead">Every part answered, including the ones you may not have chosen.</p>
+
+<h3>1. Answer any four in one or two words <span class="tag">½ × 4 = 2</span></h3>
+<p class="q">(a) What is the full name of the verger?</p>
+<p class="a">Albert Edward Foreman.</p>
+<p class="q">(b) At exactly what time did Rama use to arrive with his load of stuff?</p>
+<p class="a">8:15 in the evening. (The text: "At about 8:15 in the evening he arrived with a load of stuff." "About eight" is also true, but the paper asks for the exact time.)</p>
+<p class="q">(c) What was the name of the airport situated in Guwahati in 1949?</p>
+<p class="a">Kanhikuchi Airport.</p>
+<p class="q">(d) What type of house is "Bina Kutir"?</p>
+<p class="a">An Assam-type house: the old local style with a tin roof, wooden posts and plastered walls, one of the last in a lane of new concrete buildings.</p>
+<p class="q">(e) Which Russian author influenced Katherine Mansfield?</p>
+<p class="a">Anton Chekhov.</p>
+<div class="note">A fork worth knowing. The influence question is Chekhov, and it is the textbook's own exercise item. But the story itself names a different Russian: Rosemary imagines the scene as something out of a Dostoevsky novel. If your teacher's key wants the name inside the text, that is Dostoevsky. If it wants the author's influence, it is Chekhov.</div>
+<p class="q">(f) Where does the younger son go to pursue medical studies?</p>
+<p class="a">Dibrugarh.</p>
+
+<h3>2. Answer any five in full sentences <span class="tag">1 × 5 = 5</span></h3>
+<p class="q">(a) Name the author of the short story "The Verger".</p>
+<p class="a">The author of "The Verger" is W. Somerset Maugham.</p>
+<p class="q">(b) Write the meaning of the following words: beamed, skimming.</p>
+<p class="a">"Beamed" means smiled brightly and happily; the antique-shop man "beamed" whenever Rosemary came in. "Skimming" means reading something quickly to get the general idea, or moving lightly over the surface of something.</p>
+<p class="q">(c) "Bhupen Hazarika had brought his Rolleiflex from home." (True / False)</p>
+<p class="a">False. He did not bring it from home; he bought the Rolleiflex camera at Aden, during the sea voyage.</p>
+<p class="q">(d) How much money did Albert Edward have at the bank?</p>
+<p class="a">A little over thirty thousand pounds.</p>
+<p class="q">(e) What did Rama give free with every item?</p>
+<p class="a">Rama gave chutney free with almost every item he sold.</p>
+<p class="q">(f) Who is Brajen Kalita in the short story "Bina Kutir"?</p>
+<p class="a">Brajen Kalita is the PWD overseer: one of the details the narrator picks up about the people connected with the old house, as he builds its story in his mind.</p>
+<p class="q">(g) What is the cost of the enamel box that Rosemary wanted to buy?</p>
+<p class="a">The enamel box cost twenty-eight guineas.</p>
+
+<h3>3. Answer any three <span class="tag">2 × 3 = 6</span></h3>
+<p class="q">(a) Why does Rosemary like shopping at antique stores?</p>
+<p class="a">For two reasons, and neither is the antiques. She usually had the shop to herself ("It was a shop she liked. For one thing, one usually had it to oneself"), so she was never crowded or hurried. And the shopman was "ridiculously fond of serving her": he beamed whenever she came in, and fussed over her. Both made her feel rich and important. She goes there to be admired, not to buy.</p>
+<p class="q">(b) What did Rama feel about the "young scraggy fellow", the one who did business before Rama arrived?</p>
+<p class="a">He was not really bothered by him. He saw the fellow as a pretender to his throne, but he felt generous about it and said to himself, "Let the poor rat do his business when I am not there." He was sure of his own ground, so he could afford to be kind about a man who sat on his spot until he arrived and moved off a minute before he came.</p>
+<p class="q">(c) The ship set sail later than the scheduled time. How late was the ship?</p>
+<p class="a">One and a half days late.</p>
+<div class="note">This is the one answer I could not check against the text itself: the "one and a half days" comes from the chapter's own question bank, which sets this exact question. Everything else on this page is checked against the stories, poems and the textbook's exercises.</div>
+<p class="q">(d) Who were Rama's customers?</p>
+<p class="a">The poor working people of that part of Malgudi: the cinema crowd coming out after the evening show, the boot-polish boys who shined shoes on the pavement, the blind beggar, the grass-selling women, the jutka-drivers (cart drivers) who left their vehicles for a moment, the wrestler who wanted a duck's egg, and the shop-boys and passers-by. All the small earners of Market Road, spending coppers.</p>
+<p class="q">(e) What does the bank manager suggest to Albert Edward?</p>
+<p class="a">He suggests that he invest the money instead of leaving it on deposit. The bank, he says, will make him out a list of "absolutely gilt-edged securities" (very safe investments) that pay a better rate of interest than a deposit account.</p>
+<p class="q">(f) What is the name of the younger son's wife, and in which part of the house are they seen to be engaged in conversation?</p>
+<p class="a">Her name is Rehana, and the younger son and his wife are seen talking in the backyard of Bina Kutir.</p>
+
+<h3>4. Answer any two in detail <span class="tag">3 × 2 = 6</span></h3>
+<p class="q">(a) How does Katherine Mansfield explore the theme of "class difference" in "A Cup of Tea"?</p>
+<p class="a">Through small things, not speeches. Rosemary has the car, the drawing room, the servants and the twenty-eight-guinea box; Miss Smith has nothing and asks only the price of a cup of tea. The gap is measured in that comparison. Rosemary's kindness is a performance: she takes the girl home to feel generous, and she pictures the scene as something out of a Russian novel, as if the poor were material for her imagination. The girl is never a person to her, only a "little battered creature" she can be kind to. Then Philip says Miss Smith is "astonishingly pretty", and the charity collapses into jealousy in one line. Rosemary pays her off with money, the only thing she has, and the story ends with her asking her husband whether she is pretty. Mansfield's point is that in this world money decides everything, including who may be kind to whom and for how long, and that the rich can pick a poor person up and put her down again without ever seeing her.</p>
+<p class="q">(b) Briefly present your view about Hazarika's experience of visiting a Sri Lankan family home.</p>
+<p class="a">My view is that the visit is the quiet centre of the chapter. In that home he found a piano and children singing English songs, a local household with colonial habits mixed into it, so that a Sri Lankan family could feel like a family in Shillong. Two things follow from that. First, it shows how far colonial influence had reached into ordinary homes, not just offices and clubs. Second, it shows the traveller's habit of measuring everything against home, which is the same instinct that makes him see the Yakuma Natum as Assam's deodhani dance. He travels to America, but the chapter is really about discovering what he carries with him. The visit is where the foreign stops being strange, and that is both a comfort and a small warning.</p>
+<p class="q">(c) How did the manager react upon his discovery that Mr Foreman could neither read nor write?</p>
+<p class="a">He was astonished. The text says he "stared at him as though he were a prehistoric monster", and then burst out, "Good God, man, what would you be now if you had been able to [read and write]?" Foreman's answer is the point of the scene: he would still be verger of St Peter's, Neville Square. The manager can only measure a man by what literacy would have added to him, and cannot see that Foreman valued the job he loved more than the fortune he made. His reaction is the story's irony in one line: the educated man is the one who cannot imagine a good life without the thing he himself has.</p>
+<p class="q">(d) Why did Rama have to move his stall two hundred yards away?</p>
+<p class="a">After the riot, two young men wearing badges told him he could not have his shop there any more. Their leader had fallen on that spot on the night of the police firing, they said, the Municipality had handed the corner to them, and they were building a monument. The spot was cordoned off, money-boxes jingled, a memorial stone went up with ornamental fencing and flower pots, and serious-looking men came to talk there. Rama had no argument against a claim like that, so he moved nearly two hundred yards away, far into the lane, out of the line of sight of his customers. The cinema crowd poured away from him, the jutka-drivers found it too far to come, and the boot-boys went to the scraggy pretender on the opposite pavement, whose fortunes began to rise.</p>
+<p class="q">(e) How does the narrator use the Coca-Cola bottle to facilitate the flight of the narrator's imagination in the story?</p>
+<p class="a">The bottle is his projector. He sits outside the old house with a Coca-Cola, and when he tilts the bottle the dregs at the bottom show him "pictures" of the family who lived there. Out of a shopkeeper's few sentences and that empty bottle he builds a whole household: the Sanskrit-teaching father, the professor son, the doctor son and Rehana, the daughter he decides to call Bina, the quarrel over the younger son's marriage. What he sees is in the bottle, not in the house. The emptiness matters: the house gives him no facts, so his imagination fills the gap, and the ending, the property dispute between the brothers, breaks the picture and shows it was his invention all along.</p>
+
+<h3>5. Explain with reference to context any one <span class="tag">4 × 1 = 4</span></h3>
+<p class="q">(a) "I drew the remaining drink with my last sip, and keeping the bottle at the counter, answerless, I kept looking within its emptiness for a long time."</p>
+<p class="a"><strong>Where it is from.</strong> Saurav Kumar Chaliha's "Bina Kutir". The narrator is house-hunting in Guwahati, and has stopped at the one old Assam-type house left in a lane of new concrete buildings, the house with the bina plant that he names Bina Kutir.</p>
+<p class="a"><strong>What is happening.</strong> He finishes his Coca-Cola at the counter, sets the empty bottle down, and goes on staring into it. "Answerless" because the bottle, like the house, tells him nothing: the family is gone and nobody can say who they were. He keeps looking into "its emptiness" because that emptiness is exactly where his imagination works, and what he sees there is his own invention, not a memory.</p>
+<p class="a"><strong>Why it matters.</strong> The line states the story's method in one image. A few scraps from the stationery-shop boy plus an empty bottle produce a whole family, and the last part of the story takes that family apart again. It also carries his longing: he wants the old Guwahati back, and the bottle cannot give it to him.</p>
+<p class="q">(b) "One night, when he went home with just two annas in his bag, he sat up on the pyol and announced to his wife, 'I believe our business is finished. Let us not think of it any more.'"</p>
+<p class="a"><strong>Where it is from.</strong> R. K. Narayan's "The Martyr's Corner". Rama, who sold bondas and chappatis at the corner of Market Road, has been moved two hundred yards away after the corner was taken for a memorial.</p>
+<p class="a"><strong>What is happening.</strong> Since the move his customers have not found him. He carries back unsold food, warms it up and sells it again the next day, and people begin to say his quality has gone down. One night he comes home with two annas in his cloth bag instead of the ten rupees he used to make, sits up on the pyol (the raised platform outside his house, where he sleeps), and tells his wife the business is finished.</p>
+<p class="a"><strong>Why it matters.</strong> The two annas measure the whole fall. There is no anger in the line, only acceptance, and "Let us not think of it any more" is the tragedy said plainly: a man who worked from three in the morning gives up quietly. The corner he lost is now a martyr's memorial, and the story's real martyr is Rama. It also sets up the last line of the story, where he tells a rude customer, "I was once a hotel-owner myself."</p>
+</section>
+
+<section id="poetry">
+<h2><span class="num">Section 5</span>Section B · Poetry · 17 marks</h2>
+
+<h3>6. Give the meaning of the following words <span class="tag">½ × 4 = 2</span></h3>
+<ul class="wm">
+<li><span class="w">Quivering</span> — trembling, shaking slightly</li>
+<li><span class="w">Citadels</span> — strong forts, the fortified towers of a city</li>
+<li><span class="w">Affliction</span> — suffering, pain, trouble</li>
+<li><span class="w">Glade</span> — an open clearing in a wood</li>
+</ul>
+<p>Where they sit: quivering is in "Strange Meeting", affliction in "The Solitude of Alexander Selkirk" ("Gives even affliction a grace"), and glade in "The Lake Isle of Innisfree" ("the bee-loud glade").</p>
+
+<h3>7. Answer any three <span class="tag">1 × 3 = 3</span></h3>
+<p class="q">(a) What will purify the flesh and soul of the mother in the poem "Night of the Scorpion"?</p>
+<p class="a">The scorpion's poison. The peasants believe the sting will burn away the sins of her previous birth, so that her flesh is purified of desire and her spirit of ambition, and her next birth will be free of pain.</p>
+<p class="q">(b) What kind of an island was Selkirk marooned on?</p>
+<p class="a">A lonely, deserted island (Juan Fernández, off the coast of Chile), out of reach of people, with no human company at all, only wild animals.</p>
+<p class="q">(c) Name the collection of poetry in which "Ozymandias of Egypt" got first published.</p>
+<p class="a">It first appeared in The Examiner, a London weekly paper, in 1818.</p>
+<div class="note">The question says "collection", but the poem was first printed in a newspaper, not a book. If your teacher means a book, it was collected in Shelley's Rosalind and Helen volume the next year, 1819. "The Examiner, 1818" is the answer the chapter's own question bank gives.</div>
+<p class="q">(d) Which words are used to describe Death in the poem?</p>
+<p class="a">"Kindly" ("He kindly stopped for me") and "Civility" ("His Civility"). Death is also described as driving slowly and knowing "no haste", which makes him a polite gentleman caller rather than something to fear.</p>
+<p class="q">(e) Who is the speaker in "Strange Meeting"?</p>
+<p class="a">A soldier who has escaped from a battle and finds himself in the underworld, or hell, where he meets the enemy soldier he killed the day before.</p>
+
+<h3>8. Answer any two <span class="tag">2 × 2 = 4</span></h3>
+<p class="q">(a) Where is Innisfree located? What does the speaker mean by "peace comes dropping slow"?</p>
+<p class="a">Innisfree is a small island in Lough Gill, County Sligo, in the west of Ireland. "Peace comes dropping slow" means that peace arrives slowly and gently, a little at a time, like dew falling, not all at once. It comes from the quiet of the island: the veils of the morning, the cricket singing, midnight "a glimmer" and noon "a purple glow", and the lake water lapping by the shore.</p>
+<p class="q">(b) What led to the formation of giant scorpion shadows on the walls of the speaker's hut?</p>
+<p class="a">The scorpion had crawled under a sack of rice to escape the rain. When the peasants came with candles and lanterns to search for it, the moving light threw its huge, twisted shadow on the mud-baked walls, so that it looked like a giant scorpion, and the shadows of the crowd added to the fear.</p>
+<p class="q">(c) What is the emotional state of Alexander Selkirk in the poem?</p>
+<p class="a">He is lonely, sad and bitter. He is "out of humanity's reach", he must "finish his journey alone", he starts at the sound of his own voice, and he would rather live "in the midst of alarms", among noise and danger, than "reign in this horrible place". He longs for society, friendship and love, and he feels his solitude as a punishment.</p>
+
+<h3>9. Answer any one <span class="tag">3 × 1 = 3</span></h3>
+<p class="q">(a) What does the mother's reaction to the scorpion's sting suggest about her character in the poem "Night of the Scorpion"?</p>
+<p class="a">It shows a selfless, brave and uncomplaining woman. She does not cry out, and she does not blame anyone. When she finally speaks she says only, "Thank God the scorpion picked on me and spared my children." Her first thought is for her children, and she accepts her pain without bitterness. Set against the fussing peasants with their candles and incantations, the father's worry and the holy man's rites, her one quiet line is the moral centre of the poem: she is the only person in it who is not making a performance out of her suffering.</p>
+<p class="q">(b) What is the significance of the Lake Isle of Innisfree to the speaker?</p>
+<p class="a">It is his dream of peace and escape. Standing on the roadway or on "the pavements grey" of the city, he hears the water lapping in "the deep heart's core", so Innisfree is not only a place he means to go to but a place he carries inside him. It stands for simple living, a small cabin of clay and wattles, nine rows of beans and a hive for the honey-bee, and for the quiet of nature against the noise of the city. It is a promise he keeps to himself, and the poem's power comes from the fact that he is not there yet.</p>
+<p class="q">(c) What is the main idea of the poem "Because I Could Not Stop for Death"?</p>
+<p class="a">Death is certain and cannot be avoided, and when it comes it is not violent but polite and unhurried, like a gentleman caller. The poem turns dying into a slow carriage ride: past the school where children play at recess, past the fields of grain, past the setting sun, to a house that "seemed a swelling of the ground", which is the grave. The speaker has put away her work and her leisure to go with him, and the poem ends in eternity. The idea is that life is a journey that ends in death, and that death is calm, ordinary and final, with immortality riding along in the carriage.</p>
+
+<h3>10. Answer any one <span class="tag">1 × 5 = 5</span></h3>
+<p class="q">(a) Bring out the central idea contained in the poem "Ozymandias of Egypt" by P. B. Shelley.</p>
+<p class="a">The poem is about the pride of power and how little of it lasts. A traveller from an old land describes a broken statue in the desert: two huge legs, a smashed face half sunk in the sand, and on the pedestal the words "My name is Ozymandias, king of kings: Look on my works, ye Mighty, and despair!" Around the statue there is nothing. "The lone and level sands stretch far away." The king meant the statue to announce his power forever, and time has made it a ruin. Shelley's irony works two ways. The command to other mighty men to "despair" is absurd, because there is nothing left to see. And the only thing that survived is the sculptor's art: the "sneer of cold command" is still readable on the face, so the king's own contempt has been preserved by another man's skill while his empire has gone. The central idea is the emptiness of human ambition: tyrants believe their works will outlast them, and the desert is the answer.</p>
+<p class="q">(b) What is the significance of the title "Strange Meeting"?</p>
+<p class="a">The title works on several levels. The meeting is strange because of who meets: the speaker, escaping battle down a tunnel, finds himself in hell and is greeted by a dead man who says, "I am the enemy you killed, my friend" — a killer meeting his victim, and an enemy speaking as a friend. It is strange because both men are dead, and only then can they speak plainly: "the truth untold, the pity of war". It is strange because the man he killed might have been a friend; the war made them enemies for nothing. And it is strange because the hell they meet in is not fire but the war itself, a tunnel "scooped" through granite by "titanic wars". The title holds the poem's whole irony: the one honest meeting between two men happens after both of them are dead.</p>
+<p class="q">(c) How does the poem "The Solitude of Alexander Selkirk" explore the theme of isolation and power?</p>
+<p class="a">Cowper gives Selkirk the language of a king and then takes the kingship apart. He is "monarch of all I survey", his right "there is none to dispute", he is "lord of the fowl and the brute" — absolute power over an island. But there is nobody to rule and nobody to talk to. He is "out of humanity's reach", he must "finish his journey alone", he never hears "the sweet music of speech" and starts at the sound of his own voice. Even the animals are no company: they are so unused to man that "their tameness is shocking to me". So the poem's argument is that power without society is worth nothing. He would rather "dwell in the midst of alarms", among people and danger, than "reign in this horrible place". What makes a life human is company, friendship and love, not command. The poem ends by accepting his lot as mercy, "There is mercy in every place... Gives even affliction a grace", but the loneliness is not cured by the thought.</p>
+</section>
+
+<section id="grammar">
+<h2><span class="num">Section 6</span>Section C · Grammar · 10 marks</h2>
+
+<h3>11. Rewrite adding appropriate tag questions to any five <span class="tag">1 × 5 = 5</span></h3>
+<p class="lead">The rule in one line: a positive statement takes a negative tag, a negative statement takes a positive tag, and the tag repeats the auxiliary and the subject.</p>
+<ul class="qa">
+<li><span class="qq">(a) There are four pens on the table.</span> <span class="aa">There are four pens on the table, aren't there?</span></li>
+<li><span class="qq">(b) Please don't smoke here.</span> <span class="aa">Please don't smoke here, will you?</span></li>
+<li><span class="qq">(c) Let's go on a road trip.</span> <span class="aa">Let's go on a road trip, shall we?</span></li>
+<li><span class="qq">(d) She walks to her office every day.</span> <span class="aa">She walks to her office every day, doesn't she?</span></li>
+<li><span class="qq">(e) No one came to the rescue.</span> <span class="aa">No one came to the rescue, did they?</span></li>
+<li><span class="qq">(f) We hadn't much time to spare.</span> <span class="aa">We hadn't much time to spare, had we?</span></li>
+<li><span class="qq">(g) There is no food left.</span> <span class="aa">There is no food left, is there?</span></li>
+</ul>
+<p>Three of these are traps. "No one" is negative, so the tag is positive and the pronoun is "they", not "he". "Hadn't" is already negative, so the tag is "had we", not "hadn't we". And a request with "please" takes "will you", never "don't you".</p>
+
+<h3>12. Correct the errors in these sentences and rewrite them <span class="tag">1 × 5 = 5</span></h3>
+<ul class="qa">
+<li><span class="qq">(a) She is worst than her friend.</span> <span class="aa">She is worse than her friend.</span> (Two people are compared, so the comparative "worse", not the superlative "worst".)</li>
+<li><span class="qq">(b) He is the braver of the three.</span> <span class="aa">He is the bravest of the three.</span> (Three or more takes the superlative.)</li>
+<li><span class="qq">(c) He said me to go.</span> <span class="aa">He told me to go.</span> ("Tell" takes the person; "say" does not: "He said to me, 'Go.'")</li>
+<li><span class="qq">(d) Whoever excels he will get a prize.</span> <span class="aa">Whoever excels will get a prize.</span> ("Whoever" is already the subject of "excels" and of "will get"; the extra "he" has no work.)</li>
+<li><span class="qq">(e) One of my friend told me so.</span> <span class="aa">One of my friends told me so.</span> ("One of" takes a plural noun.)</li>
+<li><span class="qq">(f) She is best player in the team.</span> <span class="aa">She is the best player in the team.</span> (The superlative takes "the".)</li>
+<li><span class="qq">(g) Mathematics are my favourite subject.</span> <span class="aa">Mathematics is my favourite subject.</span> (The name of a subject is singular, like "Physics" and "Economics".)</li>
+</ul>
+</section>
+
+<section id="pack">
+<h2><span class="num">Section 7</span>What the pack already had</h2>
+<p class="lead">Cross-checked against the pack's "Likely exam questions" and word meanings, text by text. Short version: the pack covered most of the factual ground, and missed the four questions that needed a reason rather than a fact.</p>
+
+<h3>Came up, and the pack had it</h3>
+<ul>
+<li>The airport in Guwahati in 1949: Kanhikuchi (Q1(c)).</li>
+<li>The enamel box: twenty-eight guineas (Q2(g)).</li>
+<li>The money at the bank: a little over thirty thousand pounds (Q2(d)).</li>
+<li>Chutney free with almost every item (Q2(e)).</li>
+<li>The Rolleiflex, as a true/false: the pack says he bought it at Aden, so the answer is False (Q2(c)).</li>
+<li>Rama's hours and his customers (Q1(b), Q3(d)); the move two hundred yards (Q4(d)).</li>
+<li>Brajen Kalita the PWD overseer (Q2(f)); Rehana and Dibrugarh (Q1(f), Q3(f)); the Assam-type house (Q1(d)).</li>
+<li>The Coca-Cola bottle and the dregs (Q4(e), Q5(a)).</li>
+<li>Ozymandias first published in The Examiner (Q7(c)); Death as "kindly" and civil (Q7(d)); the speaker in Strange Meeting (Q7(e)); Selkirk's island (Q7(b)).</li>
+<li>The mother purified by the poison (Q7(a)); the scorpion shadows thrown by candles and lanterns (Q8(b)); Innisfree's location (Q8(a)).</li>
+<li>Word meanings: quivering and glade were both in the pack's word blocks (Q6).</li>
+<li>Grammar: the pack drilled 12 tags and 12 corrections, the same two items as Q11 and Q12.</li>
+</ul>
+
+<h3>Came up in a form the pack did not cover</h3>
+<ul>
+<li><strong>Which Russian author influenced Katherine Mansfield (Q1(e)).</strong> The pack had the in-text question, "Which Russian writer is mentioned? Dostoevsky." The paper asked about the influence, which is Chekhov. Two different answers, one word apart.</li>
+<li><strong>How late was the ship (Q3(c)).</strong> The pack had the ship's name and the thirteen-day voyage, not the one-and-a-half-day delay.</li>
+<li><strong>Why Rosemary likes shopping at antique stores (Q3(a)).</strong> The pack had the shop and the box, not the reason: the privacy and the flattery.</li>
+<li><strong>What Rama felt about the scraggy fellow (Q3(b)).</strong> The pack had the riot and the memorial, not this line.</li>
+<li><strong>Hazarika's visit to a Sri Lankan family home (Q4(b)).</strong> The pack had the Yakuma Natum, not the piano and the English songs in the house.</li>
+<li><strong>Citadels and affliction as vocabulary (Q6).</strong> Neither word was in the pack's word blocks.</li>
+<li><strong>The 4-mark reference-to-context question (Q5).</strong> The pack had no extract question at all: its practice paper followed the half-yearly shape, which had no reference-to-context. That is the biggest gap, and the one to fix before the board paper, because the board sets it every year.</li>
+</ul>
+<div class="note">One more thing for next time. This paper put no writing question and no comprehension in, but the board paper does both: a 10-mark essay and a 10-mark comprehension passage. The pack's practice paper was the right shape for March, so keep it, and add the extract question that was missing.</div>
+</section>
+
+<footer class="noprint">
+<p>2026 H.S. Second Year Revisionary Examination · Alternative English · Full marks 50 · Time 2 hours</p>
+<p>Answers checked against the texts, the textbook's exercises and the chapter question banks. Two caveats are marked in place: Q3(c) and Q1(e).</p>
+</footer>
+
+</div>
+</body>
+</html>
