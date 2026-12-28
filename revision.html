@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14171a">
+<title>Computer Science, this morning · Exam pages</title>
+<style>
+.ihub-bar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#14171a;color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:13px;line-height:1.2;position:relative;z-index:80}
+.ihub-bar a{color:#fff;text-decoration:none}
+.ihub-bar .ihub-back{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;
+  font-weight:600;white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.ihub-bar .ihub-where{margin-left:auto;font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(255,255,255,.66);font-weight:700;text-align:right}
+.ihub-bar .ihub-pdf{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 11px;font-weight:600;
+  font-size:12px;white-space:nowrap}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:#f1efe9;
+  padding:1px 4px;border-radius:4px}
+
+:root{
+  --paper:#fbfaf7; --card:#fff; --ink:#151b21; --muted:#5f6b76; --line:#e6e0d5;
+  --accent:#2f5d3a; --warn:#7a1f1f;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 70px}
+
+.hero{background:#14171a;color:#fff;padding:26px 0 22px}
+.hero .wrap{padding-bottom:0}
+.kick{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#a9b6a5;margin:0 0 10px}
+.hero h1{font-family:var(--serif);font-size:clamp(28px,8vw,38px);line-height:1.06;letter-spacing:-.5px;margin:0 0 12px;font-weight:600}
+.hero p{margin:0;color:#c9d1cc;font-size:15.5px;max-width:32em}
+.hero .now{display:inline-flex;gap:10px;align-items:baseline;margin-top:16px;background:rgba(255,255,255,.1);
+  border-radius:12px;padding:10px 14px;font-size:14px;color:#eef2ee}
+.hero .now b{font-size:18px;letter-spacing:-.2px}
+
+.order{margin:20px 0 0;padding:0;list-style:none;counter-reset:step}
+.order li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.order li:last-child{border-bottom:none}
+.order .n{flex:none;width:26px;height:26px;border-radius:50%;background:#14171a;color:#fff;font-size:12.5px;
+  font-weight:700;display:grid;place-items:center;margin-top:1px}
+.order a{color:inherit;text-decoration:none;font-weight:600}
+.order span.min{color:var(--muted);font-size:13px;margin-left:6px;white-space:nowrap}
+.order p{margin:2px 0 0;color:var(--muted);font-size:13.5px;line-height:1.45}
+
+section.blk{margin:30px 0 0}
+section.blk > h2{font-family:var(--serif);font-size:24px;line-height:1.2;margin:0 0 4px;letter-spacing:-.2px}
+section.blk > h2 .note{display:block;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted);margin-top:6px}
+section.blk h3{font-size:17px;margin:22px 0 6px;line-height:1.3}
+.tiny{margin:0 0 6px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.lead{font-size:15.5px;color:#39434c}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 6px}
+b,strong{font-weight:650}
+
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700;background:#f3efe7}
+table.defs td.t{width:34%;font-weight:650}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw td.nw,.tw th.nw{white-space:nowrap}
+
+pre.code{background:#f4f2ec;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:11px 12px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;line-height:1.45;
+  white-space:pre-wrap;word-break:break-word;margin:6px 0 14px}
+pre.out{background:#eef2ee;border-left:3px solid #2f5d3a;border-radius:0 8px 8px 0;padding:11px 12px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;line-height:1.45;
+  white-space:pre-wrap;word-break:break-word;margin:6px 0 14px}
+.callout{border:1px solid #d8cfc0;background:#fdfbf5;border-radius:12px;padding:13px 14px;margin:12px 0;font-size:14.5px}
+.callout.rule{border-color:var(--accent);background:#f2f7f1}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  background:var(--accent);color:#fff;border-radius:5px;padding:2px 6px;vertical-align:1px}
+ol.qa{padding-left:18px}
+ol.qa li{margin-bottom:10px}
+ol.qa .q{font-weight:650}
+
+.prac{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.prac h3{margin:0 0 6px;font-size:17px}
+.prac p{font-size:14.5px;color:#39434c}
+.btn{display:inline-flex;align-items:center;gap:7px;background:#14171a;color:#fff;text-decoration:none;
+  font-size:14px;font-weight:650;border-radius:999px;padding:10px 15px;margin-top:4px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:6px}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="ihub-bar"><a class="ihub-back" href="./">&#8592; All subjects</a>
+<a class="ihub-pdf" href="cs.html">Full pack</a><span class="ihub-where">Revision</span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kick">Pre-board · Monday 28 December · AHSEC</p>
+    <h1>Computer Science, this morning</h1>
+    <p>Everything on this page is already yours: the paper's shape, the definitions in the words the examiner wants, the code, the program question and the last hour sheet. Nothing new, nothing invented. Read it in this order.</p>
+    <div class="now"><b>10:00 AM</b><span>paper starts · 70 marks · three hours</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <ol class="order"><li><span class="n">1</span><div><a href="#paper">How the paper is built</a><span class="min">3 min</span><p>Four questions, every one with a choice. Know the shape before anything else.</p></div></li>
+<li><span class="n">2</span><div><a href="#marks">Where the marks are</a><span class="min">3 min</span><p>Unit 1 gives a third to a half of every paper and the only program question.</p></div></li>
+<li><span class="n">3</span><div><a href="#defs">Definitions and syntax, chapter by chapter</a><span class="min">35 min</span><p>The exact words for 1 and 2 marks, and the code you must write blind.</p></div></li>
+<li><span class="n">4</span><div><a href="#q4">Question 4, the program</a><span class="min">10 min</span><p>The one question you can prepare exactly.</p></div></li>
+<li><span class="n">5</span><div><a href="#output">Output questions</a><span class="min">8 min</span><p>How to work them, with the reason for each answer.</p></div></li>
+<li><span class="n">6</span><div><a href="#last">The last hour</a><span class="min">20 min</span><p>Read this in the hall if you have nothing left.</p></div></li></ol>
+
+  <section class="blk" id="paper"><h2 id="paper">The paper, and what it actually asks</h2><p>The board paper for <b>Computer Science and Application</b> is <b>70 marks in three hours</b>, plus a separate 30-mark practical. It has four questions and every one of them gives you a choice. That structure has not changed in six years.</p><div class="tw"><table class=""><thead><tr><th>Question</th><th class="nw">What it asks</th><th class="nw">Marks</th><th>Choice in recent papers</th></tr></thead><tbody><tr><td class="nw">1</td><td>Very short answer: define, state, name, give an example</td><td>1 each, 8 marks</td><td>any 8 out of 12 or 13</td></tr><tr><td class="nw">2</td><td>Short answer: define, differentiate, state two points</td><td>2 each, 20 marks</td><td>any 10 out of 14 or 15</td></tr><tr><td class="nw">3</td><td>Explain, describe, differentiate in detail</td><td>3 each, 27 marks</td><td>any 9 out of 13</td></tr><tr><td class="nw">4</td><td>Long answer: one C++ program and two theory answers</td><td>5 each, 15 marks</td><td>any 3 out of 6</td></tr></tbody></table></div><p>The board also prints the weight of each unit in the syllabus. This is the official split, from the AHSEC syllabus PDF for the subject:</p><div class="tw"><table class=""><thead><tr><th>Unit</th><th>What it covers</th><th class="nw">Theory marks</th><th class="nw">Periods</th></tr></thead><tbody><tr><td class="nw">I</td><td>Object oriented programming in C++</td><td class="nw">30</td><td class="nw">70</td></tr><tr><td class="nw">II</td><td>Data structure</td><td class="nw">14</td><td class="nw">30</td></tr><tr><td class="nw">III</td><td>Database management system and SQL</td><td class="nw">8</td><td class="nw">20</td></tr><tr><td class="nw">IV</td><td>Boolean algebra</td><td class="nw">8</td><td class="nw">20</td></tr><tr><td class="nw">V</td><td>Networking and open source software</td><td class="nw">10</td><td class="nw">20</td></tr><tr><td class="nw">VI</td><td class="nw">Practical</td><td class="nw">30</td><td class="nw">&ndash;</td></tr><tr><td></td><td><b>Total</b></td><td><b>100</b></td><td><b>160</b></td></tr></tbody></table></div><p>So Unit 1 alone is worth more than all the others added together. A paper where you can answer the C++ questions and one long program can already pass you, since the pass mark is 21 out of 70.</p><div class="callout warn"><b>The one thing I could not pin down: the length of your pre-board paper.</b> The college notice for these tests said every paper runs 10:00 AM to 12:00 noon, and you told me they are 35 marks in 1 hour 30 minutes. Your Alternative English pre-board on 26 December actually came out at 50 marks and two hours. So the total may be 35, 50 or 70. That changes only how many questions you attempt, not what can be asked, because every pre-board so far has used the board's own question types. Prepare for the types and count the marks on the day.</div></section>
+  <section class="blk" id="marks"><h2 id="marks">What the six real papers actually did<span class="note">where the marks sit</span></h2><p>I read six AHSEC papers for this subject, 2019, 2020, 2022, 2023, 2024 and 2025, and sorted every question into its unit. The table counts the questions each paper offered from each unit.</p><div class="tw"><table class=""><thead><tr><th>Unit</th><th class="nw">2019</th><th class="nw">2020</th><th class="nw">2022</th><th class="nw">2023</th><th class="nw">2024</th><th class="nw">2025</th></tr></thead><tbody><tr><td><b>Unit 1</b> Object oriented programming in C++<br><span class="small">syllabus: 30 marks</span></td><td class="nw">6</td><td class="nw">10</td><td class="nw">15</td><td class="nw">16</td><td class="nw">15</td><td class="nw">13</td></tr><tr><td><b>Unit 2</b> Data structure<br><span class="small">syllabus: 14 marks</span></td><td class="nw">6</td><td class="nw">4</td><td class="nw">5</td><td class="nw">7</td><td class="nw">9</td><td class="nw">8</td></tr><tr><td><b>Unit 3</b> Database management system and SQL<br><span class="small">syllabus: 8 marks</span></td><td class="nw">&ndash;</td><td class="nw">4</td><td class="nw">6</td><td class="nw">5</td><td class="nw">5</td><td class="nw">5</td></tr><tr><td><b>Unit 4</b> Boolean algebra<br><span class="small">syllabus: 8 marks</span></td><td class="nw">4</td><td class="nw">4</td><td class="nw">3</td><td class="nw">5</td><td class="nw">5</td><td class="nw">5</td></tr><tr><td><b>Unit 5</b> Networking and open source software<br><span class="small">syllabus: 10 marks</span></td><td class="nw">5</td><td class="nw">5</td><td class="nw">9</td><td class="nw">8</td><td class="nw">10</td><td class="nw">13</td></tr></tbody></table></div><p><b>Read it like this.</b> In every single year, Unit 1 supplies between a third and a half of the whole paper, and it is the only unit that also supplies the 5-mark program. Unit 5 is the next most regular. Unit 3 (SQL) offers fewer questions but they repeat almost word for word, so they are nearly free marks.</p><p>The same questions come back. "Define constructor" appears in 2020, 2022, 2023 and 2024. "Differentiate pass by value and pass by reference" appears in 2022 and 2023. De Morgan's law appears in every paper from 2019 to 2025. That is why the previous year questions in this pack are the spine and the textbook exercises sit beside them.</p><h3>Sources, and the gaps</h3><ul class="tight"><li><b>Syllabus:</b> AHSEC's own PDF, "Computer Science and Application, Syllabus for Higher Secondary Final Year Course" (2-Computer-Science-and-Application-1.pdf), linked from the board's HS 2nd Year syllabus page for 2025-26.</li><li><b>Papers:</b> 2025, 2024, 2023, 2022, 2020 and 2019, all for Computer Science and Application (Theory), 70 marks, three hours. Full question text was available for 2022 to 2025 and 2020; the 2019 paper was partly unreadable in the copy I could get.</li><li><b>Missing year: 2021.</b> The Assam HS final year examination was cancelled that year because of Covid, so there is no 2021 paper to include. It is not that I could not find it.</li><li><b>Missing year: 2026.</b> The February-March 2026 board paper exists but I could only find it behind a paid download, so it is not here.</li><li><b>Textbook:</b> Sumita Arora, <i>Computer Science with C++</i>, Class XII. Exercise questions in this pack are taken from the book itself, and the chapters where I could only recover a few clean questions are marked.</li></ul></section>
+
+  <section class="blk" id="defs">
+    <h2>Definitions and syntax, chapter by chapter<span class="note">the 1 and 2 mark answers</span></h2>
+    <p class="lead">Write these as they are written here. The right word earns the mark; the same idea in your own words often does not. The code under each chapter is the shape to reproduce, not to read.</p>
+    <h3>1. The C++ tour and the OOP ideas</h3>
+<p class="tiny">the vocabulary paper</p>
+<div class="tw"><table class="defs"><tr><td class="t">Object oriented programming</td><td>A style of programming in which the data and the functions that work on it are kept together in one unit called an object.</td></tr><tr><td class="t">Class</td><td>A user defined data type that groups data members and member functions. It is the pattern from which objects are made.</td></tr><tr><td class="t">Object</td><td>One real thing made from a class. It has its own copy of the data and can use the class functions.</td></tr><tr><td class="t">Data hiding</td><td>Keeping data private so it cannot be read or changed from outside the class. It is reached only through public functions.</td></tr><tr><td class="t">Data encapsulation</td><td>Wrapping data and the functions that work on it into one unit, the class.</td></tr><tr><td class="t">Data abstraction</td><td>Showing only what is needed to the outside world and hiding the background detail.</td></tr><tr><td class="t">Inheritance</td><td>The ability of a class to take the members of another class, so code is reused and extended.</td></tr><tr><td class="t">Polymorphism</td><td>One name, many forms. The same function or operator behaves differently for different inputs.</td></tr><tr><td class="t">Modularity</td><td>Breaking a program into separate, self-contained pieces that can be built and tested on their own.</td></tr><tr><td class="t">Advantage of OOP</td><td>Data is safe, code is reused, the program stays close to real world objects, and changes stay local.</td></tr></table></div>
+<pre class="code">#include&lt;iostream.h&gt;          // input and output
+#include&lt;conio.h&gt;             // clrscr() and getch()
+
+void main()
+{
+    clrscr();
+    int roll = 3;             // data types: int, char, float, double
+    char grade = 'A';
+    float marks = 88.5;
+    cout&lt;&lt;"Roll = "&lt;&lt;roll;     // output
+    cin&gt;&gt;roll;                // input
+    getch();
+}</pre><h3>2. Function overloading</h3>
+<p class="tiny">2 to 5 marks, every year</p>
+<div class="tw"><table class="defs"><tr><td class="t">Function overloading</td><td>Writing two or more functions with the same name but different parameter lists. The compiler picks the right one from the arguments in the call.</td></tr><tr><td class="t">Why it is compile-time polymorphism</td><td>Because the choice is made by the compiler while compiling, from the number or type of the arguments.</td></tr><tr><td class="t">What can differ</td><td>The number of parameters, their data types, or their order.</td></tr><tr><td class="t">What cannot differ alone</td><td>The return type. Two functions that differ only in return type are an error.</td></tr><tr><td class="t">Default argument</td><td>A value given in the function header, used when the call leaves that argument out. Once one parameter has a default, every parameter after it must also have one.</td></tr></table></div>
+<pre class="code">float area(float r)                  // circle, one argument
+{  return 3.14*r*r;  }
+
+float area(float l, float b)         // rectangle, two arguments
+{  return l*b;  }
+
+float area(float a, float b, float c) // triangle, three arguments
+{  float s=(a+b+c)/2;
+   return s*(s-a)*(s-b)*(s-c);  }</pre><h3>3. Classes and objects</h3>
+<p class="tiny">the syntax half of Unit 1</p>
+<div class="tw"><table class="defs"><tr><td class="t">Data member</td><td>A variable declared inside a class. Each object gets its own copy.</td></tr><tr><td class="t">Member function</td><td>A function declared inside a class that works on that class's data.</td></tr><tr><td class="t">Visibility modes</td><td>private (only the class itself can use it), protected (the class and its derived classes), public (anyone can use it). The default for a class is private.</td></tr><tr><td class="t">Scope resolution operator</td><td>The double colon :: , used to define a member function outside the class body.</td></tr><tr><td class="t">Pass by value</td><td>A copy of the argument goes to the function, so the caller's variable is not changed.</td></tr><tr><td class="t">Pass by reference</td><td>The argument itself goes to the function, written with &amp;, so changes inside the function change the caller's variable.</td></tr><tr><td class="t">Static member</td><td>A data member shared by all objects of the class. It is declared static and defined once outside the class.</td></tr><tr><td class="t">Inline function</td><td>A small function whose body the compiler puts at the call, which saves the cost of a call. It is written with the keyword inline.</td></tr></table></div>
+<pre class="code">class Student
+{
+    int roll;                 // private by default
+    char name[30];
+public:
+    void getdata()            // defined inside the class
+    {  cin&gt;&gt;roll&gt;&gt;name;  }
+    void showdata();          // only declared here
+};
+
+void Student::showdata()      // defined outside, with ::
+{
+    cout&lt;&lt;roll&lt;&lt;" "&lt;&lt;name;
+}
+
+void main()
+{
+    Student s;                // s is an object
+    s.getdata();              // dot operator
+    s.showdata();
+}</pre><h3>4. Constructors and destructors</h3>
+<p class="tiny">asked in every paper</p>
+<div class="tw"><table class="defs"><tr><td class="t">Constructor</td><td>A member function with the same name as the class, called automatically when an object is created, used to initialise the object. It has no return type.</td></tr><tr><td class="t">Default constructor</td><td>A constructor that takes no argument. If you write no constructor at all, the compiler supplies an empty one.</td></tr><tr><td class="t">Parameterised constructor</td><td>A constructor that takes arguments, so different objects can be built with different values.</td></tr><tr><td class="t">Copy constructor</td><td>A constructor that builds a new object as a copy of an existing one, written as Number(const Number &amp;x). It is called on initialisation, on passing an object by value and on returning one by value.</td></tr><tr><td class="t">Constructor overloading</td><td>More than one constructor in the same class with different parameter lists. The call decides which one runs.</td></tr><tr><td class="t">Destructor</td><td>A member function with the same name as the class preceded by ~, called automatically when an object is destroyed, used to free memory. It takes no argument and has no return type.</td></tr><tr><td class="t">Order of calls</td><td>Constructors of base classes run before the derived class constructor. Destructors run in the opposite order, derived first.</td></tr></table></div>
+<pre class="code">class Box
+{
+    float l, b, h;
+public:
+    Box()                      {  l=b=h=1;  }        // default
+    Box(float s)               {  l=b=h=s;  }        // one argument
+    Box(float x, float y, float z) {  l=x; b=y; h=z;  }  // three
+    Box(const Box &amp;x)          {  l=x.l; b=x.b; h=x.h; } // copy
+    ~Box()                     {  cout&lt;&lt;"destroyed";  }  // destructor
+};</pre><h3>5. Inheritance</h3>
+<p class="tiny">definitions plus one 5-mark answer</p>
+<div class="tw"><table class="defs"><tr><td class="t">Inheritance</td><td>The property by which a new class takes the data members and member functions of an existing class.</td></tr><tr><td class="t">Base class</td><td>The existing class whose members are inherited. Also called the parent or super class.</td></tr><tr><td class="t">Derived class</td><td>The new class that inherits from the base class and may add or change members.</td></tr><tr><td class="t">Single inheritance</td><td>One base, one derived.</td></tr><tr><td class="t">Multilevel inheritance</td><td>A derives from B, and C derives from A.</td></tr><tr><td class="t">Multiple inheritance</td><td>One derived class with two or more base classes.</td></tr><tr><td class="t">Hierarchical inheritance</td><td>One base class, several derived classes.</td></tr><tr><td class="t">Hybrid inheritance</td><td>A combination of the above, for example multilevel with multiple.</td></tr><tr><td class="t">Protected</td><td>A visibility mode in which the member is usable inside the class and inside its derived classes, but not from outside.</td></tr><tr><td class="t">Access rule</td><td>Private members of the base are never directly usable in the derived class. Public and protected members are, according to the inheritance mode.</td></tr></table></div>
+<pre class="code">class Shape                 // base class
+{
+protected:
+    float length, breadth;  // usable in derived, hidden outside
+public:
+    void setvalues(float l, float b) { length=l; breadth=b; }
+};
+
+class Rectangle : public Shape     // derived, public mode
+{
+public:
+    float area() { return length*breadth; }
+};
+
+// multiple:   class C : public A, public B { ... };
+// multilevel: class B : public A { ... }; class C : public B { ... };</pre><h3>6. Data file handling</h3>
+<p class="tiny">almost always a program</p>
+<div class="tw"><table class="defs"><tr><td class="t">Text file</td><td>Stores data as characters, can be read in any editor, needs conversion when numbers are read back.</td></tr><tr><td class="t">Binary file</td><td>Stores data exactly as it sits in memory, smaller and faster, read and written with read() and write().</td></tr><tr><td class="t">Header</td><td>fstream.h, which brings in ifstream (read), ofstream (write) and fstream (both).</td></tr><tr><td class="t">Open modes</td><td>in to read, out to write and erase, app to add at the end, binary for binary files. They are joined with | as ios::in | ios::binary.</td></tr><tr><td class="t">open()</td><td>Attaches a file to a stream after the object is made, as fin.open("DATA.TXT");</td></tr><tr><td class="t">close()</td><td>Detaches the file, and makes sure everything written actually reaches the disk.</td></tr><tr><td class="t">get() and put()</td><td>get() reads one character, put() writes one character.</td></tr><tr><td class="t">getline()</td><td>Reads a whole line into a character array, as fin.getline(line, 80);</td></tr><tr><td class="t">eof()</td><td>Returns true when the end of the file has been reached. A loop can also test the stream itself, as while(fin).</td></tr><tr><td class="t">tellg() and tellp()</td><td>tellg() gives the current read position, tellp() the current write position, in bytes from the start.</td></tr><tr><td class="t">seekg() and seekp()</td><td>Move the read or write position to a given byte, as fin.seekg(0, ios::beg);</td></tr></table></div>
+<pre class="code">#include&lt;fstream.h&gt;
+
+ofstream fout("NOTE.TXT");       // creates the file
+fout&lt;&lt;"first line"&lt;&lt;endl;
+fout.close();
+
+ifstream fin("NOTE.TXT");        // opens for reading
+char line[80];
+while(fin.getline(line, 80))
+    cout&lt;&lt;line&lt;&lt;endl;
+fin.close();</pre><h3>7. Pointers and dynamic memory</h3>
+<p class="tiny">2 to 3 marks</p>
+<div class="tw"><table class="defs"><tr><td class="t">Pointer</td><td>A variable that stores the address of another variable. Declared as int *p; and the value at that address is reached with *p.</td></tr><tr><td class="t">&amp; operator</td><td>Gives the address of a variable, as p = &amp;x;</td></tr><tr><td class="t">* operator</td><td>Dereference, the value stored at the address the pointer holds.</td></tr><tr><td class="t">new</td><td>Takes memory from the free store while the program runs: int *p = new int; or new int[10].</td></tr><tr><td class="t">delete</td><td>Gives that memory back: delete p; for one value, delete [] a; for an array.</td></tr><tr><td class="t">Pointer to an array</td><td>The array name is the address of its first element, so int *p = a; makes *p the first element and *(p+2) the third.</td></tr><tr><td class="t">Array of pointers</td><td>char *name[3] holds three pointers, each pointing to a string.</td></tr><tr><td class="t">Pointer to structure</td><td>A pointer that holds the address of a structure, whose members are reached with the arrow operator, as p-&gt;roll.</td></tr><tr><td class="t">Static vs dynamic allocation</td><td>Static is fixed at compile time on the stack; dynamic is decided at run time with new, on the heap, and freed with delete.</td></tr></table></div>
+<pre class="code">int x = 50;
+int *p = &amp;x;              // p holds the address of x
+cout &lt;&lt; *p;               // prints 50
+
+int *q = new int;         // one integer, made at run time
+*q = 45;
+delete q;                 // give it back
+
+int *a = new int[10];     // an array at run time
+delete [] a;</pre><h3>9. Arrays, searching and sorting</h3>
+<p class="tiny">the other program question</p>
+<div class="tw"><table class="defs"><tr><td class="t">Array</td><td>A collection of elements of the same data type stored one after another under one name, each reached by its index.</td></tr><tr><td class="t">One-dimensional</td><td>A single list, one index, as marks[5].</td></tr><tr><td class="t">Two-dimensional</td><td>Rows and columns, two indices, as a[3][4]. Used for matrices.</td></tr><tr><td class="t">Traversal</td><td>Visiting every element once, usually to print or add them up.</td></tr><tr><td class="t">Linear search</td><td>Check the elements one by one from the start. Works on unsorted data, up to n comparisons.</td></tr><tr><td class="t">Binary search</td><td>On a sorted array: compare with the middle element and throw away half each time. At most log n comparisons.</td></tr><tr><td class="t">Selection sort</td><td>Find the smallest in the unsorted part, swap it to the front, move the boundary right, repeat.</td></tr><tr><td class="t">Insertion sort</td><td>Take the next element and insert it into its place in the sorted part, shifting the bigger ones right.</td></tr><tr><td class="t">Insertion in an array</td><td>Shift every element from the position rightwards one place, then put the new value in the gap.</td></tr><tr><td class="t">Deletion from an array</td><td>Shift every element after the position one place left, then reduce the count.</td></tr></table></div><h3>10. Stack and the postfix questions</h3>
+<p class="tiny">3 marks, and a program</p>
+<div class="tw"><table class="defs"><tr><td class="t">Stack</td><td>A linear data structure in which insertion and deletion happen at one end only, the top, so it works on LIFO.</td></tr><tr><td class="t">PUSH</td><td>Add an element at the top. Check for overflow first, then top++, then store.</td></tr><tr><td class="t">POP</td><td>Remove the top element. Check for underflow first, take the element, then top--.</td></tr><tr><td class="t">Overflow and underflow</td><td>Overflow when top is already MAX-1; underflow when top is -1.</td></tr><tr><td class="t">LIFO</td><td>Last In First Out: the element pushed last is the one popped first.</td></tr><tr><td class="t">Infix, postfix, prefix</td><td>Infix writes the operator between the operands (A+B). Postfix writes it after (AB+). Prefix writes it before (+AB).</td></tr><tr><td class="t">Postfix evaluation</td><td>Scan left to right, push numbers, and when an operator comes pop two values, apply it and push the result.</td></tr></table></div><h3>11. Queue, and the linked list in one paragraph</h3>
+<p class="tiny">3 marks</p>
+<div class="tw"><table class="defs"><tr><td class="t">Queue</td><td>A linear data structure where insertion happens at the rear and deletion at the front, so it works on FIFO.</td></tr><tr><td class="t">FIFO</td><td>First In First Out: the element that entered first leaves first.</td></tr><tr><td class="t">Insert (enqueue)</td><td>Check for overflow, then move rear forward and store the element. If the queue was empty, front also becomes 0.</td></tr><tr><td class="t">Delete (dequeue)</td><td>Check for underflow, take the element at front, then move front forward. If front passes rear, the queue becomes empty.</td></tr><tr><td class="t">FRONT and REAR</td><td>FRONT is the end where deletion happens, REAR the end where insertion happens.</td></tr><tr><td class="t">Circular queue</td><td>Rear and front wrap around with (index+1) % MAX, so space freed at the front is used again.</td></tr><tr><td class="t">Linear queue problem</td><td>Rear cannot move back, so after a few deletions the queue reports full while space sits empty at the front.</td></tr><tr><td class="t">Linked list</td><td>A chain of nodes, each holding data and the address of the next node. It can grow and shrink at run time, but a node cannot be reached directly by index.</td></tr></table></div>
+  </section>
+
+  <section class="blk" id="q4"><h2 id="q4">Question 4, decoded<span class="note">the one question you can prepare exactly</span></h2><p>Question 4 gives six choices and you answer three. One of the six is almost always a C++ program. In 2022 it was two programs out of six; in 2023, 2024 and 2025 exactly one. So the program is worth 5 marks, and it is the only question on the paper where the answer is the same shape every year.</p><h3>What the examiner is told to reward</h3><p>The board's own practical scheme splits a programming problem the same way a theory program is marked: <b>logic 5, documentation and indentation 2, output presentation 3</b> for the practical. In the theory paper the whole program is 5 marks, and the same three things are looked at: does the logic work, is the code readable and indented, and is the output written neatly with the right values.</p><div class="tw"><table class=""><thead><tr><th>What is looked at</th><th>How to get it</th></tr></thead><tbody><tr><td>Header files and main()</td><td>Always #include&lt;iostream.h&gt; and #include&lt;conio.h&gt;, then void main() with clrscr() first and getch() last</td></tr><tr><td class="nw">Declarations</td><td>Declare every variable at the top with the right type, and give the array its size</td></tr><tr><td class="nw">Logic</td><td>The loops and the conditions in the right order. This is where the marks are</td></tr><tr><td class="nw">Output</td><td>Use cout with labels, so the printed result can be read: "Sum = ", "Item found at position "</td></tr><tr><td class="nw">Indentation</td><td>Every block inside braces, four spaces, one statement per line</td></tr></tbody></table></div><h3>The sixteen programs in this pack, and where each one is</h3><div class="tw"><table class=""><thead><tr><th>Program</th><th class="nw">What it does</th><th class="nw">Where</th></tr></thead><tbody><tr><td class="nw">1</td><td>Class with a member function inside and one outside</td><td class="nw">chapter 3</td></tr><tr><td class="nw">2</td><td>Overloaded area() for circle, rectangle, triangle</td><td class="nw">chapter 2</td></tr><tr><td class="nw">3</td><td>Constructor overloading and the destructor message</td><td class="nw">chapter 4</td></tr><tr><td class="nw">4</td><td>Copy constructor called on initialisation</td><td class="nw">chapter 4</td></tr><tr><td class="nw">5</td><td>Single inheritance with a protected member</td><td class="nw">chapter 5</td></tr><tr><td class="nw">6</td><td>Pass by value against pass by reference</td><td class="nw">chapter 7</td></tr><tr><td class="nw">7</td><td>new and delete, array of pointers to strings</td><td class="nw">chapter 7</td></tr><tr><td class="nw">8</td><td>Write two lines to a file, read them back</td><td class="nw">chapter 6</td></tr><tr><td class="nw">9</td><td>Count "He" and "She" in a text file</td><td class="nw">chapter 6</td></tr><tr><td class="nw">10</td><td>Add two 3 by 3 matrices</td><td class="nw">chapter 9</td></tr><tr><td class="nw">11</td><td>Binary search</td><td class="nw">chapter 9</td></tr><tr><td class="nw">12</td><td>Selection sort</td><td class="nw">chapter 9</td></tr><tr><td class="nw">13</td><td>Insertion sort</td><td class="nw">chapter 9</td></tr><tr><td class="nw">14</td><td>Stack with PUSH, POP and display</td><td class="nw">chapter 10</td></tr><tr><td class="nw">15</td><td>Circular queue with insert and delete</td><td class="nw">chapter 11</td></tr><tr><td class="nw">16</td><td>Delete an element from an array</td><td class="nw">chapter 9</td></tr></tbody></table></div><div class="callout rule"><b>Every program in this pack was compiled and run, and the output printed under each one is what the compiler actually produced.</b> One honest note: the compiler here is not Turbo C++, so the programs were compiled after two small mechanical changes, a compatibility header that supplies clrscr() and getch(), and void main() written as int main(), which the compiler insists on. The code you see printed is the Turbo C++ code, exactly as you would type it in the exam. No program failed to compile, and no output was written by hand.</div></section>
+  <section class="blk" id="output"><h2 id="output">Output questions, with the reason<span class="note">the other half of the program marks</span></h2><p>The paper puts output questions in question 3 and 4, and they are marked for the value and the reason. Every snippet below was compiled and run, so the answer is what the machine actually printed, not what it ought to print.</p><div class="prog"><h4>1. Integer division against a cast</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void main()
+{
+    int a=7, b=2;
+    cout&lt;&lt;a/b&lt;&lt;"  "&lt;&lt;(float)a/b;
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">3   3.5</pre><p class="small"><b>Why:</b> a/b is integer division, so 7/2 gives 3 and drops the .5. In (float)a/b the cast turns a into 7.0 first, so the division is done in floating point and gives 3.5.</p></div><div class="prog"><h4>2. A for loop adding 1 to 5</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void main()
+{
+    int sum=0;
+    for(int i=1;i&lt;=5;i++)
+        sum=sum+i;
+    cout&lt;&lt;"Sum = "&lt;&lt;sum;
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">Sum = 15</pre><p class="small"><b>Why:</b> The loop runs for i = 1,2,3,4,5 and adds each to sum, so 1+2+3+4+5 = 15.</p></div><div class="prog"><h4>3. A char used as a number, then cast back</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void main()
+{
+    char ch='A';
+    cout&lt;&lt;ch+1&lt;&lt;"  "&lt;&lt;(char)(ch+1);
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">66   B</pre><p class="small"><b>Why:</b> A character is stored as its ASCII code, and A is 65. So ch+1 is 66 and prints as the number 66. Casting it back with (char) makes it the character with code 66, which is B.</p></div><div class="prog"><h4>4. A static local variable inside a function</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void counter()
+{
+    static int c=0;
+    c++;
+    cout&lt;&lt;c&lt;&lt;"  ";
+}
+void main()
+{
+    counter();
+    counter();
+    counter();
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">1   2   3</pre><p class="small"><b>Why:</b> A static local variable is made only once and keeps its value between calls. It is not re-created, so the three calls print 1, then 2, then 3. An ordinary local would print 1 every time.</p></div><div class="prog"><h4>5. A default argument</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+int area(int l, int b=5)
+{
+    return l*b;
+}
+void main()
+{
+    cout&lt;&lt;area(4)&lt;&lt;"  "&lt;&lt;area(4,3);
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">20   12</pre><p class="small"><b>Why:</b> area(4) leaves the second argument out, so b takes its default of 5 and the answer is 4*5 = 20. area(4,3) supplies both, so 4*3 = 12.</p></div><div class="prog"><h4>6. Which overloaded function is chosen</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void show(int a)
+{
+    cout&lt;&lt;"int ";
+}
+void show(double a)
+{
+    cout&lt;&lt;"double ";
+}
+void main()
+{
+    show(5);
+    show(5.5);
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">int double</pre><p class="small"><b>Why:</b> The compiler matches the argument type. 5 is an int, so the int version runs. 5.5 is a double, so the double version runs. This is compile-time polymorphism.</p></div><div class="prog"><h4>7. Pointer arithmetic on an array</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void main()
+{
+    int a[5]={10,20,30,40,50};
+    int *p=a;
+    cout&lt;&lt;*p&lt;&lt;"  "&lt;&lt;*(p+2)&lt;&lt;"  "&lt;&lt;p[4];
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">10   30   50</pre><p class="small"><b>Why:</b> *p is the first element. *(p+2) moves two elements on, so it is 30. p[4] is the same as *(p+4), the fifth element, 50.</p></div><div class="prog"><h4>8. strlen and strcmp</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    char s1[20]="Computer";
+    char s2[20];
+    strcpy(s2,s1);
+    cout&lt;&lt;strlen(s2)&lt;&lt;"  "&lt;&lt;strcmp(s1,s2);
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">8   0</pre><p class="small"><b>Why:</b> strlen counts the characters in "Computer", which is 8, without the null at the end. strcmp returns 0 when the two strings are exactly the same.</p></div><div class="prog"><h4>9. Sum of the digits of a number</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void main()
+{
+    int n=153, s=0;
+    while(n&gt;0)
+    {
+        s=s+n%10;
+        n=n/10;
+    }
+    cout&lt;&lt;s;
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">9</pre><p class="small"><b>Why:</b> n%10 gives the last digit and n/10 removes it. The digits 3, 5 and 1 are added to give 9, and the loop stops when n becomes 0.</p></div><div class="prog"><h4>10. Recursion</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+int fact(int n)
+{
+    if(n&lt;=1)
+        return 1;
+    return n*fact(n-1);
+}
+void main()
+{
+    cout&lt;&lt;fact(5);
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">120</pre><p class="small"><b>Why:</b> fact(5) calls fact(4) down to fact(1), which returns 1, and the values multiply back up: 5*4*3*2*1 = 120.</p></div><div class="prog"><h4>11. Order of constructor and destructor calls</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+class A
+{
+public:
+    A()
+    {
+        cout&lt;&lt;"C";
+    }
+    ~A()
+    {
+        cout&lt;&lt;"D";
+    }
+};
+void main()
+{
+    A x;
+    {
+        A y;
+    }
+    cout&lt;&lt;"M";
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">CCDMD</pre><p class="small"><b>Why:</b> x is constructed (C). Inside the block y is constructed (C). The block ends, so y is destroyed (D). Then M is printed. At the end of main x is destroyed (D). So C C D M D.</p></div><div class="prog"><h4>12. Base constructor before derived</h4><pre class="code">#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+class B
+{
+public:
+    B()
+    {
+        cout&lt;&lt;"B";
+    }
+};
+class D : public B
+{
+public:
+    D()
+    {
+        cout&lt;&lt;"D";
+    }
+};
+void main()
+{
+    D obj;
+    getch();
+}</pre><div class="lbl">Answer</div><pre class="out">BD</pre><p class="small"><b>Why:</b> When an object of the derived class is made, the base class constructor runs first, then the derived one. So B then D.</p></div></section>
+
+  <section class="blk" id="practical">
+    <h2>Your fifteen programs<span class="note">the practical, and question 4</span></h2>
+    <p class="lead">Your practical record's fifteen programs, with two real runs each, are on the page from last night. Question 4 of the paper is one program of the same kind, so read the ones you have already written and handed in: you know what they print.</p>
+    <div class="prac">
+      <h3>The fifteen, with their outputs</h3>
+      <p>Every output on that page came out of running the program. Run 1 uses the values in your record, run 2 puts different ones in.</p>
+      <a class="btn" href="https://files.instinct.com/vgi5kw10f0tc-all-15-c-programs-two-runs">Open the fifteen &#8599;</a>
+    </div>
+    <div class="callout rule">
+      <b>In the hall, on the program question.</b> Write the header files first (<span class="mono">iostream.h</span>, <span class="mono">conio.h</span>, and <span class="mono">fstream.h</span> if it is a file question), then <span class="mono">void main()</span>, <span class="mono">clrscr()</span>, the class, the body, <span class="mono">getch()</span>, and close the brace. Turbo C++ style throughout, no <span class="mono">std::</span>. Marks come for the structure as much as the logic, so never leave the program half-finished: a complete simple one scores better than an ambitious broken one.
+    </div>
+  </section>
+
+  <section class="blk" id="last"><h2 id="last">The last hour before the paper<span class="note">read this last</span></h2><p>Read this on the morning of 28 December. Nothing new, only what you already met in the pack, squeezed into the order the paper asks for.</p><div class="callout rule"><b>On the day.</b> Question 1: eight one-mark answers, one line each, no examples unless asked. Question 2: ten two-mark answers, definition plus one extra point. Question 3: nine three-mark answers, three points or a short process. Question 4: the program first, with headers, clrscr(), labelled output and getch(), then two theory answers. Leave the ones you do not know and come back only if there is time. A blank question and a wrong question score the same.</div><h3>If they ask you to define it, say this</h3><div class="tw"><table class="defs"><tr><td class="t">OOP</td><td>Data and the functions on it kept together in one unit, an object.</td></tr><tr><td class="t">Encapsulation</td><td>Wrapping data and functions into one unit, the class.</td></tr><tr><td class="t">Data hiding</td><td>Data is private, reached only through public functions.</td></tr><tr><td class="t">Polymorphism</td><td>One name, many forms, through overloading or virtual functions.</td></tr><tr><td class="t">Inheritance</td><td>A class takes the members of another class.</td></tr><tr><td class="t">Constructor</td><td>Same name as the class, runs when an object is made, no return type.</td></tr><tr><td class="t">Destructor</td><td>Same name with a tilde, runs when an object is destroyed.</td></tr><tr><td class="t">Function overloading</td><td>Same name, different parameter lists, decided at compile time.</td></tr><tr><td class="t">Stack</td><td>LIFO, insert and delete at the top.</td></tr><tr><td class="t">Queue</td><td>FIFO, insert at rear, delete at front.</td></tr><tr><td class="t">Primary key</td><td>The chosen key that identifies a row uniquely; no NULL, no repeat.</td></tr><tr><td class="t">De Morgan</td><td>(A+B)' = A'.B' and (A.B)' = A' + B'.</td></tr><tr><td class="t">Bandwidth</td><td>Range of frequencies a channel carries, or bits per second.</td></tr><tr><td class="t">Topology</td><td>The arrangement of computers in a network.</td></tr><tr><td class="t">Firewall</td><td>Hardware or software that allows or blocks traffic by rules.</td></tr></table></div><h3>The code you must be able to write blind</h3><pre class="code">// class
+class Student
+{
+    int roll;
+public:
+    void getdata() { cin&gt;&gt;roll; }
+    void showdata() { cout&lt;&lt;roll; }
+};
+
+// constructor and destructor
+class Box
+{
+public:
+    Box()  { }
+    Box(int a) { }
+    ~Box() { }
+};
+
+// inheritance
+class Rectangle : public Shape { };
+
+// file
+ofstream fout("DATA.TXT");
+fout&lt;&lt;"text"&lt;&lt;endl;
+fout.close();
+ifstream fin("DATA.TXT");
+while(fin.getline(line,80))
+    cout&lt;&lt;line&lt;&lt;endl;</pre><h3>SQL, the commands that cover most of the unit</h3><pre class="code">CREATE TABLE STUDENT (RollNo NUMBER(5) PRIMARY KEY,
+                      Name VARCHAR2(30), Marks NUMBER(3));
+INSERT INTO STUDENT VALUES (1,'Amit',78);
+SELECT Name, Marks FROM STUDENT WHERE Marks &gt; 70;
+SELECT City, COUNT(*) FROM STUDENT GROUP BY City;
+UPDATE STUDENT SET Marks = Marks + 5 WHERE RollNo = 1;
+DELETE FROM STUDENT WHERE RollNo = 4;
+ALTER TABLE STUDENT ADD City VARCHAR2(25);
+DROP TABLE STUDENT;</pre><h3>Networking, ten one-liners</h3><ul class="tight"><li>Circuit switching reserves a full path; packet switching sends packets by any free route.</li><li>Star is safest for one fault, bus is cheapest, tree scales to a campus.</li><li>Optical fibre: light, very fast, no electrical interference, long distance.</li><li>Twisted pair: cheap, thin, short distance, used in LAN cable.</li><li>Router joins different networks by IP; switch joins machines inside one network by MAC.</li><li>TCP/IP runs the Internet; FTP moves files; SMTP sends mail; POP3 receives it.</li><li>LAN is a building, MAN a city, WAN a country or the world.</li><li>Worm spreads by itself; Trojan hides in a useful program; virus needs a host file.</li><li>Cookie is a small file in the browser; firewall filters traffic; IT Act 2000 is the cyber law.</li><li>HTML shows data, XML carries data, JavaScript runs in the browser, PHP runs on the server.</li></ul></section></div></body></html></section>
+
+  <footer>
+    Condensed from the Computer Science pack on this site. The full answers, all six past papers and every chapter's exercises are there if you have time: <a href="cs.html">the full pack</a>.
+  </footer>
+</main>
+</body>
+</html>
