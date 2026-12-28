@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14171a">
+<title>Physics, tomorrow morning · Exam pages</title>
+<style>
+:root{
+  --paper:#fbfaf7; --card:#fff; --ink:#151b21; --muted:#5f6b76; --line:#e6e0d5;
+  --accent:#1f3f9e; --warn:#7a1f1f;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 70px}
+
+.ihub-bar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#14171a;color:#fff;
+  font-size:13px;line-height:1.2;position:relative;z-index:80}
+.ihub-bar a{color:#fff;text-decoration:none}
+.ihub-bar .ihub-back{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;font-weight:600;
+  white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.ihub-bar .ihub-where{margin-left:auto;font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(255,255,255,.66);font-weight:700;text-align:right}
+.ihub-bar .ihub-pdf{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 11px;font-weight:600;
+  font-size:12px;white-space:nowrap}
+
+.hero{background:#14171a;color:#fff;padding:26px 0 22px}
+.hero .wrap{padding-bottom:0}
+.kick{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#a9b6c9;margin:0 0 10px}
+.hero h1{font-family:var(--serif);font-size:clamp(28px,8vw,38px);line-height:1.06;letter-spacing:-.5px;margin:0 0 12px;font-weight:600}
+.hero p{margin:0;color:#c6cedb;font-size:15.5px;max-width:32em}
+.hero .now{display:flex;flex-direction:column;gap:3px;align-items:flex-start;margin-top:18px;background:rgba(255,255,255,.1);
+  border-radius:12px;padding:12px 15px;font-size:13.5px;line-height:1.4;color:#d5dbe6;max-width:100%}
+.hero .now b{font-size:19px;letter-spacing:-.2px;color:#fff}
+
+.order{margin:20px 0 0;padding:0;list-style:none;counter-reset:step}
+.order li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.order li:last-child{border-bottom:none}
+.order .n{flex:none;width:26px;height:26px;border-radius:50%;background:#14171a;color:#fff;font-size:12.5px;
+  font-weight:700;display:grid;place-items:center;margin-top:1px}
+.order a{color:inherit;text-decoration:none;font-weight:600}
+.order span.min{color:var(--muted);font-size:13px;margin-left:6px;white-space:nowrap}
+.order p{margin:2px 0 0;color:var(--muted);font-size:13.5px;line-height:1.45}
+
+section.blk{margin:30px 0 0}
+section.blk > h2{font-family:var(--serif);font-size:24px;line-height:1.2;margin:0 0 4px;letter-spacing:-.2px}
+section.blk > h2 .note{display:block;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted);margin-top:6px}
+section.blk h3{font-size:17px;margin:22px 0 6px;line-height:1.3}
+.lead{font-size:15.5px;color:#39434c}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 6px}
+b,strong{font-weight:650}
+
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700;background:#f3efe7}
+table.defs td.t{width:33%;font-weight:650}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw td.nw,.tw th.nw{white-space:nowrap}
+
+.unit{margin:34px 0 0;padding-top:18px;border-top:2px solid #14171a}
+.unit h2{font-family:var(--serif);font-size:22px;line-height:1.2;margin:0 0 2px;letter-spacing:-.2px}
+.unit .mk{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.unit h4{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+.trap{border-left:3px solid var(--warn);background:#fdf6f5;border-radius:0 8px 8px 0;padding:9px 11px;margin:10px 0 0;font-size:14px}
+
+.callout{border:1px solid #d8cfc0;background:#fdfbf5;border-radius:12px;padding:13px 14px;margin:12px 0;font-size:14.5px}
+.callout.rule{border-color:var(--accent);background:#f4f6fd}
+code{font-family:var(--mono);font-size:.94em;background:#f1efe9;padding:1px 4px;border-radius:4px}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="ihub-bar"><a class="ihub-back" href="./">&#8592; All subjects</a>
+<a class="ihub-pdf" href="cpp.html">C++ runner</a><span class="ihub-where">Physics</span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kick">Pre-board · Tuesday 29 December · AHSEC</p>
+    <h1>Physics, tomorrow morning</h1>
+    <p>Built from the board's own Physics syllabus: the ten units, what each one carries, the formulas and definitions to write, and the last hour. Nothing outside the syllabus.</p>
+    <div class="now"><b>10:00 AM</b><span>start time. Check the paper's own header for the length and the marks.</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <ol class="order">
+    <li><span class="n">1</span><div><a href="#paper">How the paper is built</a><span class="min">3 min</span><p>One paper, 70 marks, ten units, and a separate practical.</p></div></li>
+    <li><span class="n">2</span><div><a href="#marks">Where the marks are</a><span class="min">3 min</span><p>Optics alone is a fifth of the paper. Electricity and magnetism together are more.</p></div></li>
+    <li><span class="n">3</span><div><a href="#units">Formulas and definitions, unit by unit</a><span class="min">40 min</span><p>The ten units in the board's order, with what to write and the trap in each.</p></div></li>
+    <li><span class="n">4</span><div><a href="#deriv">The answers you can prepare exactly</a><span class="min">10 min</span><p>The derivations the syllabus names, and the numerical kit.</p></div></li>
+    <li><span class="n">5</span><div><a href="#last">The last hour</a><span class="min">20 min</span><p>Constants, units, and the slips that cost marks.</p></div></li>
+  </ol>
+
+  <section class="blk" id="paper">
+    <h2>How the paper is built<span class="note">from the board's syllabus</span></h2>
+    <p class="lead">The board's syllabus for Physics states it in one line: <b>one paper, three hours, 70 marks</b>, plus a separate practical of 30 marks. The theory paper is set only from the ten units below, and the marks each unit carries are fixed by the syllabus, not by the teacher.</p>
+    <p>The syllabus also names the books it is set from: NCERT <i>Physics Part I</i> and <i>Physics Part II</i>, Class XII. Every question is answerable from those two books and from nothing else.</p>
+    <div class="callout">
+      <b>What the syllabus does not say.</b> It gives the units and their marks, not the question-by-question design of the paper. So this page does not invent one. What it does give you is the marks split, which is the part that decides where your time goes.
+    </div>
+  </section>
+
+  <section class="blk" id="marks">
+    <h2>Where the marks are<span class="note">the board's own table</span></h2>
+    <p class="lead">Ten units, 70 marks. This is the syllabus's own distribution, with the periods it allots, which tells you how much teaching time the board expects each unit to need.</p>
+    <div class="tw"><table>
+      <tr><th>Unit</th><th>Title</th><th class="nw">Marks</th><th class="nw">Periods</th></tr>
+      <tr><td class="nw">I</td><td>Electrostatics</td><td class="nw">08</td><td class="nw">25</td></tr>
+      <tr><td class="nw">II</td><td>Current Electricity</td><td class="nw">07</td><td class="nw">22</td></tr>
+      <tr><td class="nw">III</td><td>Magnetic Effects of Current and Magnetism</td><td class="nw">08</td><td class="nw">25</td></tr>
+      <tr><td class="nw">IV</td><td>Electromagnetic Induction and Alternating Currents</td><td class="nw">08</td><td class="nw">20</td></tr>
+      <tr><td class="nw">V</td><td>Electromagnetic Waves</td><td class="nw">03</td><td class="nw">04</td></tr>
+      <tr><td class="nw">VI</td><td>Optics</td><td class="nw">14</td><td class="nw">30</td></tr>
+      <tr><td class="nw">VII</td><td>Dual Nature of Matter and Radiation</td><td class="nw">04</td><td class="nw">08</td></tr>
+      <tr><td class="nw">VIII</td><td>Atoms and Nuclei</td><td class="nw">06</td><td class="nw">18</td></tr>
+      <tr><td class="nw">IX</td><td>Electronic Devices</td><td class="nw">07</td><td class="nw">18</td></tr>
+      <tr><td class="nw">X</td><td>Communication System</td><td class="nw">05</td><td class="nw">10</td></tr>
+      <tr><td class="nw"><b>Total</b></td><td></td><td class="nw"><b>70</b></td><td class="nw"><b>180</b></td></tr>
+    </table></div>
+    <p><b>Read it like this.</b> Optics is 14 marks, a fifth of the whole paper, and it is mostly formula work you can drill. Units I to IV together are 31 marks, nearly half the paper, and they are one subject: charge, current, and what a current does to a magnet. Modern physics, units VII and VIII, is 10 marks and is short to learn. Communication is 5 marks for one evening's reading.</p>
+    <p>If you have one hour left, Optics and the formula sheet in units I to IV are where it pays. If you have twenty minutes, go to the last hour section at the end.</p>
+  </section>
+
+  <section class="blk" id="units">
+    <h2>Formulas and definitions, unit by unit<span class="note">the ten units in the board's order</span></h2>
+    <p class="lead">Each unit below carries what the syllabus names, in the words an examiner expects, and the trap that costs marks in that unit. Learn the left column as a name you can answer, and the right column as the sentence you write.</p>
+      <div class="unit">
+    <h2>Unit I &middot; Electrostatics</h2>
+    <p class="mk">8 marks · 25 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Coulomb's law</td><td>F = (1/4&pi;&epsilon;<sub>0</sub>) &middot; q<sub>1</sub>q<sub>2</sub>/r&sup2;, along the line joining the charges. In a medium, divide by the dielectric constant K. The force is unaffected by any other charge present (superposition).</td></tr>
+<tr><td class="t">Electric field</td><td>E = F/q<sub>0</sub>; due to a point charge, E = (1/4&pi;&epsilon;<sub>0</sub>) &middot; q/r&sup2;. Field lines start on positive charge and end on negative, and never cross.</td></tr>
+<tr><td class="t">Electric dipole</td><td>p = q &times; 2a, directed from the negative to the positive charge. On the axis E = (1/4&pi;&epsilon;<sub>0</sub>) &middot; 2p/r&sup3;; on the equator E = (1/4&pi;&epsilon;<sub>0</sub>) &middot; p/r&sup3;; torque in a uniform field &tau; = pE sin&theta;.</td></tr>
+<tr><td class="t">Gauss's theorem</td><td>The total electric flux through any closed surface equals q/&epsilon;<sub>0</sub>, where q is the charge enclosed. Flux depends on the charge inside, not on the shape of the surface.</td></tr>
+<tr><td class="t">The three Gauss results</td><td>Long straight charged wire: E = &lambda;/2&pi;&epsilon;<sub>0</sub>r. Infinite plane sheet: E = &sigma;/2&epsilon;<sub>0</sub>, independent of distance. Thin spherical shell: outside E = (1/4&pi;&epsilon;<sub>0</sub>)q/r&sup2;, inside exactly zero.</td></tr>
+<tr><td class="t">Potential</td><td>V = W/q, a scalar. Point charge: V = (1/4&pi;&epsilon;<sub>0</sub>) &middot; q/r. Dipole: V = (1/4&pi;&epsilon;<sub>0</sub>) &middot; p cos&theta;/r&sup2;. Field is the negative gradient of potential, E = &minus;dV/dr.</td></tr>
+<tr><td class="t">Equipotential surface</td><td>A surface on which every point is at the same potential. No work is done moving a charge along it, and it is always perpendicular to the field lines.</td></tr>
+<tr><td class="t">Energy of a system</td><td>Two charges: U = (1/4&pi;&epsilon;<sub>0</sub>) &middot; q<sub>1</sub>q<sub>2</sub>/r. A dipole in a field: U = &minus;pE cos&theta;, minimum at &theta; = 0.</td></tr>
+<tr><td class="t">Capacitance</td><td>C = Q/V. Parallel plate: C = &epsilon;<sub>0</sub>A/d, and with a dielectric filling it, C = K&epsilon;<sub>0</sub>A/d. Series: 1/C = &Sigma;1/C<sub>i</sub>. Parallel: C = &Sigma;C<sub>i</sub>.</td></tr>
+<tr><td class="t">Energy stored</td><td>U = &frac12;CV&sup2; = &frac12;QV = Q&sup2;/2C. In a charged capacitor the energy sits in the field between the plates.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> Field inside a charged conductor is zero and the charge sits on its outer surface; a capacitor keeps its charge when disconnected from the battery, and keeps its voltage when still connected. Those two cases give opposite answers for what happens when a dielectric is slipped in.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit II &middot; Current Electricity</h2>
+    <p class="mk">7 marks · 22 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Electric current</td><td>I = q/t, and in a conductor I = neAv<sub>d</sub>, where n is the free electron density, A the area and v<sub>d</sub> the drift velocity. Conventional current runs opposite to the electron flow.</td></tr>
+<tr><td class="t">Drift velocity and mobility</td><td>v<sub>d</sub> = eE&tau;/m, so the drift velocity is tiny (mm per second) while the signal travels at nearly the speed of light. Mobility &mu; = v<sub>d</sub>/E.</td></tr>
+<tr><td class="t">Ohm's law and resistance</td><td>V = IR at constant temperature; R = &rho;L/A. Resistivity &rho; = m/ne&sup2;&tau;. For metals &rho; rises with temperature; for semiconductors it falls.</td></tr>
+<tr><td class="t">Combinations</td><td>Series: R = &Sigma;R<sub>i</sub>, same current. Parallel: 1/R = &Sigma;1/R<sub>i</sub>, same voltage.</td></tr>
+<tr><td class="t">Power</td><td>P = VI = I&sup2;R = V&sup2;/R. Electrical energy is measured in kWh, which is one unit.</td></tr>
+<tr><td class="t">emf and terminal p.d.</td><td>&epsilon; = I(R + r) and V = &epsilon; &minus; Ir. Terminal voltage equals emf only when no current flows. Cells in series add their emfs; identical cells in parallel keep the emf and share the internal resistance.</td></tr>
+<tr><td class="t">Kirchhoff's laws</td><td>Junction rule: &Sigma;I = 0 at a point. Loop rule: &Sigma;IR = &Sigma;&epsilon; round any closed loop. The first is conservation of charge, the second of energy.</td></tr>
+<tr><td class="t">Wheatstone bridge and metre bridge</td><td>Balance condition P/Q = R/S, with no current through the galvanometer. In the metre bridge, R/S = l/(100 &minus; l), with l in centimetres.</td></tr>
+<tr><td class="t">Potentiometer</td><td>Compares emfs: &epsilon;<sub>1</sub>/&epsilon;<sub>2</sub> = l<sub>1</sub>/l<sub>2</sub>. Internal resistance: r = R(l<sub>1</sub> &minus; l<sub>2</sub>)/l<sub>2</sub>. It draws no current at balance, which is why it measures emf and not terminal voltage.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> An ideal voltmeter has infinite resistance and an ideal ammeter zero; a real one changes the circuit. In a metre bridge, a balance point near one end is inaccurate, so the resistances are chosen to put it near the middle.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit III &middot; Magnetic Effects of Current and Magnetism</h2>
+    <p class="mk">8 marks · 25 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Biot-Savart law</td><td>dB = (&mu;<sub>0</sub>/4&pi;) &middot; I dl sin&theta;/r&sup2;, perpendicular to both dl and r. It is the magnetic analogue of Coulomb's law.</td></tr>
+<tr><td class="t">Field of a current loop</td><td>At the centre B = &mu;<sub>0</sub>I/2R; on the axis B = &mu;<sub>0</sub>IR&sup2;/2(R&sup2; + x&sup2;)<sup>3/2</sup>. For N turns, multiply by N.</td></tr>
+<tr><td class="t">Ampere's law</td><td>&oint;B&middot;dl = &mu;<sub>0</sub>I<sub>enclosed</sub>. Long straight wire: B = &mu;<sub>0</sub>I/2&pi;r. Solenoid: B = &mu;<sub>0</sub>nI with n turns per metre. Toroid: B = &mu;<sub>0</sub>NI/2&pi;r.</td></tr>
+<tr><td class="t">Force on a moving charge</td><td>F = q(v &times; B), magnitude qvB sin&theta;. Circular path radius r = mv/qB, period T = 2&pi;m/qB, cyclotron frequency f = qB/2&pi;m, independent of speed.</td></tr>
+<tr><td class="t">Force on a conductor</td><td>F = BIL sin&theta;, direction from Fleming's left-hand rule. Two parallel wires: F/L = &mu;<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/2&pi;d, attracting when the currents run the same way.</td></tr>
+<tr><td class="t">Definition of the ampere</td><td>The current which, in two infinitely long parallel wires one metre apart in vacuum, produces a force of 2 &times; 10<sup>&minus;7</sup> N per metre of length.</td></tr>
+<tr><td class="t">Torque on a current loop</td><td>&tau; = NIAB sin&theta;, or &tau; = m &times; B, with magnetic moment m = NIA. The loop is in stable equilibrium when m is along B.</td></tr>
+<tr><td class="t">Galvanometer</td><td>Current sensitivity &theta;/I = NAB/k. To make an ammeter, put a shunt S = I<sub>g</sub>G/(I &minus; I<sub>g</sub>) in parallel. To make a voltmeter, put R = V/I<sub>g</sub> &minus; G in series.</td></tr>
+<tr><td class="t">Bar magnet</td><td>On the axis B = (&mu;<sub>0</sub>/4&pi;) &middot; 2m/r&sup3;; on the equator (&mu;<sub>0</sub>/4&pi;) &middot; m/r&sup3;; torque &tau; = mB sin&theta;. A bar magnet is equivalent to a solenoid.</td></tr>
+<tr><td class="t">Earth's magnetism</td><td>Declination is the angle between the magnetic and geographic meridians; dip is the angle the field makes with the horizontal; the horizontal component B<sub>H</sub> = B cos&delta;.</td></tr>
+<tr><td class="t">Magnetic materials</td><td>Dia: &chi; small and negative, weakly repelled. Para: &chi; small and positive, weakly attracted. Ferro: &chi; large and positive, strongly attracted, shows hysteresis and keeps magnetism.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> Direction is where the marks go: right-hand rule for a field, Fleming's left-hand for a force. And the field inside a long solenoid is uniform, so the formula has no r in it.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit IV &middot; Electromagnetic Induction and Alternating Currents</h2>
+    <p class="mk">8 marks · 20 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Magnetic flux</td><td>&Phi; = BA cos&theta;, in weber. Faraday's law: &epsilon; = &minus;N d&Phi;/dt. Lenz's law gives the minus sign: the induced current opposes the change that caused it.</td></tr>
+<tr><td class="t">Self-inductance</td><td>&epsilon; = &minus;L dI/dt, L in henry. Solenoid: L = &mu;<sub>0</sub>n&sup2;Al. It is the electrical inertia of a coil.</td></tr>
+<tr><td class="t">Mutual inductance</td><td>&epsilon;<sub>2</sub> = &minus;M dI<sub>1</sub>/dt; this is how a transformer works. Eddy currents are circulating currents in a solid conductor, reduced by laminations.</td></tr>
+<tr><td class="t">AC values</td><td>I = I<sub>0</sub> sin&omega;t; I<sub>rms</sub> = I<sub>0</sub>/&radic;2. The average over a full cycle is zero; the average over a half cycle is 2I<sub>0</sub>/&pi;.</td></tr>
+<tr><td class="t">Reactance and impedance</td><td>X<sub>L</sub> = &omega;L, X<sub>C</sub> = 1/&omega;C, Z = &radic;(R&sup2; + (X<sub>L</sub> &minus; X<sub>C</sub>)&sup2;), tan&phi; = (X<sub>L</sub> &minus; X<sub>C</sub>)/R.</td></tr>
+<tr><td class="t">Resonance</td><td>At resonance X<sub>L</sub> = X<sub>C</sub>, so &omega;<sub>0</sub> = 1/&radic;(LC), Z = R and the current is maximum. This is how a radio tunes to one station.</td></tr>
+<tr><td class="t">Power in AC</td><td>P = V<sub>rms</sub>I<sub>rms</sub> cos&phi;. cos&phi; is the power factor. When &phi; = 90&deg; the current is wattless and the average power is zero, which is what a pure inductor or capacitor draws.</td></tr>
+<tr><td class="t">Transformer</td><td>V<sub>s</sub>/V<sub>p</sub> = N<sub>s</sub>/N<sub>p</sub> = I<sub>p</sub>/I<sub>s</sub>; efficiency &eta; = P<sub>s</sub>/P<sub>p</sub>. A step-up transformer raises voltage and lowers current, and it works only on AC.</td></tr>
+<tr><td class="t">AC generator</td><td>&epsilon; = NBA&omega; sin&omega;t: the emf is maximum when the coil plane is parallel to the field, and zero when perpendicular.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> A transformer cannot change the frequency, and it cannot work on DC. In an LCR circuit, resonance is a property of the whole circuit, not of the coil or the capacitor alone.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit V &middot; Electromagnetic Waves</h2>
+    <p class="mk">3 marks · 4 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Displacement current</td><td>I<sub>d</sub> = &epsilon;<sub>0</sub> d&Phi;<sub>E</sub>/dt. Maxwell introduced it because a changing electric field between capacitor plates must also produce a magnetic field; without it Ampere's law contradicts itself.</td></tr>
+<tr><td class="t">Speed and the E to B ratio</td><td>c = 1/&radic;(&mu;<sub>0</sub>&epsilon;<sub>0</sub>) = 3 &times; 10<sup>8</sup> m/s in vacuum, and E<sub>0</sub>/B<sub>0</sub> = c. In a medium the speed is c/n.</td></tr>
+<tr><td class="t">Nature</td><td>Transverse: E, B and the direction of propagation are mutually perpendicular, with E &times; B pointing along the wave. They need no medium, carry energy and momentum, and show reflection, refraction, interference and diffraction.</td></tr>
+<tr><td class="t">The spectrum</td><td>In order of increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays. Radio for communication, microwave for radar and ovens, infrared for remotes and heating, ultraviolet for sterilising, X-rays for imaging, gamma for cancer treatment.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> The spectrum's order and its uses are asked every year as a one or two mark question. Wavelength falls as frequency rises, and visible light is a very small slice in the middle.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit VI &middot; Optics</h2>
+    <p class="mk">14 marks · 30 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Mirror formula</td><td>1/v + 1/u = 1/f, with f = R/2, and magnification m = &minus;v/u. Signs by the NCERT convention: distances measured against the incident light are negative.</td></tr>
+<tr><td class="t">Refraction</td><td>n<sub>1</sub> sin i = n<sub>2</sub> sin r; n = c/v = real depth/apparent depth. Light bends towards the normal going into a denser medium.</td></tr>
+<tr><td class="t">Total internal reflection</td><td>Happens going from denser to rarer when the angle of incidence exceeds the critical angle, sin C = 1/n. Uses: optical fibres, prisms in periscopes and binoculars, the sparkle of a diamond, mirages.</td></tr>
+<tr><td class="t">Spherical surface</td><td>n<sub>2</sub>/v &minus; n<sub>1</sub>/u = (n<sub>2</sub> &minus; n<sub>1</sub>)/R. This is the step from which the lens formulas are built.</td></tr>
+<tr><td class="t">Lens</td><td>1/v &minus; 1/u = 1/f; m = v/u; lens maker's formula 1/f = (n &minus; 1)(1/R<sub>1</sub> &minus; 1/R<sub>2</sub>). Power P = 1/f in dioptre with f in metres; thin lenses in contact add: P = P<sub>1</sub> + P<sub>2</sub>.</td></tr>
+<tr><td class="t">Prism</td><td>A + &delta; = i + e, and at minimum deviation n = sin((A + &delta;<sub>m</sub>)/2)/sin(A/2). Dispersion happens because n depends on wavelength, violet bending most.</td></tr>
+<tr><td class="t">Scattering</td><td>Rayleigh scattering: intensity &prop; 1/&lambda;<sup>4</sup>. Blue scatters most, which is why the sky is blue; at sunrise the light crosses more air, so the blue is scattered out and red reaches you.</td></tr>
+<tr><td class="t">Optical instruments</td><td>Simple microscope M = 1 + D/f; compound microscope and telescope use two lenses; astronomical telescope M = f<sub>0</sub>/f<sub>e</sub> with length f<sub>0</sub> + f<sub>e</sub>.</td></tr>
+<tr><td class="t">Huygens' principle</td><td>Every point on a wavefront acts as a source of secondary wavelets; their envelope is the new wavefront. It proves the laws of reflection and refraction.</td></tr>
+<tr><td class="t">Young's double slit</td><td>Fringe width &beta; = &lambda;D/d. Bright fringes where the path difference is n&lambda;, dark where it is (2n &minus; 1)&lambda;/2. The sources must be coherent, which is why one slit is split into two.</td></tr>
+<tr><td class="t">Single-slit diffraction</td><td>Minima where a sin&theta; = n&lambda;; width of the central maximum = 2&lambda;D/a. The central fringe is twice as wide as the others and much brighter.</td></tr>
+<tr><td class="t">Resolving power and polarisation</td><td>Resolving limit of a circular aperture &theta; = 1.22&lambda;/D. Brewster's law: tan i<sub>p</sub> = n, and the reflected ray is then completely polarised. Malus's law: I = I<sub>0</sub> cos&sup2;&theta;.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> The sign convention is where most optics marks are lost. Write the sign on every substitution. And keep the two pairs apart: mirror 1/v + 1/u, lens 1/v &minus; 1/u.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit VII &middot; Dual Nature of Matter and Radiation</h2>
+    <p class="mk">4 marks · 8 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Photon</td><td>E = h&nu; = hc/&lambda;, momentum p = h/&lambda;. Light is emitted and absorbed in whole quanta, which is what the photoelectric effect shows.</td></tr>
+<tr><td class="t">Photoelectric equation</td><td>h&nu; = &phi;<sub>0</sub> + K<sub>max</sub>, with K<sub>max</sub> = eV<sub>0</sub> and threshold frequency &nu;<sub>0</sub> = &phi;<sub>0</sub>/h. Below &nu;<sub>0</sub> there is no emission however bright the light; above it, brightness changes the current, not the maximum energy.</td></tr>
+<tr><td class="t">de Broglie relation</td><td>&lambda; = h/p = h/mv = h/&radic;(2mK) = h/&radic;(2meV). A cricket ball has a wavelength far too small to detect; an electron's is about the size of an atom.</td></tr>
+<tr><td class="t">Davisson-Germer</td><td>Electrons diffracted from a nickel crystal gave a pattern, which proved that matter has a wave nature.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> The one thing examiners test: intensity changes the number of electrons, frequency changes their maximum kinetic energy. Also keep &phi;<sub>0</sub> in joules, or convert h&nu; to eV first.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit VIII &middot; Atoms and Nuclei</h2>
+    <p class="mk">6 marks · 18 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Rutherford's model</td><td>Most of the atom is empty, the whole positive charge and nearly all the mass sit in a tiny nucleus. Alpha particles came back at large angles, which only a small dense centre explains.</td></tr>
+<tr><td class="t">Bohr's model</td><td>Angular momentum mvr = nh/2&pi;. For hydrogen: r<sub>n</sub> = 0.53 n&sup2;/Z &Aring; and E<sub>n</sub> = &minus;13.6 Z&sup2;/n&sup2; eV. The negative sign means the electron is bound.</td></tr>
+<tr><td class="t">Spectral series</td><td>Lyman (n<sub>1</sub> = 1, ultraviolet), Balmer (2, visible), Paschen (3), Brackett (4), Pfund (5), all in the infrared. 1/&lambda; = R(1/n<sub>1</sub>&sup2; &minus; 1/n<sub>2</sub>&sup2;), R = 1.097 &times; 10<sup>7</sup> m<sup>&minus;1</sup>.</td></tr>
+<tr><td class="t">Nucleus</td><td>Radius R = R<sub>0</sub>A<sup>1/3</sup> with R<sub>0</sub> = 1.2 fm, so density is the same in every nucleus. Isotopes have the same Z, isobars the same A, isotones the same N.</td></tr>
+<tr><td class="t">Mass defect and binding energy</td><td>&Delta;m = mass of the parts &minus; mass of the nucleus; BE = &Delta;m c&sup2;. Binding energy per nucleon peaks near A = 56, at iron, and that peak is why both fission and fusion release energy.</td></tr>
+<tr><td class="t">Radioactivity</td><td>N = N<sub>0</sub>e<sup>&minus;&lambda;t</sup>, half life t<sub>1/2</sub> = 0.693/&lambda;, activity A = &lambda;N in becquerel. It is a nuclear change, unaffected by temperature or pressure.</td></tr>
+<tr><td class="t">The three radiations</td><td>Alpha: helium nucleus, charge +2e, least penetrating, most ionising. Beta: electron or positron, middle. Gamma: photon, no charge, most penetrating, least ionising.</td></tr>
+<tr><td class="t">Fission and fusion</td><td>Fission: a heavy nucleus splits after absorbing a neutron, releasing energy and more neutrons. Fusion: light nuclei join at very high temperature, which is what the sun does.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> Binding energy per nucleon is the one graph to hold in your head: energy is released whenever the products sit closer to the iron peak than the reactants did, whether they are heavier or lighter.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit IX &middot; Electronic Devices</h2>
+    <p class="mk">7 marks · 18 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">Semiconductors</td><td>Intrinsic: n<sub>e</sub> = n<sub>h</sub>, conductivity rises with temperature. n-type: pentavalent donor, electrons are the majority carriers. p-type: trivalent acceptor, holes are the majority.</td></tr>
+<tr><td class="t">p-n junction diode</td><td>Forward bias: low resistance, current flows above the knee voltage. Reverse bias: high resistance, only a tiny saturation current, until breakdown. Unbiased: a depletion layer and a barrier potential.</td></tr>
+<tr><td class="t">Rectifier</td><td>Half wave uses one diode and gives one half of each cycle. Full wave uses two and gives both halves, with ripple frequency twice the supply. A capacitor across the output smooths the ripple.</td></tr>
+<tr><td class="t">Zener diode</td><td>Works in reverse breakdown, where the voltage stays almost constant as current changes. With a series resistor it holds a steady output voltage: a regulator.</td></tr>
+<tr><td class="t">LED, photodiode, solar cell</td><td>LED: forward biased, emits light when electrons recombine with holes. Photodiode: reverse biased, current proportional to light intensity. Solar cell: no external bias, generates emf from light.</td></tr>
+<tr><td class="t">Transistor</td><td>Emitter-base forward biased, collector-base reverse biased. I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub>, &alpha; = I<sub>C</sub>/I<sub>E</sub>, &beta; = I<sub>C</sub>/I<sub>B</sub>, and &beta; = &alpha;/(1 &minus; &alpha;). In CE configuration the input is at the base and the output at the collector.</td></tr>
+<tr><td class="t">Regions and characteristics</td><td>Active region: amplification. Saturation: both junctions forward. Cut-off: both reverse. The output characteristics are drawn as I<sub>C</sub> against V<sub>CE</sub> for several I<sub>B</sub>.</td></tr>
+<tr><td class="t">Logic gates</td><td>OR, AND and NOT with their truth tables; NAND and NOR are universal because either can build all three. A gate's truth table is what the question asks for, so write the table, not just the symbol.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> Biasing decides everything: forward the emitter-base and reverse the collector-base, or the transistor does not amplify. In a truth table, write every input combination, including the ones that give 0.</p>
+  </div>
+  <div class="unit">
+    <h2>Unit X &middot; Communication System</h2>
+    <p class="mk">5 marks · 10 periods</p>
+    <div class="tw"><table class="defs">
+<tr><td class="t">The block diagram</td><td>Information source, transmitter, channel, receiver, destination. Noise enters in the channel, which is why the receiver filters.</td></tr>
+<tr><td class="t">Bandwidth</td><td>The range of frequencies a signal needs: speech about 3 kHz (300 Hz to 3.1 kHz), television about 6 MHz, digital data depends on the rate. The channel must be at least as wide as the signal.</td></tr>
+<tr><td class="t">Propagation</td><td>Ground wave: low frequency, follows the earth's surface, used for medium wave. Sky wave: high frequency reflected by the ionosphere, used for short wave. Space wave: line of sight, VHF and above, needs repeater towers or a satellite.</td></tr>
+<tr><td class="t">Why modulate</td><td>To keep the antenna short (a quarter of the wavelength), to carry the signal over long distances without losing it, and to let many signals share one channel without mixing.</td></tr>
+    </table></div>
+    <p class="trap"><b>The trap here.</b> The three propagation modes and which frequency band each serves is the usual question. Sky wave works because the ionosphere reflects it; space wave needs a clear line of sight.</p>
+  </div>
+  </section>
+
+  <section class="blk" id="deriv">
+    <h2>The answers you can prepare exactly<span class="note">what the syllabus names by name</span></h2>
+    <p class="lead">The syllabus names these results explicitly. A derivation it names is a derivation that can be set, and it is the cheapest thing on the paper to prepare, because the steps do not change.</p>
+    <div class="tw"><table>
+      <tr><th>To derive</th><th>Unit</th></tr>
+      <tr><td>Field due to an infinitely long straight charged wire, a uniformly charged plane sheet, and a thin spherical shell, from Gauss's theorem</td><td class="nw">I</td></tr>
+      <tr><td>Capacitance of a parallel plate capacitor, with and without a dielectric, and the energy stored</td><td class="nw">I</td></tr>
+      <tr><td>Drift velocity and its relation with current, <code>I = neAv</code></td><td class="nw">II</td></tr>
+      <tr><td>Balance condition of a Wheatstone bridge, and the metre bridge from it</td><td class="nw">II</td></tr>
+      <tr><td>Comparing two emfs, and internal resistance, with a potentiometer</td><td class="nw">II</td></tr>
+      <tr><td>Field at the centre and on the axis of a current-carrying circular loop, from Biot-Savart</td><td class="nw">III</td></tr>
+      <tr><td>Field due to a long straight wire and a solenoid, from Ampere's law</td><td class="nw">III</td></tr>
+      <tr><td>Force between two parallel current-carrying conductors, and the definition of the ampere</td><td class="nw">III</td></tr>
+      <tr><td>Conversion of a galvanometer into an ammeter and into a voltmeter</td><td class="nw">III</td></tr>
+      <tr><td>Induced emf from Faraday's law; self-inductance of a solenoid</td><td class="nw">IV</td></tr>
+      <tr><td>Impedance of a series LCR circuit, and the resonant frequency</td><td class="nw">IV</td></tr>
+      <tr><td>Lens maker's formula, and the power of a combination of thin lenses in contact</td><td class="nw">VI</td></tr>
+      <tr><td>Fringe width in Young's double slit experiment</td><td class="nw">VI</td></tr>
+      <tr><td>Width of the central maximum in single-slit diffraction</td><td class="nw">VI</td></tr>
+      <tr><td>Einstein's photoelectric equation, and the de Broglie relation</td><td class="nw">VII</td></tr>
+      <tr><td>Bohr's radii and energy levels, and the hydrogen spectrum from them</td><td class="nw">VIII</td></tr>
+      <tr><td>The radioactive decay law, and the half life from it</td><td class="nw">VIII</td></tr>
+      <tr><td>Half-wave and full-wave rectification, and the working of a Zener diode as a regulator</td><td class="nw">IX</td></tr>
+    </table></div>
+    <div class="callout rule">
+      <b>For the numericals.</b> Almost every numerical in this paper is one formula with three numbers and a unit. Write the formula first, then substitute with the units written in, then the answer with its unit and the right number of significant figures. A numerical with the formula written but the arithmetic wrong scores more than a bare wrong number.
+    </div>
+  </section>
+
+  <section class="blk" id="last">
+    <h2>The last hour<span class="note">read this last</span></h2>
+    <h3>Constants you should not have to guess</h3>
+    <div class="tw"><table class="defs">
+      <tr><td class="t">Charge on an electron</td><td>1.6 &times; 10<sup>&minus;19</sup> C</td></tr>
+      <tr><td class="t">Mass of an electron</td><td>9.1 &times; 10<sup>&minus;31</sup> kg</td></tr>
+      <tr><td class="t">Permittivity of free space</td><td>8.85 &times; 10<sup>&minus;12</sup> C&sup2; N<sup>&minus;1</sup> m<sup>&minus;2</sup>, so 1/4&pi;&epsilon;<sub>0</sub> = 9 &times; 10<sup>9</sup></td></tr>
+      <tr><td class="t">Permeability of free space</td><td>4&pi; &times; 10<sup>&minus;7</sup> T m A<sup>&minus;1</sup></td></tr>
+      <tr><td class="t">Speed of light</td><td>3 &times; 10<sup>8</sup> m s<sup>&minus;1</sup></td></tr>
+      <tr><td class="t">Planck's constant</td><td>6.63 &times; 10<sup>&minus;34</sup> J s</td></tr>
+      <tr><td class="t">Boltzmann constant</td><td>1.38 &times; 10<sup>&minus;23</sup> J K<sup>&minus;1</sup></td></tr>
+      <tr><td class="t">1 eV</td><td>1.6 &times; 10<sup>&minus;19</sup> J</td></tr>
+      <tr><td class="t">1 u</td><td>931.5 MeV</td></tr>
+      <tr><td class="t">Mass of proton and neutron</td><td>1.67 &times; 10<sup>&minus;27</sup> kg each, to two figures</td></tr>
+    </table></div>
+
+    <h3>Slips that cost marks</h3>
+    <ul>
+      <li><b>Signs in mirror and lens formulas.</b> Use the sign convention the syllabus asks for (NCERT convention) and write the sign down as you substitute. A correct formula with a wrong sign is a wrong answer.</li>
+      <li><b>Degrees and radians.</b> <code>&omega; = 2&pi;f</code> needs f in hertz. <code>&omega; = 1/&radic;(LC)</code> gives radians per second.</li>
+      <li><b>rms and peak.</b> Power uses rms. <code>V<sub>rms</sub> = V<sub>0</sub>/&radic;2</code>, and a mains value of 220 V is already rms.</li>
+      <li><b>Energy in eV.</b> Convert joules to eV by dividing by 1.6 &times; 10<sup>&minus;19</sup>, and never mix the two in one line.</li>
+      <li><b>Units of magnetic field.</b> Tesla. <code>F = qvB</code> needs v in m/s, q in coulombs, B in tesla.</li>
+      <li><b>Answers with no direction.</b> In this paper, field, force, dipole moment and torque are vectors. Say the direction or say the magnitude and the word.</li>
+      <li><b>Diagrams with no labels.</b> Ray diagrams need the principal axis, the focus, the lens or mirror, and the object. A circuit diagram needs the direction of current and the meter positions.</li>
+    </ul>
+
+    <h3>If you have twenty minutes</h3>
+    <p>Read the formula rows in units I to IV and VI, then the constants above. Do not start a new chapter. In the hall, answer the questions you can do completely first, and leave the ones you cannot to the end; a half-written derivation with the formula and the last line still earns part marks.</p>
+  </section>
+
+  <footer>
+    Written from the AHSEC Physics syllabus for the HS final year course, the board's own PDF: one paper, three hours, 70 marks, ten units, and NCERT Physics Part I and Part II as the set books. The formulas and definitions here are the standard NCERT ones for those units; nothing on this page comes from outside them. If your paper is shorter than 70 marks, answer the same things and count the marks on the day.
+  </footer>
+</main>
+</body>
+</html>
