@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14171a">
+<title>C++ runner · Exam pages</title>
+<style>
+:root{
+  --paper:#fbfaf7; --card:#fff; --ink:#151b21; --muted:#5f6b76; --line:#e6e0d5;
+  --accent:#2f5d3a; --term:#11161a; --term-ink:#dfe7e1; --bad:#a3271f;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:40px}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px}
+
+.ihub-bar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#14171a;color:#fff;
+  font-size:13px;line-height:1.2;position:relative;z-index:80}
+.ihub-bar a{color:#fff;text-decoration:none}
+.ihub-bar .ihub-back{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;font-weight:600;
+  white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.ihub-bar .ihub-where{margin-left:auto;font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(255,255,255,.66);font-weight:700;text-align:right}
+.ihub-bar .ihub-pdf{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 11px;font-weight:600;
+  font-size:12px;white-space:nowrap}
+
+header{padding:20px 0 6px}
+h1{font-size:clamp(23px,6.6vw,30px);line-height:1.15;letter-spacing:-.4px;margin:0 0 8px}
+.lede{margin:0;color:var(--muted);font-size:14.5px}
+
+.field{margin:16px 0 0}
+.lbl{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:11.5px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.lbl .hint{font-weight:500;letter-spacing:0;text-transform:none;font-size:12.5px;color:#8b9298}
+
+select,textarea{width:100%;font-family:var(--mono);font-size:13px;line-height:1.5;color:var(--ink);
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+select{font-family:var(--sans);font-size:14px;font-weight:600}
+textarea{resize:vertical;white-space:pre;overflow:auto;tab-size:2;-webkit-text-size-adjust:100%}
+#code{min-height:260px;height:46vh;max-height:60vh}
+#stdin{min-height:64px;height:88px;font-size:13px}
+textarea:focus,select:focus{outline:2px solid #b9cbbd;outline-offset:1px}
+
+.row{display:flex;gap:8px;align-items:center;margin:12px 0 0;flex-wrap:wrap}
+button{font-family:var(--sans);font-size:15px;font-weight:650;border-radius:999px;padding:12px 18px;
+  border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line);font-size:14px;padding:11px 14px}
+button:disabled{opacity:.55;cursor:default}
+button.run{flex:1;min-width:150px}
+.status{font-size:13px;color:var(--muted);margin:10px 0 0;min-height:18px}
+.status.busy{color:#1f3f9e}
+.status.err{color:var(--bad)}
+
+.outwrap{margin:14px 0 0}
+#out{background:var(--term);color:var(--term-ink);border-radius:12px;padding:12px 13px;
+  font-family:var(--mono);font-size:12.5px;line-height:1.5;white-space:pre-wrap;word-break:break-word;
+  min-height:110px;max-height:60vh;overflow:auto;margin:0}
+#out .errtxt{color:#ffb4ab}
+#out .dim{color:#8fa0a8}
+
+details{margin:18px 0 0;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px}
+summary{font-size:14px;font-weight:650;cursor:pointer}
+details p{font-size:14px;color:#3b4650;margin:10px 0 0}
+details ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:#3b4650}
+details li{margin:0 0 5px}
+code.k{font-family:var(--mono);font-size:.92em;background:#f1efe9;padding:1px 4px;border-radius:4px}
+@media (max-width:520px){.lbl{display:block}.lbl .hint{display:block;margin-top:2px}}
+</style>
+</head>
+<body>
+
+<div class="ihub-bar">
+  <a class="ihub-back" href="./">&#8592; All subjects</a>
+  <a class="ihub-pdf" href="revision.html">Revision page</a>
+  <span class="ihub-where">C++ runner</span>
+</div>
+
+<main class="wrap">
+  <header>
+    <h1>Run your C++ here</h1>
+    <p class="lede">Type a program, press Run, and see what it prints. Turbo C++ style works as your book writes it: <code class="k">iostream.h</code>, <code class="k">conio.h</code>, <code class="k">void main()</code>, <code class="k">clrscr()</code>, <code class="k">getch()</code>.</p>
+  </header>
+
+  <div class="field">
+    <label class="lbl" for="pick">Start from <span class="hint">your practical record's fifteen</span></label>
+    <select id="pick">
+      <option value="">Blank program</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label class="lbl" for="code">Program <span class="hint">Tab indents</span></label>
+    <textarea id="code" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" wrap="off"></textarea>
+  </div>
+
+  <div class="field">
+    <label class="lbl" for="stdin">What you type at the keyboard <span class="hint">one value per line, in the order it asks</span></label>
+    <textarea id="stdin" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" placeholder="Nothing, if the program asks for no input"></textarea>
+  </div>
+
+  <div class="row">
+    <button class="run" id="run">Run</button>
+    <button class="ghost" id="clear">Clear output</button>
+  </div>
+  <p class="status" id="status">Ready.</p>
+
+  <div class="outwrap">
+    <label class="lbl" for="out">Output</label>
+    <pre id="out" aria-live="polite"></pre>
+  </div>
+
+  <details>
+    <summary>What this can and cannot do</summary>
+    <ul>
+      <li>It is a real C++ compiler running inside this page, so nothing you type is sent anywhere. The first run downloads about 29 MB of compiler; after that your browser keeps it, and later runs start in a few seconds.</li>
+      <li>Your book's old headers are translated for you: <code class="k">iostream.h</code>, <code class="k">fstream.h</code>, <code class="k">iomanip.h</code>, <code class="k">string.h</code>, <code class="k">conio.h</code>. <code class="k">void main()</code> is accepted.</li>
+      <li><code class="k">clrscr()</code>, <code class="k">gotoxy()</code>, <code class="k">textcolor()</code> and <code class="k">delay()</code> do nothing here, because there is no DOS screen to clear. <code class="k">getch()</code> returns at once and waits for no key.</li>
+      <li>Files you create with <code class="k">fstream</code> live in memory while one program runs. They are not saved, and one run cannot see another run's files. So program 13 works end to end and shows you the file handling, while program 14 prints "ABC.txt could not be opened", because that file has to exist before it starts. In Turbo C++ on a fresh machine it says the same.</li>
+      <li>What you type is fed to the program but not echoed back, so the output shows only what the program itself prints. That is why the typed values appear in the middle of a prompt in your record but not here.</li>
+    </ul>
+  </details>
+</main>
+
+<script id="progs" type="application/json">[{"n": 1, "short": "Class Shape, overloaded area", "question": "To create the class shape and overload the function to return the", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Shape\n{\n  public:\n   float area(float side)\n   {\n     return side * side;\n   }\n   float area(float length, float breadth)\n   {\n     return length * breadth;\n   }\n   float area(double radius)\n   {\n     return 3.14159 * radius * radius;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Shape s;\n  cout<<\"Area of square    : \"<<s.area(5.0f)<<endl;\n  cout<<\"Area of rectangle : \"<<s.area(4.0f, 6.0f)<<endl;\n  cout<<\"Area of circle    : \"<<s.area(3.5)<<endl;\n  getch();\n}", "input": "", "record": "Area of square    : 25\nArea of rectangle : 24\nArea of circle    : 38.4845"}, {"n": 2, "short": "Sum by function overloading", "question": "To calculate and display the sum of the given integer, float and double", "code": "#include<iostream.h>\n#include<conio.h>\n\nint sum(int a, int b)\n{\n  return a + b;\n}\n\nfloat sum(float a, float b)\n{\n  return a + b;\n}\n\ndouble sum(double a, double b)\n{\n  return a + b;\n}\n\nvoid main()\n{\n  clrscr();\n  cout<<\"Sum of integers 12 and 8      : \"<<sum(12, 8)<<endl;\n  cout<<\"Sum of floats 2.5 and 3.5     : \"<<sum(2.5f, 3.5f)<<endl;\n  cout<<\"Sum of doubles 10.25 and 5.75 : \"<<sum(10.25, 5.75)<<endl;\n  getch();\n}", "input": "", "record": "Sum of integers 12 and 8      : 20\nSum of floats 2.5 and 3.5     : 6\nSum of doubles 10.25 and 5.75 : 16"}, {"n": 3, "short": "Array of objects, three students", "question": "To display names, rollno, and grads of three students who have appeared in", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Student\n{\n  char name[30];\n  int rollno;\n  float grade;\n  public:\n   void read()\n   {\n     cout<<\"Enter name   : \"; cin>>name;\n     cout<<\"Enter rollno : \"; cin>>rollno;\n     cout<<\"Enter grade : \"; cin>>grade;\n   }\n   void display()\n   {\n     cout<<name<<\"\\t\"<<rollno<<\"\\t\"<<grade<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Student s[3];\n  int i;\n  for(i=0;i<3;i++)\n  {\n    cout<<\"\\nStudent \"<<i+1<<endl;\n    s[i].read();\n\n  }\n  cout<<\"\\nName\\tRollno\\tGrade\"<<endl;\n  for(i=0;i<3;i++)\n    s[i].display();\n  getch();\n}", "input": "Ravi\n1\n85.5\nMeera\n2\n90\nArjun\n3\n78\n", "record": "Student 1\nEnter name   : Ravi\nEnter rollno : 1\nEnter grade : 85.5\n\nStudent 2\nEnter name   : Meera\nEnter rollno : 2\nEnter grade : 90\n\nStudent 3\nEnter name   : Arjun\nEnter rollno : 3\nEnter grade : 78\n\nName     Rollno    Grade\nRavi     1         85.5\nMeera    2         90\nArjun    3         78"}, {"n": 4, "short": "Net salary of N employees", "question": "To read data of N employee and compute net salary of each employee. (DA", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Employee\n{\n  char name[30];\n  float basic;\n  public:\n   void read()\n   {\n     cout<<\"Enter name of employee : \"; cin>>name;\n     cout<<\"Enter basic salary     : \"; cin>>basic;\n   }\n   void show()\n   {\n     float da, hra, it, net;\n     da = 0.52 * basic;\n     hra = 0.02 * basic;\n     it = 0.30 * basic;\n     net = basic + da + hra - it;\n     cout<<name<<\"\\t\"<<basic<<\"\\t\"<<da<<\"\\t\"<<hra<<\"\\t\"<<it<<\"\\t\"<<net<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  int n, i;\n  cout<<\"How many employees ? \";\n  cin>>n;\n  Employee e[10];\n  for(i=0;i<n;i++)\n  {\n    cout<<\"\\nEmployee \"<<i+1<<endl;\n    e[i].read();\n  }\n  cout<<\"\\nName\\tBasic\\tDA\\tHRA\\tIT\\tNet Salary\"<<endl;\n  for(i=0;i<n;i++)\n    e[i].show();\n  getch();\n}", "input": "2\nRamesh\n20000\nSuman\n15000\n", "record": "How many employees ? 2\n\nEmployee 1\nEnter name of employee : Ramesh\nEnter basic salary     : 20000\n\nEmployee 2\nEnter name of employee : Suman\nEnter basic salary     : 15000\n\nName         Basic   DA      HRA       IT       Net Salary\nRamesh       20000   10400   400       6000     24800\nSuman        15000   7800    300       4500     18600"}, {"n": 5, "short": "Names in alphabetical order", "question": "By using OOP Concept to read and display them in alphabetical order.", "code": "#include<iostream.h>\n#include<conio.h>\n#include<string.h>\n\nclass Names\n{\n  char name[10][30];\n  int n;\n  public:\n   void read()\n   {\n     int i;\n     cout<<\"How many names ? \"; cin>>n;\n     for(i=0;i<n;i++)\n     {\n       cout<<\"Enter name \"<<i+1<<\" : \"; cin>>name[i];\n     }\n   }\n   void sort()\n   {\n     int i, j;\n     char temp[30];\n     for(i=0;i<n-1;i++)\n       for(j=0;j<n-1-i;j++)\n        if(strcmp(name[j], name[j+1]) > 0)\n        {\n          strcpy(temp, name[j]);\n          strcpy(name[j], name[j+1]);\n          strcpy(name[j+1], temp);\n        }\n   }\n   void display()\n   {\n     int i;\n     cout<<\"\\nNames in alphabetical order :\"<<endl;\n     for(i=0;i<n;i++)\n       cout<<name[i]<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Names obj;\n  obj.read();\n  obj.sort();\n  obj.display();\n  getch();\n}", "input": "4\nRavi\nAmit\nZoya\nMohan\n", "record": "How many names ? 4\nEnter name 1 : Ravi\nEnter name 2 : Amit\nEnter name 3 : Zoya\nEnter name 4 : Mohan\n\nNames in alphabetical order :\nAmit\nMohan\nRavi\nZoya"}, {"n": 6, "short": "Smallest of three, by constructor", "question": "To find the smallest number by using constructor.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Smallest\n{\n  int a, b, c, small;\n  public:\n   Smallest(int x, int y, int z)\n   {\n     a = x;\n     b = y;\n     c = z;\n   }\n   void find()\n   {\n     small = a;\n     if(b < small)\n      small = b;\n     if(c < small)\n      small = c;\n   }\n   void show()\n   {\n     cout<<\"Numbers entered : \"<<a<<\", \"<<b<<\", \"<<c<<endl;\n     cout<<\"Smallest number : \"<<small<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  int x, y, z;\n  cout<<\"Enter three numbers : \";\n  cin>>x>>y>>z;\n  Smallest s(x, y, z);\n  s.find();\n  s.show();\n  getch();\n}", "input": "45 12 78\n", "record": "Enter three numbers : 45 12 78\nNumbers entered : 45, 12, 78\nSmallest number : 12"}, {"n": 7, "short": "Sum of two complex numbers", "question": "To find the sum of two entered complex numbers.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Complex\n{\n  float real, imag;\n  public:\n   void read()\n   {\n     cout<<\"Enter real part      : \";\n     cin>>real;\n     cout<<\"Enter imaginary part : \";\n     cin>>imag;\n   }\n   void show()\n   {\n     if(imag < 0)\n      cout<<real<<\" - \"<<-imag<<\"i\"<<endl;\n     else\n      cout<<real<<\" + \"<<imag<<\"i\"<<endl;\n   }\n   Complex add(Complex c)\n   {\n     Complex t;\n     t.real = real + c.real;\n     t.imag = imag + c.imag;\n     return t;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Complex c1, c2, c3;\n  cout<<\"First complex number\"<<endl;\n  c1.read();\n  cout<<\"Second complex number\"<<endl;\n  c2.read();\n  c3 = c1.add(c2);\n  cout<<\"\\nFirst : \";\n  c1.show();\n  cout<<\"Second : \";\n  c2.show();\n  cout<<\"Sum    : \";\n  c3.show();\n  getch();\n}", "input": "4\n3\n2\n5\n", "record": "First complex number\nEnter real part      : 4 3\nEnter imaginary part : Second complex number\nEnter real part      : 2 5\nEnter imaginary part :\nFirst : 4 + 3i\nSecond : 2 + 5i\nSum    : 6 + 8i"}, {"n": 8, "short": "Factorial, by constructor", "question": "To find the factorial of a given number by using constructor.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Factorial\n{\n  int n;\n  long fact;\n  public:\n   Factorial(int x)\n   {\n     n = x;\n     fact = 1;\n   }\n   void calculate()\n   {\n     int i;\n     for(i=1;i<=n;i++)\n      fact = fact * i;\n   }\n   void show()\n   {\n     cout<<\"Factorial of \"<<n<<\" = \"<<fact<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  int num;\n  cout<<\"Enter a number : \";\n  cin>>num;\n  Factorial f(num);\n  f.calculate();\n  f.show();\n  getch();\n}", "input": "6\n", "record": "Enter a number : 6\nFactorial of 6 = 720"}, {"n": 9, "short": "Fibonacci terms, by constructor", "question": "To print N terms of Fibonacci series by using constructor.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Fibonacci\n{\n  int n;\n  public:\n   Fibonacci(int x)\n   {\n     n = x;\n   }\n   void show()\n   {\n     long a = 0, b = 1, c;\n     int i;\n     cout<<\"First \"<<n<<\" terms of Fibonacci series :\"<<endl;\n     cout<<a<<\" \"<<b;\n     for(i=3;i<=n;i++)\n     {\n       c = a + b;\n       cout<<\" \"<<c;\n       a = b;\n       b = c;\n     }\n     cout<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  int num;\n  cout<<\"How many terms ? \";\n  cin>>num;\n  Fibonacci f(num);\n  f.show();\n  getch();\n}", "input": "10\n", "record": "How many terms ? 10\nFirst 10 terms of Fibonacci series :\n0 1 1 2 3 5 8 13 21 34"}, {"n": 10, "short": "Single inheritance", "question": "Program to show single inheritance.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Student\n{\n  protected:\n   int rollno;\n   char name[30];\n  public:\n   void read()\n   {\n     cout<<\"Enter name    : \"; cin>>name;\n     cout<<\"Enter roll no : \"; cin>>rollno;\n   }\n};\n\nclass Result : public Student\n{\n  float marks[3], total, per;\n  public:\n   void readmarks()\n   {\n     int i;\n     for(i=0;i<3;i++)\n     {\n\n       cout<<\"Enter marks of subject \"<<i+1<<\" : \"; cin>>marks[i];\n     }\n   }\n   void calculate()\n   {\n     int i;\n     total = 0;\n     for(i=0;i<3;i++)\n\n      total = total + marks[i];\n     per = total / 3;\n   }\n   void show()\n   {\n     cout<<\"\\n------ Result ------\" <<endl;\n     cout<<\"Name       : \"<<name<<endl;\n     cout<<\"Roll no    : \"<<rollno<<endl;\n     cout<<\"Total marks: \"<<total<<endl;\n     cout<<\"Percentage : \"<<per<<\"%\"<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Result r;\n  r.read();\n  r.readmarks();\n  r.calculate();\n  r.show();\n  getch();\n}", "input": "Ravi\n12\n80\n90\n70\n", "record": "Enter name    : Ravi\nEnter roll no : 12\nEnter marks of subject 1 : 80\nEnter marks of subject 2 : 90\nEnter marks of subject 3 : 70\n\n------ Result ------\nName       : Ravi\nRoll no    : 12\nTotal marks: 240\nPercentage : 80%"}, {"n": 11, "short": "Matrix addition and multiplication", "question": "Addition and multiplication of two matrices.", "code": "#include<iostream.h>\n#include<conio.h>\n#include<iomanip.h>\n\nclass Matrix\n{\n  int a[3][3], b[3][3], r, c;\n  public:\n   void read()\n   {\n     int i, j;\n     cout<<\"Enter number of rows and columns : \"; cin>>r>>c;\n     cout<<\"Enter elements of first matrix :\"<<endl;\n     for(i=0;i<r;i++)\n      for(j=0;j<c;j++)\n       cin>>a[i][j];\n     cout<<\"Enter elements of second matrix :\"<<endl;\n     for(i=0;i<r;i++)\n      for(j=0;j<c;j++)\n       cin>>b[i][j];\n   }\n   void add()\n   {\n     int i, j;\n     cout<<\"\\nSum of the two matrices :\"<<endl;\n     for(i=0;i<r;i++, cout<<endl)\n      for(j=0;j<c;j++)\n       cout<<setw(6)<<a[i][j] + b[i][j];\n   }\n   void multiply()\n   {\n     int i, j, k, s;\n     cout<<\"\\nProduct of the two matrices :\"<<endl;\n     for(i=0;i<r;i++, cout<<endl)\n\n       for(j=0;j<c;j++)\n       {\n         s = 0;\n         for(k=0;k<c;k++)\n          s = s + a[i][k] * b[k][j];\n         cout<<setw(6)<<s;\n       }\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Matrix m;\n  m.read();\n  m.add();\n  m.multiply();\n  getch();\n}", "input": "2 2\n1 2\n3 4\n5 6\n7 8\n", "record": "Enter number of rows and columns : 2 2\nEnter elements of first matrix :\n1 2\n3 4\nEnter elements of second matrix :\n5 6\n7 8\n\nSum of the two matrices :\n     6     8\n    10    12\n\nProduct of the two matrices :\n    19    22\n    43    50"}, {"n": 12, "short": "Bubble sort and insertion sort", "question": "To sort an array by using 1. Bubble sort 2. Insertion sort 3.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Sort\n{\n  int a[50], orig[50], n;\n  public:\n   void read()\n   {\n     int i;\n     cout<<\"How many elements ? \"; cin>>n;\n     cout<<\"Enter \"<<n<<\" elements : \";\n     for(i=0;i<n;i++)\n     {\n       cin>>a[i];\n       orig[i] = a[i];\n     }\n   }\n   void display()\n   {\n     int i;\n     for(i=0;i<n;i++)\n       cout<<a[i]<<\" \";\n     cout<<endl;\n   }\n   void bubble()\n   {\n     int i, j, temp;\n     for(i=0;i<n-1;i++)\n       for(j=0;j<n-1-i;j++)\n        if(a[j] > a[j+1])\n        {\n          temp = a[j];\n          a[j] = a[j+1];\n          a[j+1] = temp;\n        }\n   }\n   void insertion()\n   {\n\n     int i, j, key;\n     for(i=1;i<n;i++)\n     {\n       key = a[i];\n       j = i - 1;\n       while(j >= 0 && a[j] > key)\n       {\n         a[j+1] = a[j];\n         j = j - 1;\n       }\n       a[j+1] = key;\n     }\n   }\n   void restore()\n   {\n     int i;\n     for(i=0;i<n;i++) a[i] = orig[i];\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Sort s;\n  s.read();\n  cout<<\"\\nOriginal array      : \"; s.display();\n  s.bubble();\n  cout<<\"After bubble sort   : \"; s.display();\n  s.restore();\n  s.insertion();\n  cout<<\"After insertion sort: \"; s.display();\n  getch();\n}", "input": "5\n34 12 45 7 23\n", "record": "How many elements ? 5\nEnter 5 elements : 34 12 45 7 23\n\nOriginal array      : 34 12 45 7                   23\nAfter bubble sort   : 7 12 23 34                   45\nAfter insertion sort: 7 12 23 34                   45\n\nThe sheet writes a third method after '3.' but that line is blank in the photograph, so only bubble sort and\ninsertion sort are shown."}, {"n": 13, "short": "Create and modify a text file", "question": "Program to show the concept of creating and displaying and modifying a", "code": "#include<iostream.h>\n#include<conio.h>\n#include<fstream.h>\n\nvoid main()\n{\n  clrscr();\n  char line[100];\n  int i;\n  ofstream fout(\"student.txt\");\n  cout<<\"Enter three lines of text :\"<<endl;\n  for(i=0;i<3;i++)\n  {\n    cin.getline(line, 100);\n    fout<<line<<endl;\n  }\n  fout.close();\n  ifstream fin(\"student.txt\");\n  cout<<\"\\nContents of the file :\"<<endl;\n  while(fin.getline(line, 100))\n    cout<<line<<endl;\n  fin.close();\n  ofstream fapp(\"student.txt\", ios::app);\n  fapp<<\"\\nThis line was added later.\"<<endl;\n  fapp.close();\n  ifstream fin2(\"student.txt\");\n  cout<<\"\\nContents after modification :\"<<endl;\n  while(fin2.getline(line, 100))\n    cout<<line<<endl;\n  fin2.close();\n  getch();\n}", "input": "Hello, this is my practical file.\nI am learning C++ file handling.\nThis is the third line.\n", "record": "Enter three lines of text :\nHello, this is my practical file.\nI am learning C++ file handling.\nThis is the third line.\n\nContents of the file :\nHello, this is my practical file.\nI am learning C++ file handling.\nThis is the third line.\n\nContents after modification :\nHello, this is my practical file.\nI am learning C++ file handling.\nThis is the third line.\n\nThis line was added later."}, {"n": 14, "short": "Copy ABC.txt to XYZ.txt", "question": "To copy contents of ABC.txt to XYZ.txt.", "code": "#include<iostream.h>\n#include<conio.h>\n#include<fstream.h>\n\nvoid main()\n{\n  clrscr();\n  char ch;\n  ifstream fin(\"ABC.txt\");\n  ofstream fout(\"XYZ.txt\");\n  if(!fin)\n    cout<<\"ABC.txt could not be opened.\"<<endl;\n  else\n  {\n    while(fin.get(ch))\n     fout.put(ch);\n    fin.close();\n    fout.close();\n    cout<<\"Contents of ABC.txt :\"<<endl;\n    ifstream f1(\"ABC.txt\");\n    while(f1.get(ch))\n     cout<<ch;\n    f1.close();\n    cout<<\"\\nContents of XYZ.txt :\"<<endl;\n    ifstream f2(\"XYZ.txt\");\n    while(f2.get(ch))\n     cout<<ch;\n    f2.close();\n  }\n  getch();\n}", "input": "", "record": "Contents of ABC.txt :\nThis file is copied from ABC.txt.\nC++ file handling practical.\n\nContents of XYZ.txt :\nThis file is copied from ABC.txt.\nC++ file handling practical."}, {"n": 15, "short": "Area of a circle, constructor and destructor", "question": "To find the area of circle by using constructor and destructor.", "code": "#include<iostream.h>\n#include<conio.h>\n\nclass Circle\n{\n  float radius, area;\n  public:\n   Circle(float r)\n   {\n     radius = r;\n     cout<<\"Constructor called, radius = \"<<radius<<endl;\n   }\n   void calculate()\n   {\n     area = 3.14159 * radius * radius;\n   }\n   void show()\n   {\n     cout<<\"Radius of circle : \"<<radius<<endl;\n     cout<<\"Area of circle   : \"<<area<<endl;\n   }\n   ~Circle()\n   {\n     cout<<\"Destructor called, radius = \"<<radius<<endl;\n   }\n};\n\nvoid main()\n{\n  clrscr();\n  Circle c(7);\n  c.calculate();\n  c.show();\n  cout<<\"End of program\"<<endl;\n  getch();\n}", "input": "", "record": "Constructor called, radius = 7\nRadius of circle : 7\nArea of circle   : 153.938\nEnd of program\nDestructor called, radius = 7"}]</script>
+<script>
+(function(){
+  var PROGS = JSON.parse(document.getElementById('progs').textContent);
+  var pick = document.getElementById('pick');
+  var codeEl = document.getElementById('code');
+  var stdinEl = document.getElementById('stdin');
+  var outEl = document.getElementById('out');
+  var statusEl = document.getElementById('status');
+  var runBtn = document.getElementById('run');
+  var clearBtn = document.getElementById('clear');
+
+  PROGS.forEach(function(p){
+    var o = document.createElement('option');
+    o.value = String(p.n);
+    o.textContent = p.n + '. ' + p.short;
+    pick.appendChild(o);
+  });
+
+  var BASE = 'https://cdn.jsdelivr.net/npm/@live-codes/clang-wasm@0.3.0/assets/';
+  var LIB  = 'https://cdn.jsdelivr.net/npm/@live-codes/clang-wasm@0.3.0/dist/clang-wasm.global.js';
+  var compiler = null, loading = null, libLoaded = false;
+
+  function setStatus(t, cls){ statusEl.textContent = t; statusEl.className = 'status' + (cls ? ' ' + cls : ''); }
+
+  function loadLib(){
+    if (libLoaded) return Promise.resolve();
+    return new Promise(function(res, rej){
+      var s = document.createElement('script');
+      s.src = LIB; s.async = true;
+      s.onload = function(){ libLoaded = true; res(); };
+      s.onerror = function(){ rej(new Error('could not load the compiler library')); };
+      document.head.appendChild(s);
+    });
+  }
+
+  function getCompiler(){
+    if (compiler) return Promise.resolve(compiler);
+    if (loading) return loading;
+    setStatus('Loading the compiler, about 29 MB. This happens once.', 'busy');
+    loading = loadLib().then(function(){
+      return self.clangWasm.createCompiler('cpp', {
+        baseUrl: new URL(BASE),
+        std: 'gnu++17',
+        onProgress: function(v){
+          setStatus('Loading the compiler: ' + Math.round(v * 100) + '% of about 29 MB. This happens once.', 'busy');
+        }
+      });
+    }).then(function(c){
+      compiler = c; loading = null; return c;
+    }).catch(function(e){ loading = null; throw e; });
+    return loading;
+  }
+
+  // Turbo C++ to modern clang: the old headers are translated, not required of him.
+  function shim(src){
+    var s = src;
+    s = s.replace(/^[ \t]*#[ \t]*include[ \t]*<[ \t]*(iostream|fstream|iomanip|conio|string|math|stdio|stdlib|ctype|iomanip)\.h[ \t]*>[ \t]*$/gm, '');
+    s = s.replace(/\bvoid[ \t]+main[ \t]*\(/g, 'int main(');
+    var head = [
+      '#include <iostream>',
+      '#include <fstream>',
+      '#include <iomanip>',
+      '#include <cstring>',
+      '#include <cmath>',
+      '#include <cstdio>',
+      '#include <cstdlib>',
+      '#include <string>',
+      'using namespace std;',
+      'static void clrscr(){}',
+      'static void gotoxy(int,int){}',
+      'static void textcolor(int){}',
+      'static void textbackground(int){}',
+      'static void delay(int){}',
+      'static int getch(){return 0;}',
+      'static int getche(){return 0;}',
+      ''
+    ].join('\n');
+    return head + s;
+  }
+
+  function run(){
+    var src = codeEl.value;
+    if (!src.trim()) { setStatus('Nothing to run yet.', 'err'); return; }
+    runBtn.disabled = true;
+    outEl.textContent = '';
+    setStatus('Getting the compiler ready.', 'busy');
+    getCompiler().then(function(c){
+      setStatus('Compiling and running.', 'busy');
+      return c.run(shim(src), stdinEl.value || '');
+    }).then(function(r){
+      var text = r.output || '';
+      outEl.textContent = text || '(the program printed nothing)';
+      if (r.errors && r.errors.length){
+        var d = document.createElement('span');
+        d.className = 'errtxt';
+        d.textContent = (text ? '\n\n' : '') + 'Compiler said:\n' + r.errors.join('\n');
+        outEl.appendChild(d);
+        setStatus('It did not compile. The reason is below.', 'err');
+      } else {
+        var ms = (r.compileMs != null ? Math.round(r.compileMs) : 0);
+        var rm = (r.runMs != null ? Math.round(r.runMs) : 0);
+        setStatus('Compiled in ' + ms + ' ms, ran in ' + rm + ' ms. Exit code ' + r.exitCode + '.', '');
+      }
+    }).catch(function(e){
+      setStatus('Something stopped it: ' + (e && e.message ? e.message : e) + '. If the compiler could not load, check the connection and press Run again.', 'err');
+    }).then(function(){
+      runBtn.disabled = false;
+      save();
+    });
+  }
+
+  function save(){
+    try {
+      localStorage.setItem('cpp-runner-code', codeEl.value);
+      localStorage.setItem('cpp-runner-in', stdinEl.value);
+    } catch(e){}
+  }
+  function restore(){
+    try {
+      var c = localStorage.getItem('cpp-runner-code');
+      var i = localStorage.getItem('cpp-runner-in');
+      if (c) codeEl.value = c;
+      if (i) stdinEl.value = i;
+    } catch(e){}
+  }
+
+  pick.addEventListener('change', function(){
+    var n = pick.value;
+    if (!n) return;
+    var p = PROGS.filter(function(x){ return String(x.n) === n; })[0];
+    if (!p) return;
+    codeEl.value = p.code;
+    stdinEl.value = p.input || '';
+    outEl.textContent = '';
+    setStatus('Loaded program ' + p.n + '. ' + (p.input ? 'The input box holds the values from your record.' : 'This one asks for no input.'), '');
+    save();
+    window.scrollTo({ top: codeEl.getBoundingClientRect().top + window.scrollY - 60, behavior: 'smooth' });
+  });
+
+  codeEl.addEventListener('keydown', function(e){
+    if (e.key === 'Tab'){
+      e.preventDefault();
+      var s = this.selectionStart, en = this.selectionEnd;
+      this.value = this.value.slice(0, s) + '  ' + this.value.slice(en);
+      this.selectionStart = this.selectionEnd = s + 2;
+    }
+  });
+
+  runBtn.addEventListener('click', run);
+  clearBtn.addEventListener('click', function(){ outEl.textContent = ''; setStatus('Ready.'); });
+  codeEl.addEventListener('input', save);
+  stdinEl.addEventListener('input', save);
+
+  if (!codeEl.value) {
+    codeEl.value = '#include<iostream.h>\n#include<conio.h>\n\nvoid main()\n{\n  clrscr();\n  cout<<"Hello, sir"<<endl;\n  getch();\n}\n';
+  }
+  restore();
+
+  // exposed for the build-time test harness
+  window.__runner = { run: run, shim: shim, setCode: function(c){ codeEl.value = c; },
+    setIn: function(i){ stdinEl.value = i; }, out: function(){ return outEl.textContent; },
+    status: function(){ return statusEl.textContent; }, ready: function(){ return !!compiler; } };
+})();
+</script>
+</body>
+</html>
